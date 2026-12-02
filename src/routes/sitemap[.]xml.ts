@@ -3,6 +3,7 @@ import type {} from "@tanstack/react-start";
 
 import { services } from "@/lib/services-content";
 import { caseStudies } from "@/lib/case-studies-content";
+import { caseStudyCategories } from "@/lib/case-study-categories";
 import { posts } from "@/lib/blog-content";
 import { SITE_URL } from "@/lib/seo";
 
@@ -30,6 +31,11 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
           { path: "/industries", changefreq: "monthly", priority: "0.8" },
           { path: "/case-studies", changefreq: "monthly", priority: "0.9" },
+          ...caseStudyCategories.map((c) => ({
+            path: `/case-studies/category/${c.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.7",
+          })),
           ...caseStudies.map((c) => ({
             path: `/case-studies/${c.slug}`,
             changefreq: "monthly" as const,
