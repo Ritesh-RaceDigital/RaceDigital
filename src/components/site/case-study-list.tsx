@@ -53,6 +53,7 @@ export function CaseStudyList({ studies }: { studies: CaseStudy[] }) {
               loading={i < 2 ? "eager" : "lazy"}
               width={800}
               height={600}
+              style={c.imageFocus ? { objectPosition: c.imageFocus } : undefined}
               className={`aspect-[4/3] w-full rounded-2xl ${c.imageContain ? "bg-black object-contain" : "object-cover"}`}
             />
             <div>

@@ -1,7 +1,32 @@
 import naanKabobImg from "@/assets/cases/naan-kabob.png";
-import roofingImg from "@/assets/cases/roofing-contractors.jpg";
+import roofingImg from "@/assets/cases/roofing-featured.jpg";
+import roofingMississaugaImg from "@/assets/cases/roofing-mississauga.jpg";
+import roofingMiltonImg from "@/assets/cases/roofing-milton.jpg";
+import naanTrafficImg from "@/assets/cases/naan-traffic.jpg";
+import naanKeywordsImg from "@/assets/cases/naan-keywords.jpg";
+import londonDoorTrafficImg from "@/assets/cases/london-door-traffic.jpg";
+import airRiderzImg from "@/assets/cases/air-riderz-featured.jpg";
+import airRiderzGa4Img from "@/assets/cases/air-riderz-ga4.jpg";
+import airRiderzAcquisitionImg from "@/assets/cases/air-riderz-acquisition.jpg";
+import beatrouteImg from "@/assets/cases/beatroute-featured.jpg";
+import beatrouteTrafficImg from "@/assets/cases/beatroute-traffic.jpg";
+import beatrouteKeywordsImg from "@/assets/cases/beatroute-keywords.jpg";
+import packagingImg from "@/assets/cases/packaging-featured.jpg";
+import packagingBeforeAfterImg from "@/assets/cases/packaging-before-after.jpg";
+import iceBeanieImg from "@/assets/cases/icebeanie-featured.jpg";
+import iceBeanieBeforeAfterImg from "@/assets/cases/icebeanie-before-after.jpg";
+import iceBeanieOctImg from "@/assets/cases/icebeanie-oct.jpg";
+import iceBeanieDecImg from "@/assets/cases/icebeanie-dec.jpg";
+import warranty67Img from "@/assets/cases/warranty67-featured.jpg";
+import warranty67CreativesImg from "@/assets/cases/warranty67-creatives.jpg";
+import warranty67AdsManagerImg from "@/assets/cases/warranty67-ads-manager.jpg";
+import fitboxingImg from "@/assets/cases/brooklyn-fitboxing.jpg";
+import pureGymImg from "@/assets/cases/puregym.jpg";
+import originImg from "@/assets/cases/origin-property.jpg";
+import gmbImg from "@/assets/cases/local-seo-gmb-featured.jpg";
+import gmbOttawaImg from "@/assets/cases/local-seo-gmb-ottawa.jpg";
+import gmbMississaugaImg from "@/assets/cases/local-seo-gmb-mississauga.jpg";
 import londonDoorImg from "@/assets/cases/london-door-company.jpg";
-import airRiderzImg from "@/assets/cases/air-riderz.jpg";
 import toyotaImg from "@/assets/cases/toyota-dealership.jpg";
 import cupuleImg from "@/assets/cases/the-cupule-wedding-venue.jpg";
 import homeDecorImg from "@/assets/cases/d2c-home-decor.jpg";
@@ -14,6 +39,10 @@ export type CaseStudy = {
   image: string;
   /** Show the whole image (e.g. a logo on a solid background) instead of cropping it. */
   imageContain?: boolean;
+  /** CSS object-position for the featured image crop, e.g. "75% center". */
+  imageFocus?: string;
+  /** Real screenshots (analytics, ads dashboards, Google results) shown on the detail page. */
+  gallery?: { src: string; caption: string }[];
   client: string;
   anonymized?: boolean;
   industry: string;
@@ -36,6 +65,10 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "naan-kabob",
     image: naanKabobImg,
+    gallery: [
+      { src: naanTrafficImg, caption: "Organic traffic: from zero to 30,533 visits a month" },
+      { src: naanKeywordsImg, caption: "Organic keywords: 4,627 ranking terms" },
+    ],
     imageContain: true,
     client: "NAAN KABOB",
     industry: "Restaurant",
@@ -87,6 +120,10 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "roofing-contractors",
     image: roofingImg,
+    gallery: [
+      { src: roofingMississaugaImg, caption: "Rain Safe Roofing at #1 for \"roofing contractor in Mississauga\"" },
+      { src: roofingMiltonImg, caption: "The Roof Medic at #1 for \"roofing contractor in Milton\"" },
+    ],
     client: "Rain Safe Roofing & The Roof Medic",
     industry: "Roofing contractors",
     location: "Mississauga & Milton, Ontario",
@@ -138,6 +175,9 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "london-door-company",
     image: londonDoorImg,
+    gallery: [
+      { src: londonDoorTrafficImg, caption: "Organic traffic turning around from August 2024" },
+    ],
     client: "The London Door Company",
     industry: "Home improvement",
     location: "London, UK",
@@ -188,6 +228,10 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "air-riderz",
     image: airRiderzImg,
+    gallery: [
+      { src: airRiderzGa4Img, caption: "GA4: Jan–Jul 2024 vs Jan–Jul 2023 by channel" },
+      { src: airRiderzAcquisitionImg, caption: "GA4 traffic acquisition by channel" },
+    ],
     client: "Air Riderz",
     industry: "Entertainment",
     location: "Ontario, Canada",
@@ -231,6 +275,387 @@ export const caseStudies: CaseStudy[] = [
     metaTitle: "Multi-Location SEO Case Study — +376% Organic Users | Race Digital",
     metaDescription:
       "How Race Digital grew organic users by 376% and ticket purchases by 3,029% in seven months for a four-location trampoline park with location pages, local SEO and paid search.",
+  },
+  {
+    slug: "beatroute",
+    image: beatrouteImg,
+    gallery: [
+      { src: beatrouteTrafficImg, caption: "Organic traffic: from a two-year plateau to 22,738 visits a month" },
+      { src: beatrouteKeywordsImg, caption: "Organic keywords: 7,952 ranking terms" },
+    ],
+    client: "BeatRoute",
+    industry: "B2B software",
+    location: "Global SaaS",
+    duration: "12 months",
+    headline: "How BeatRoute grew organic traffic by 266% and demo bookings by",
+    accent: "367%.",
+    summary:
+      "A sales enablement platform stuck at the same traffic for two years. High-intent keyword targeting, a content overhaul, technical fixes and conversion work turned search into a steady source of demos.",
+    challenge: [
+      "BeatRoute is a goal-driven sales enablement platform built for retail businesses. Despite a strong product, organic traffic had hovered around 6,000 users a month for two years with little movement, which limited leads and demo bookings.",
+      "It barely ranked for high-intent terms like \"sales enablement platform\", its content did not speak to retail pain points, and slow pages, missing alt text and broken internal links were holding the site back in search.",
+    ],
+    approach: [
+      {
+        title: "Data-driven keyword targeting",
+        note: "High-intent and long-tail terms such as \"goal-driven sales enablement\" and \"sales enablement platform for retail\", prioritising lower competition with high conversion potential.",
+      },
+      {
+        title: "Content marketing overhaul",
+        note: "25+ SEO-optimised blog posts on retail pain points, landing pages rewritten for conversion, and downloadable whitepapers and case studies to capture leads.",
+      },
+      {
+        title: "Technical SEO",
+        note: "PageSpeed score raised from 47 to 88, 120+ broken internal links fixed, alt text added to 300+ images and schema markup implemented.",
+      },
+      {
+        title: "Backlink acquisition",
+        note: "75 high-quality backlinks from SaaS directories, retail blogs and industry publications, plus referral traffic from retail tech partnerships.",
+      },
+      {
+        title: "Conversion rate optimisation",
+        note: "A/B tested demo page CTAs, forms and banners, lifting conversion rate by 42% and cutting form completion time by 35%.",
+      },
+    ],
+    results: [
+      { value: "+266%", label: "Organic traffic (6K → 22K/month)" },
+      { value: "+367%", label: "Demo bookings" },
+      { value: "50+", label: "Page-one keywords" },
+    ],
+    outcome: [
+      "Within a year monthly organic traffic grew from about 6,000 to 22,000 users. Demo bookings rose 367% as the conversion rate climbed from 2.3% to 8.4%, and average session duration increased by 45%.",
+      "BeatRoute now ranks on Google's first page for 50+ high-intent keywords, and its blog alone brings in more than 7,000 organic visits a month that feed the sales pipeline.",
+    ],
+    serviceSlugs: ["seo", "content-marketing", "link-building", "web-design"],
+    metaTitle: "B2B SaaS SEO Case Study — +266% Traffic, +367% Demos | Race Digital",
+    metaDescription:
+      "How Race Digital grew BeatRoute's organic traffic from 6,000 to 22,000 users a month and demo bookings by 367% with keyword strategy, content, technical SEO and CRO.",
+  },
+  {
+    slug: "ecommerce-packaging-google-ads",
+    image: packagingImg,
+    gallery: [
+      { src: packagingBeforeAfterImg, caption: "Google Ads account: Feb–May 2026 vs Jun–Sep 2026" },
+    ],
+    client: "Retail e-commerce packaging supplier",
+    anonymized: true,
+    industry: "E-commerce",
+    location: "India",
+    duration: "4 months",
+    headline: "How we doubled Google Ads revenue while every conversion got",
+    accent: "40% cheaper.",
+    summary:
+      "A profitable but unpredictable account with days of near-zero spend. Stable delivery, step-by-step scaling and a focus on the most profitable campaigns doubled conversion value at a higher ROAS.",
+    challenge: [
+      "Between February and May 2026 the account was profitable but inconsistent. ROAS fell to 8.01 in April, and cost per conversion swung between ₹90 and ₹237.",
+      "Some days ran almost no spend at all, which limited reach and made results hard to predict, let alone scale.",
+    ],
+    approach: [
+      {
+        title: "Stabilising daily delivery",
+        note: "Fixed the gaps behind near-zero spend days, giving Google's bidding a steady flow of conversion data to optimise against.",
+      },
+      {
+        title: "Controlled month-on-month scaling",
+        note: "Raised monthly spend from ₹31.6k in June to ₹72.9k in September, only while ROAS held above the earlier 12.85 benchmark.",
+      },
+      {
+        title: "Cost per conversion optimisation",
+        note: "Concentrated budget on the campaigns and products driving the most profitable conversions, with ongoing bid and budget reviews.",
+      },
+    ],
+    results: [
+      { value: "+100%", label: "Conversion value (₹1.7m → ₹3.4m)" },
+      { value: "+165%", label: "Conversions" },
+      { value: "−40%", label: "Cost per conversion (₹127 → ₹76)" },
+    ],
+    outcome: [
+      "Comparing June–September with February–May 2026, ad spend rose 59% while conversion value doubled, conversions grew 165% and ROAS improved from 12.85 to 16.01. Every month beat the earlier benchmark, and August was the best of the eight.",
+      "Cost per conversion now holds between ₹71 and ₹85 every month. Every ₹1 of ad spend returns ₹16, and the next phase focuses on average order value and expanding the best campaigns.",
+    ],
+    serviceSlugs: ["ppc"],
+    metaTitle: "E-commerce Google Ads Case Study — 2x Revenue, −40% CPA | Race Digital",
+    metaDescription:
+      "How Race Digital doubled conversion value for an e-commerce packaging supplier on Google Ads, lifting ROAS from 12.85 to 16.01 and cutting cost per conversion by 40%.",
+  },
+  {
+    slug: "icebeanie",
+    image: iceBeanieImg,
+    gallery: [
+      { src: iceBeanieBeforeAfterImg, caption: "Store sessions and sales: October 2024 vs January 2025" },
+      { src: iceBeanieOctImg, caption: "Google Ads, October 2024: 91.32% ROAS" },
+      { src: iceBeanieDecImg, caption: "Google Ads, December 2024: 218.05% ROAS" },
+    ],
+    client: "IceBeanie",
+    industry: "E-commerce",
+    location: "United States",
+    duration: "3 months",
+    headline: "How a Shark Tank-backed brand went from losing money on ads to",
+    accent: "218% ROAS.",
+    summary:
+      "An e-commerce brand that could not get a positive return from paid ads. A full audit, a rebuilt Google Ads structure and supporting SEO turned inconsistent results into profitable, growing sales.",
+    challenge: [
+      "IceBeanie, an e-commerce brand backed by a Shark Tank investor, was struggling to reach a positive return on ad spend from its paid channels.",
+      "Results were inconsistent month to month, and the website and organic search were not pulling their weight alongside the ads.",
+    ],
+    approach: [
+      {
+        title: "Detailed account and site audit",
+        note: "Reviewed campaign structure, tracking, product feeds and the website to find where spend was being wasted.",
+      },
+      {
+        title: "Google Ads restructure",
+        note: "Rebuilt campaigns around profitable products and intent, with continuous bid, budget and search term optimisation.",
+      },
+      {
+        title: "Website and SEO improvements",
+        note: "On-site and SEO fixes so paid and organic traffic landed on pages that convert.",
+      },
+    ],
+    results: [
+      { value: "91% → 218%", label: "Google Ads ROAS (Oct → Dec)" },
+      { value: "−52%", label: "Cost per conversion ($58 → $28)" },
+      { value: "46 → 117", label: "Monthly orders (Oct → Jan)" },
+    ],
+    outcome: [
+      "Since starting on 23 October 2024, ROAS climbed every month: 91.32% in October, 152.81% in November and 218.05% in December, while cost per conversion fell from $58.18 to $27.75.",
+      "Monthly store sales grew from $3,336 in October 2024 to $7,138 in January 2025, orders rose from 46 to 117 and the conversion rate nearly doubled from 1.08% to 2.08%, with growth coming from both Google Ads and organic search.",
+    ],
+    serviceSlugs: ["ppc", "seo", "web-design"],
+    metaTitle: "IceBeanie Google Ads Case Study — 91% to 218% ROAS | Race Digital",
+    metaDescription:
+      "How Race Digital took Shark Tank-backed IceBeanie from 91% to 218% Google Ads ROAS in three months and more than doubled monthly sales and orders with paid search and SEO.",
+  },
+  {
+    slug: "warranty67",
+    image: warranty67Img,
+    gallery: [
+      { src: warranty67CreativesImg, caption: "Ad creatives tested: problem–solution, trust and offer-led angles" },
+      { src: warranty67AdsManagerImg, caption: "Meta Ads Manager: 1,354 clicks at a 4.67% CTR and $0.99 CPC" },
+    ],
+    client: "Warranty67",
+    industry: "Automotive",
+    location: "United States",
+    duration: "6 months",
+    headline: "How we scaled Meta ads 4x while keeping cost per lead",
+    accent: "under $3.",
+    summary:
+      "An extended car warranty provider with no ad history. A test-first system on Facebook and Instagram found what converts, then scaled the budget from $13 to $52.65 a day without losing efficiency.",
+    challenge: [
+      "Warranty67 had no ad history, no prior learnings and no benchmark cost per lead, in a highly competitive U.S. warranty market that demands a strong offer and trust signals.",
+      "The goal was to launch from a controlled budget, prove performance, and only then scale without sacrificing lead quality.",
+    ],
+    approach: [
+      {
+        title: "Phase 1: controlled testing",
+        note: "Started at $13 a day to gather conversion data and validate targeting.",
+      },
+      {
+        title: "Phase 2: optimisation",
+        note: "Refined audiences, creatives and bidding based on lead quality and cost efficiency.",
+      },
+      {
+        title: "Phase 3: scaling",
+        note: "Increased budgets only once performance stabilised, up to $52.65 a day.",
+      },
+      {
+        title: "Creative angles tested",
+        note: "Repair costs vs predictable monthly protection, nationwide coverage and transparent pricing, offer-led instant quotes, and limited-time savings.",
+      },
+    ],
+    results: [
+      { value: "2,090", label: "Leads from Meta ads" },
+      { value: "$2.65", label: "Average cost per lead" },
+      { value: "6x", label: "Sales while ad spend grew 4x" },
+    ],
+    outcome: [
+      "From launch through month two, cost per lead improved from $2.97 to $2.74 and cost per sale fell from $75.65 to $42.11, even as daily budget quadrupled.",
+      "Meta ads generated 2,090 leads and 197 sales, with a 4.67% average CTR and $0.99 average CPC, creating a foundation that can scale further with new creative and audience segments.",
+    ],
+    serviceSlugs: ["paid-social-ads", "ppc"],
+    metaTitle: "Meta Ads Lead Gen Case Study — CPL Under $3 | Race Digital",
+    metaDescription:
+      "How Race Digital scaled Warranty67's Meta ads from $13 to $52.65 a day, generating 2,090 leads at $2.65 each and 6x more sales.",
+  },
+  {
+    slug: "brooklyn-fitboxing",
+    image: fitboxingImg,
+    imageFocus: "78% center",
+    client: "Brooklyn Fitboxing International",
+    industry: "Fitness franchise",
+    location: "Spain",
+    duration: "A/B test",
+    headline: "How Advantage+ shopping campaigns delivered",
+    accent: "79% more sales.",
+    summary:
+      "A fast-growing boxing fitness franchise segmenting its ads by region. Testing Meta's Advantage+ shopping campaigns against its usual image ads lifted sales and cut acquisition cost.",
+    challenge: [
+      "Brooklyn Fitboxing operates as a franchise, so its Meta strategy had to be split by geography and micro-segmented by region, which made campaigns complex to manage and optimise.",
+      "Its in-house video and image ads, aimed at website visitors and lookalike audiences, worked well, but the team wanted to know whether a more advanced approach could do better.",
+    ],
+    approach: [
+      {
+        title: "Ad creative variety",
+        note: "Ads explaining the service, user-generated content and videos showing a typical class kept the audience engaged.",
+      },
+      {
+        title: "Advantage+ shopping campaigns",
+        note: "Tested Meta's automation for ads, targeting, placements and budget.",
+      },
+      {
+        title: "A/B testing",
+        note: "Compared the usual image ads with the same ads plus Advantage+ automation to measure the difference.",
+      },
+    ],
+    results: [
+      { value: "+79%", label: "More sales" },
+      { value: "−44%", label: "Cost per acquisition" },
+      { value: "+12%", label: "Link clicks" },
+    ],
+    outcome: [
+      "Advantage+ shopping campaigns delivered 79% more sales at a 44% lower cost per acquisition, along with 12% more link clicks.",
+      "Pairing strong, varied creative with Meta's automation proved an effective way to scale results for a franchise operating across multiple regions.",
+    ],
+    serviceSlugs: ["paid-social-ads"],
+    metaTitle: "Brooklyn Fitboxing Meta Ads Case Study — +79% Sales | Race Digital",
+    metaDescription:
+      "How Meta Advantage+ shopping campaigns delivered 79% more sales and a 44% lower cost per acquisition for Brooklyn Fitboxing International.",
+  },
+  {
+    slug: "puregym",
+    image: pureGymImg,
+    client: "PureGym",
+    industry: "Fitness",
+    location: "United Kingdom",
+    duration: "A/B test",
+    headline: "How low-fi Reels ads cut cost per ThruPlay by",
+    accent: "81%.",
+    summary:
+      "The UK's largest gym operator needed to reach younger audiences. Authentic, handheld \"Real Reels\" on Facebook and Instagram beat polished ads on engagement and sign-ups.",
+    challenge: [
+      "As a low-cost gym, PureGym needed to connect with a younger audience that spends much of its time on Instagram, and show its value in a way that answered common questions.",
+      "Traditional formal ads were slower to produce and less effective at engaging that audience on short-form video placements like Reels.",
+    ],
+    approach: [
+      {
+        title: "Instagram and Facebook Reels ads",
+        note: "Full-screen, vertical, looping video that fits how younger audiences use social media.",
+      },
+      {
+        title: "\"Real Reels\" creative",
+        note: "Low-fi, handheld videos shot in real gyms, with questions and answers in Reels' native text style.",
+      },
+      {
+        title: "A/B testing",
+        note: "Compared the casual Real Reels with the previous formal ads to measure engagement and conversions.",
+      },
+    ],
+    results: [
+      { value: "+11%", label: "Membership sign-ups" },
+      { value: "5.6x", label: "More ThruPlays" },
+      { value: "−81%", label: "Cost per ThruPlay" },
+    ],
+    outcome: [
+      "The Real Reels increased membership sign-ups by 11% and reduced cost per purchase by 11%, while delivering 5.6x more ThruPlays at an 81% lower cost per ThruPlay.",
+      "Native, relatable short-form video engaged younger audiences and drove conversions more efficiently than traditional formal ads.",
+    ],
+    serviceSlugs: ["paid-social-ads"],
+    metaTitle: "PureGym Reels Ads Case Study — −81% Cost per ThruPlay | Race Digital",
+    metaDescription:
+      "How authentic Facebook and Instagram Reels ads increased PureGym membership sign-ups by 11% and cut cost per ThruPlay by 81%.",
+  },
+  {
+    slug: "origin-property",
+    image: originImg,
+    client: "Origin Property",
+    industry: "Real estate",
+    location: "Bangkok, Thailand",
+    duration: "A/B test",
+    headline: "How a property developer generated 4.4x more leads at a",
+    accent: "70% lower cost.",
+    summary:
+      "A Thai condominium developer looking for more buyer leads without raising costs. Combining Advantage+ shopping campaigns with its usual lead ads transformed lead volume and cost.",
+    challenge: [
+      "Origin Property needed new ways to reach potential buyers in a crowded real estate market, while balancing budget between proven lead generation and new experiments.",
+      "Its ads also had to reach a broad audience across Facebook and Instagram placements in a range of formats.",
+    ],
+    approach: [
+      {
+        title: "Advantage+ shopping campaign",
+        note: "Photo ads for the latest condominiums with an incentive (a chance to win a car), using Meta's automation for creative and placement.",
+      },
+      {
+        title: "Two-cell A/B test",
+        note: "Cell 1 ran the usual lead ads. Cell 2 split budget 50/50 between Advantage+ shopping and the usual lead ads.",
+      },
+      {
+        title: "Broad targeting and placements",
+        note: "Feed, Stories and Reels on Facebook and Instagram, targeting Bangkok residents aged 25 to 60.",
+      },
+    ],
+    results: [
+      { value: "4.4x", label: "More leads" },
+      { value: "−70%", label: "Cost per lead" },
+    ],
+    outcome: [
+      "Combining the Advantage+ shopping campaign with the usual lead ads generated 4.4 times more leads than the usual campaign alone, at a 70% lower cost per lead.",
+      "Pairing proven lead generation with Meta's automation helped the developer reach far more potential buyers for significantly less.",
+    ],
+    serviceSlugs: ["paid-social-ads"],
+    metaTitle: "Real Estate Meta Ads Case Study — 4.4x Leads | Race Digital",
+    metaDescription:
+      "How Meta Advantage+ shopping campaigns helped Origin Property generate 4.4x more leads at a 70% lower cost per lead.",
+  },
+  {
+    slug: "local-seo-gmb",
+    image: gmbImg,
+    gallery: [
+      { src: gmbOttawaImg, caption: "For God Shakes in the local 3-pack for \"milkshakes Ottawa\"" },
+      { src: gmbMississaugaImg, caption: "Centre of Healing Minds at the top of the pack for \"therapist in Mississauga\"" },
+    ],
+    client: "For God Shakes & Centre of Healing Minds",
+    industry: "Local services",
+    location: "Ottawa & Mississauga, Canada",
+    duration: "Ongoing",
+    headline: "How a milkshake bar and a therapy clinic reached the",
+    accent: "local top 3 on Google.",
+    summary:
+      "Two very different local businesses with the same problem: nobody found them on Google Maps. Profile overhauls, local signals and steady reviews put both in the top 3 for their most valuable searches.",
+    challenge: [
+      "For God Shakes, a milkshake and dessert bar in Ottawa, did not show up reliably for local dessert searches. Its profile had little keyword targeting, and competing shops had stronger local signals.",
+      "Centre of Healing Minds, a mental health clinic in Mississauga, had strong services but low visibility. Other practices outranked it for major therapy keywords, and its profile had no services, posts or FAQs.",
+    ],
+    approach: [
+      {
+        title: "Google Business Profile overhaul",
+        note: "Keyword-optimised names, descriptions and categories (\"Mental Health Service\", \"Psychotherapist\"), service lists, menus, photos, booking links and tracked website buttons.",
+      },
+      {
+        title: "Local signals",
+        note: "Citations and consistent NAP data across 40+ directories, with geo-tagged photos.",
+      },
+      {
+        title: "Competitor benchmarking",
+        note: "Studied Burger Factory, Moo Shu Ice Cream and others to find gaps, then targeted terms like \"best milkshakes Ottawa\".",
+      },
+      {
+        title: "Content and reviews",
+        note: "Weekly posts and FAQs, automated review collection and keyword-rich replies.",
+      },
+    ],
+    results: [
+      { value: "Top 3", label: "\"Milkshakes Ottawa\"" },
+      { value: "Top 3", label: "\"Therapist in Mississauga\"" },
+      { value: "40+", label: "Directories optimised" },
+    ],
+    outcome: [
+      "For God Shakes now ranks in the local 3-pack for \"milkshakes Ottawa\" above multiple competitors, with a complete live listing showing its rating, reviews, gallery and map placement.",
+      "Centre of Healing Minds appears at the top of the local pack for \"therapist in Mississauga\" with a 4.7-star rating from 80 reviews, bringing more calls, website clicks and direction requests from Maps.",
+    ],
+    serviceSlugs: ["seo"],
+    metaTitle: "Local SEO & Google Business Profile Case Study | Race Digital",
+    metaDescription:
+      "How Race Digital ranked For God Shakes (Ottawa) and Centre of Healing Minds (Mississauga) in Google's local top 3 with Google Business Profile optimisation and local SEO.",
   },
   {
     slug: "toyota-dealership",

@@ -78,6 +78,7 @@ function CaseStudyRoute() {
           fetchPriority="high"
           width={1600}
           height={800}
+          style={study.imageFocus ? { objectPosition: study.imageFocus } : undefined}
           className={`aspect-[16/8] w-full rounded-3xl ${study.imageContain ? "bg-black object-contain" : "object-cover"}`}
         />
       </div>
@@ -95,6 +96,39 @@ function CaseStudyRoute() {
           ))}
         </div>
       </section>
+
+      {/* Proof: real screenshots from analytics, ad platforms and Google */}
+      {study.gallery && study.gallery.length > 0 && (
+        <section className="mx-auto max-w-[1440px] px-5 pt-20 md:px-8 md:pt-28">
+          <Reveal>
+            <p className="tag">The proof</p>
+            <h2 className="mt-4 max-w-xl text-[2.2rem] leading-[1.04] sm:text-[2.8rem]">
+              Straight from the dashboards.
+            </h2>
+          </Reveal>
+          <div className={`mt-10 grid gap-8 ${study.gallery.length > 1 ? "lg:grid-cols-2" : ""}`}>
+            {study.gallery.map((g, i) => (
+              <Reveal
+                key={g.caption}
+                delay={i * 70}
+                className={i === 0 && study.gallery!.length % 2 === 1 && study.gallery!.length > 1 ? "lg:col-span-2" : undefined}
+              >
+                <figure>
+                  <div className="overflow-hidden rounded-2xl border border-border bg-white p-2 shadow-[0_24px_60px_-36px_rgba(40,20,10,0.35)] sm:p-3">
+                    <img
+                      src={g.src}
+                      alt={g.caption}
+                      loading="lazy"
+                      className="h-auto w-full rounded-xl"
+                    />
+                  </div>
+                  <figcaption className="mt-3 text-sm text-muted-foreground">{g.caption}</figcaption>
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Challenge */}
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">

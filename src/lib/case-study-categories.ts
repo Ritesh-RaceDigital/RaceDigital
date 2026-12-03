@@ -40,6 +40,7 @@ export const caseStudyCategories: CaseStudyCategory[] = [
       "air-riderz",
       "the-cupule-wedding-venue",
       "healthcare-clinic-network",
+      "local-seo-gmb",
     ],
   },
   {
