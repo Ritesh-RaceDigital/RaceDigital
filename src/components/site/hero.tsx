@@ -221,7 +221,7 @@ export function Hero() {
             </div>
 
             <div className="flex items-center gap-2.5">
-              <span className="flex gap-0.5" aria-label="Rated five stars">
+              <span className="flex gap-0.5" role="img" aria-label="Rated five stars">
                 {[0, 1, 2, 3, 4].map((s) => (
                   <Star
                     key={s}
