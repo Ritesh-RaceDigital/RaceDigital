@@ -79,7 +79,7 @@ function TeamPage() {
                 <h2 className="font-display text-[2.1rem] font-extrabold leading-tight tracking-tight sm:text-[2.6rem]">
                   {leadership[0].name}
                 </h2>
-                <p className="mt-2 text-base font-medium text-g-blue">{leadership[0].role}</p>
+                <p className="mt-2 text-base font-medium text-g-blue-ink">{leadership[0].role}</p>
                 <span className="mt-6 block h-px w-16 bg-g-blue" />
                 <p className="mt-6 max-w-lg text-[1.05rem] leading-relaxed text-muted-foreground">
                   {leadership[0].note}
@@ -122,7 +122,7 @@ function TeamPage() {
                     <h2 className="font-display text-[1.7rem] font-extrabold leading-tight tracking-tight">
                       {m.name}
                     </h2>
-                    <p className="mt-1 text-sm font-medium text-g-blue">{m.role}</p>
+                    <p className="mt-1 text-sm font-medium text-g-blue-ink">{m.role}</p>
                     <span className="mt-5 block h-px w-12 bg-g-blue transition-all duration-500 group-hover:w-20" />
                     <p className="mt-5 text-[1.02rem] leading-relaxed text-muted-foreground">{m.note}</p>
                   </div>
@@ -166,7 +166,7 @@ function TeamPage() {
                     {m.name}
                   </h3>
                   <p className="mt-1 text-sm text-muted-foreground">{m.role}</p>
-                  <p className="mt-3 text-[0.68rem] uppercase tracking-[0.18em] text-g-blue">
+                  <p className="mt-3 text-[0.68rem] uppercase tracking-[0.18em] text-g-blue-ink">
                     {m.focus}
                   </p>
                 </article>

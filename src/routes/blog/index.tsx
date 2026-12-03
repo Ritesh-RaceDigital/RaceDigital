@@ -63,7 +63,7 @@ function BlogIndex() {
                 />
               )}
               <div>
-                <p className="text-xs uppercase tracking-[0.18em] text-g-blue">{lead.category}</p>
+                <p className="text-xs uppercase tracking-[0.18em] text-g-blue-ink">{lead.category}</p>
                 <h2 className="mt-5 font-display text-[2rem] font-extrabold leading-[1.05] tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[2.8rem]">
                   {lead.title}
                 </h2>
@@ -106,7 +106,7 @@ function BlogIndex() {
                   <span />
                 )}
                 <div>
-                  <span className="text-xs uppercase tracking-[0.18em] text-g-blue">
+                  <span className="text-xs uppercase tracking-[0.18em] text-g-blue-ink">
                     {p.category}
                   </span>
                   <h3 className="mt-3 font-display text-[1.5rem] font-extrabold leading-tight tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[1.9rem]">
@@ -115,7 +115,7 @@ function BlogIndex() {
                 </div>
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   {p.excerpt}
-                  <span className="mt-2 block text-xs text-muted-foreground/80">
+                  <span className="mt-2 block text-xs text-muted-foreground">
                     {formatPostDate(p.date)} · {getReadTime(p)}
                   </span>
                 </p>

@@ -112,7 +112,7 @@ export function Hero() {
                 strokeWidth={1.75}
                 style={{ filter: "drop-shadow(0 0 12px rgba(242,101,34,0.85))" }}
               />
-              <span className="font-display text-[0.62rem] font-semibold uppercase tracking-[0.22em] text-g-blue/80">
+              <span className="font-display text-[0.62rem] font-semibold uppercase tracking-[0.22em] text-g-blue-ink">
                 Growth
               </span>
             </div>

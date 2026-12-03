@@ -154,7 +154,7 @@ export function Contact() {
           <Reveal delay={60}>
             {sent ? (
               <div className="flex min-h-[420px] flex-col justify-center border-t-2 border-g-blue bg-card px-8 py-14 sm:px-12">
-                <p className="tag text-g-blue">received</p>
+                <p className="tag text-g-blue-ink">received</p>
                 <h3 className="display-lg mt-6 max-w-[16ch]">Got it. Give us a day.</h3>
                 <p className="mt-6 max-w-sm leading-relaxed text-muted-foreground">
                   Your brief is in. A strategist will come back within one working day. In a hurry?
@@ -206,7 +206,7 @@ export function Contact() {
                         onClick={() => setInterest(t)}
                         className={`rounded-full border px-4 py-2 font-display text-[0.7rem] font-semibold uppercase tracking-[0.14em] transition-all duration-300 ${
                           interest === t
-                            ? "border-g-blue bg-g-blue text-white"
+                            ? "border-g-blue-ink bg-g-blue-ink text-white"
                             : "border-border text-muted-foreground hover:border-foreground/50 hover:text-foreground"
                         }`}
                       >

@@ -119,7 +119,7 @@ export function SiteNav() {
 
           <Link
             to="/contact"
-            className="group inline-flex items-center gap-2.5 rounded-full bg-g-blue px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_30px_-16px_var(--g-blue)]"
+            className="group inline-flex items-center gap-2.5 rounded-full bg-g-blue-ink px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_30px_-16px_var(--g-blue)]"
           >
             Start a project
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
@@ -177,7 +177,7 @@ export function SiteNav() {
           ))}
           <Link
             to="/contact"
-            className="mt-5 block rounded-full bg-g-blue py-3.5 text-center text-sm font-semibold text-white"
+            className="mt-5 block rounded-full bg-g-blue-ink py-3.5 text-center text-sm font-semibold text-white"
           >
             Start a project
           </Link>

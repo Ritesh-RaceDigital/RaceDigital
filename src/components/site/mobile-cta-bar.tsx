@@ -14,7 +14,7 @@ export function MobileCtaBar() {
         href="https://wa.me/916353663006"
         target="_blank"
         rel="noreferrer"
-        className="flex flex-1 items-center justify-center gap-2 bg-g-blue py-3.5 text-sm font-semibold text-white"
+        className="flex flex-1 items-center justify-center gap-2 bg-g-blue-ink py-3.5 text-sm font-semibold text-white"
       >
         <MessageCircle className="size-4" strokeWidth={2.2} />
         WhatsApp

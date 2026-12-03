@@ -80,7 +80,7 @@ export function Services() {
             <div key={g.label} className="grid gap-8 md:grid-cols-[15rem_1fr] md:gap-14">
               <Reveal className="md:sticky md:top-28 md:self-start">
                 <h3 className="font-display text-[1.6rem] font-normal tracking-tight">
-                  <span className="text-muted-foreground/60">{String(gi + 1)}&nbsp;/</span> {g.label}
+                  <span className="text-muted-foreground">{String(gi + 1)}&nbsp;/</span> {g.label}
                 </h3>
                 <p className="mt-2 text-sm text-muted-foreground">{g.aside}</p>
               </Reveal>

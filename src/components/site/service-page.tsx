@@ -117,7 +117,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
               <div>
                 <p className="tag">Proof it works</p>
                 <h2 className="mt-4 max-w-[14ch] text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">
-                  {proof.headline} <span className="text-g-blue">{proof.accent}</span>
+                  {proof.headline} <span className="text-g-blue-ink">{proof.accent}</span>
                 </h2>
                 <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground">
                   {proof.summary}

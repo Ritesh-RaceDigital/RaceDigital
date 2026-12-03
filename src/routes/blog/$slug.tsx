@@ -99,7 +99,7 @@ function FeaturedImage({ post }: { post: BlogPost }) {
         <span className="flex size-20 items-center justify-center rounded-3xl border border-white bg-background/80 text-g-blue shadow-[0_24px_60px_-24px_rgba(242,101,34,0.7)] backdrop-blur-md sm:size-28">
           <Icon className="size-9 sm:size-12" strokeWidth={1.75} />
         </span>
-        <span className="font-display text-xs font-semibold uppercase tracking-[0.28em] text-g-blue">
+        <span className="font-display text-xs font-semibold uppercase tracking-[0.28em] text-g-blue-ink">
           {post.category}
         </span>
       </div>
@@ -123,7 +123,7 @@ function BlogPostRoute() {
             <div className="mt-8">
               <FeaturedImage post={post} />
             </div>
-            <p className="mt-10 text-xs uppercase tracking-[0.18em] text-g-blue">{post.category}</p>
+            <p className="mt-10 text-xs uppercase tracking-[0.18em] text-g-blue-ink">{post.category}</p>
             <h1 className="display-lg mt-4">{post.title}</h1>
             <p className="mt-7 text-[1.05rem] leading-relaxed text-muted-foreground">
               {post.excerpt}

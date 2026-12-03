@@ -83,6 +83,7 @@
   --color-paper: var(--paper);
   --color-paper-deep: var(--paper-deep);
   --color-g-blue: var(--g-blue);
+  --color-g-blue-ink: var(--g-blue-ink);
   --color-g-red: var(--g-red);
   --color-g-yellow: var(--g-yellow);
   --color-g-green: var(--g-green);
@@ -101,6 +102,8 @@
 
   /* single orange family — token names kept for continuity */
   --g-blue: oklch(0.667 0.187 42); /* core orange #F26522 */
+  /* deeper orange for small text and white-on-orange buttons (WCAG AA 4.5:1) */
+  --g-blue-ink: #c4460f;
   --g-red: oklch(0.545 0.168 38); /* deep orange */
   --g-yellow: oklch(0.828 0.115 66); /* light orange */
   --g-green: oklch(0.735 0.163 55); /* warm orange */
@@ -344,7 +347,7 @@
   font-size: 0.6875rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  color: color-mix(in oklab, var(--ink) 45%, transparent);
+  color: var(--muted-foreground);
 }
 
 /* outlined pill button with accent chevron chip */

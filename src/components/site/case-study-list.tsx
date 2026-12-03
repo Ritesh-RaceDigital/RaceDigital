@@ -71,7 +71,7 @@ export function CaseStudyList({ studies }: { studies: CaseStudy[] }) {
 
             <div>
               <p className="text-[1.05rem] leading-relaxed">
-                {c.headline} <span className="text-g-blue">{c.accent}</span>
+                {c.headline} <span className="text-g-blue-ink">{c.accent}</span>
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.summary}</p>
               <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
