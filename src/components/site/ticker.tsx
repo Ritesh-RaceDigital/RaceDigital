@@ -36,7 +36,7 @@ export function Ticker() {
               {expertise.map((e) => (
                 <span
                   key={e + dup}
-                  className="flex items-center gap-3 whitespace-nowrap font-display text-base font-extrabold tracking-tight text-muted-foreground/70 transition-colors hover:text-foreground sm:text-lg"
+                  className="flex items-center gap-3 whitespace-nowrap font-display text-base font-extrabold tracking-tight text-muted-foreground transition-colors hover:text-foreground sm:text-lg"
                 >
                   {e}
                   <i className="size-1.5 rounded-full bg-g-blue/60" />

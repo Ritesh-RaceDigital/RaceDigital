@@ -8,7 +8,7 @@ const socials = [
 
 export function TopBar() {
   return (
-    <div className="bg-foreground text-background">
+    <aside aria-label="Contact details and social links" className="bg-foreground text-background">
       <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-x-6 gap-y-1.5 px-5 py-2 text-[0.78rem] md:px-8">
         <div className="flex items-center gap-5">
           <a
@@ -40,6 +40,6 @@ export function TopBar() {
           ))}
         </div>
       </div>
-    </div>
+    </aside>
   );
 }

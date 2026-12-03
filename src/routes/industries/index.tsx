@@ -82,6 +82,7 @@ function IndustriesIndex() {
                   <Link
                     to="/case-studies/$slug"
                     params={{ slug: caseStudy.slug }}
+                    aria-label={`Read the ${caseStudy.client} case study`}
                     className="pill-chip mt-1 shrink-0 transition-transform duration-300 group-hover:translate-x-1"
                   >
                     <ChevronRight className="size-4" strokeWidth={2.4} />
