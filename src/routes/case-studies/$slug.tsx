@@ -81,6 +81,8 @@ function CaseStudyRoute() {
   const pool = caseStudies.filter((c) => c.slug !== study.slug);
   const sameService = pool.filter((c) => c.serviceSlugs.some((s) => study.serviceSlugs.includes(s)));
   const others = [...sameService, ...pool.filter((c) => !sameService.includes(c))].slice(0, 3);
+  const tables = study.comparison ? [study.comparison].flat() : [];
+  const charts = study.monthly ? [study.monthly].flat() : [];
   const snap = study.snapshot;
   const snapRows = snap
     ? ([
@@ -186,6 +188,8 @@ function CaseStudyRoute() {
                       src={g.src}
                       alt={g.caption}
                       loading="lazy"
+                      width={g.width}
+                      height={g.height}
                       className="h-auto w-full rounded-xl"
                     />
                   </div>
@@ -252,18 +256,28 @@ function CaseStudyRoute() {
 
       )}
 
-      {/* Results: table, chart, source line */}
-      {(study.comparison || study.monthly || study.source) && (
+      {/* Results: tables, charts, source line */}
+      {(tables.length > 0 || charts.length > 0 || study.source) && (
         <section className="mx-auto max-w-[1440px] px-5 py-16 md:px-8 md:py-24">
           <Reveal>
             <p className="tag">The results</p>
           </Reveal>
-          <div className={`mt-8 grid gap-10 ${study.comparison && study.monthly ? "lg:grid-cols-2" : ""}`}>
-            {study.comparison && <ComparisonTable data={study.comparison} />}
-            {study.monthly && <MonthlyChart data={study.monthly} />}
-          </div>
+          {tables.length > 0 && (
+            <div className="mt-8 space-y-10">
+              {tables.map((t) => (
+                <ComparisonTable key={t.caption} data={t} />
+              ))}
+            </div>
+          )}
+          {charts.length > 0 && (
+            <div className={`mt-12 grid gap-12 ${charts.length > 1 ? "lg:grid-cols-2" : ""}`}>
+              {charts.map((c) => (
+                <MonthlyChart key={c.title} data={c} />
+              ))}
+            </div>
+          )}
           {study.source && (
-            <p className="mt-8 border-t border-border pt-4 text-sm text-muted-foreground">{study.source}</p>
+            <p className="mt-10 border-t border-border pt-4 text-sm text-muted-foreground">{study.source}</p>
           )}
         </section>
       )}

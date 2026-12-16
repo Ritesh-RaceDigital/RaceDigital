@@ -31,7 +31,22 @@ import toyotaImg from "@/assets/cases/toyota-dealership.jpg";
 import cupuleImg from "@/assets/cases/the-cupule-wedding-venue.jpg";
 import homeDecorImg from "@/assets/cases/d2c-home-decor.jpg";
 import manufacturingImg from "@/assets/cases/b2b-manufacturing.jpg";
+import agfBeforeImg from "@/assets/cases/agf-before.webp";
+import agfAfterImg from "@/assets/cases/agf-after.webp";
+import agfRecoveryImg from "@/assets/cases/agf-recovery.webp";
+import albionshireOverviewImg from "@/assets/cases/albionshire-overview.webp";
 import healthcareImg from "@/assets/cases/healthcare-clinic-network.jpg";
+
+export type Comparison = { caption: string; head: string[]; rows: string[][]; note?: string };
+export type MonthlySeries = {
+  title: string;
+  /** Prefix/suffix for value labels, e.g. { prefix: "US$" } or { suffix: "%" }. */
+  prefix?: string;
+  suffix?: string;
+  points: { label: string; value: number; tone?: "muted" | "brand" | "flag" }[];
+  legend?: { label: string; tone: "muted" | "brand" | "flag" }[];
+  note?: string;
+};
 
 export type CaseStudy = {
   slug: string;
@@ -42,7 +57,7 @@ export type CaseStudy = {
   /** CSS object-position for the featured image crop, e.g. "75% center". */
   imageFocus?: string;
   /** Real screenshots (analytics, ads dashboards, Google results) shown on the detail page. */
-  gallery?: { src: string; caption: string }[];
+  gallery?: { src: string; caption: string; width?: number; height?: number }[];
   client: string;
   anonymized?: boolean;
   industry: string;
@@ -62,9 +77,9 @@ export type CaseStudy = {
   /** Snapshot box. Each empty field is hidden. */
   snapshot?: { start?: string; duration?: string; channels?: string; source?: string; team?: string };
   /** Before/after table (e.g. previous agency vs Race Digital). */
-  comparison?: { caption: string; head: string[]; rows: string[][]; note?: string };
+  comparison?: Comparison | Comparison[];
   /** Monthly series drawn as an SVG bar chart. `flag` marks a month in red (e.g. zero conversions). */
-  monthly?: { title: string; unit?: string; points: { label: string; value: number; flag?: boolean }[]; note?: string };
+  monthly?: MonthlySeries | MonthlySeries[];
   /** "Source:" line: account, date range and metric definitions. */
   source?: string;
   /** Descriptive-named PDF in /public/case-studies, if one exists. */
@@ -82,43 +97,128 @@ export const caseStudies: CaseStudy[] = [
     client: "Albionshire Diagnostics",
     industry: "E-commerce",
     location: "United Kingdom",
-    duration: "3.5 months",
-    headline: "How we held revenue at £29.2K on 81% less ad spend and lifted ROAS from 293% to",
+    duration: "1 Sep – 15 Dec 2026",
+    headline: "Same revenue, one-fifth of the ad spend: Google Ads ROAS up from 293% to",
     accent: "1,507%.",
     summary:
-      "After Race Digital took over its Google Ads, Albionshire Diagnostics generated the same £29.2K revenue on 81% less spend. ROAS rose from 293% to 1,507% and cost per conversion fell from £31.34 to £13.28.",
+      "Albionshire Diagnostics, a Yorkshire retailer of car, motorcycle and truck diagnostic tools, relaunched Google Ads with Race Digital in September 2026. In 3.5 months it matched the £29K of conversion value the previous agency produced over about 17 months of spend, on 81% less budget.",
     challenge: [
-      "Under the previous agency, the account returned a 293% ROAS and each conversion cost £31.34, measured across 17 months.",
+      "Albionshire Diagnostics (albionshire.co.uk) sells iCarsoft, ANCEL and TOPDON scanners to garages and DIY owners across the UK. From 2023 to early 2025 its Google Ads account was run by another agency, with budget spread across 11 campaigns. A Display campaign and a competitor-conquesting Performance Max campaign together spent £1,467 without a single recorded conversion.",
+      "From August 2024 to January 2025 the account spent £3,241 over six months with zero recorded conversions. Ads were then switched off for around a year and a half.",
+      "The goal was to restart Google Ads profitably in a crowded marketplace where Amazon.co.uk competes on the same product searches, and to make every pound of spend traceable to sales.",
     ],
-    approach: [],
+    approach: [
+      {
+        title: "Started from the account's own history",
+        note: "We worked out which campaigns and products had actually produced revenue, and which had only produced clicks.",
+      },
+      {
+        title: "From 11 campaigns to 2",
+        note: "We rebuilt the account around two focused Performance Max campaigns, so budget concentrated where buying intent was highest instead of being spread thin.",
+      },
+      {
+        title: "No more spend without returns",
+        note: "Display, competitor conquesting and the small brand campaigns that had produced little or no revenue were left off. Every pound now goes to campaigns built to sell.",
+      },
+      {
+        title: "Led with the right products",
+        note: "One campaign is built around the iCarsoft range, the other around the ANCEL DS600 BT. Average order value more than doubled, from £92 to £200.",
+      },
+    ],
     results: [
-      { value: "1,507%", was: "293%", label: "Return on ad spend (ROAS)" },
-      { value: "£13.28", was: "£31.34", label: "Cost per conversion" },
-      { value: "81% less", label: "Ad spend for the same £29.2K revenue" },
+      { value: "1,507%", was: "293%", label: "Return on ad spend (5.1x higher)" },
+      { value: "£1,939", was: "£9,978", label: "Ad spend (81% less)" },
+      { value: "£29,218", was: "£29,276", label: "Conversion value, in 3.5 months instead of about 17" },
+      { value: "£13.28", was: "£31.34", label: "Cost per conversion (58% lower)" },
     ],
     outcome: [
-      "The same £29.2K of revenue now costs 81% less to generate, so every pound of budget works harder.",
+      "In three and a half months, Race Digital matched the revenue the previous agency produced over almost two years, while spending under a fifth as much.",
+      "A smaller, sharper account, two Performance Max campaigns built around proven products, turned Google Ads from a cost centre into Albionshire's most efficient sales channel, with £15 back for every £1 spent.",
     ],
-    comparison: {
-      caption: "Previous agency vs Race Digital",
-      head: ["Metric", "Previous agency (17 months)", "Race Digital (3.5 months)"],
-      rows: [
-        ["ROAS", "293%", "1,507%"],
-        ["Cost per conversion", "£31.34", "£13.28"],
-        ["Revenue", "£29.2K", "£29.2K"],
-        ["Ad spend", "Baseline", "81% lower"],
+    comparison: [
+      {
+        caption: "Before vs after",
+        head: ["Metric", "Previous agency (Feb 2023 – Jan 2025)", "Race Digital (1 Sep – 15 Dec 2026)", "Change"],
+        rows: [
+          ["Ad spend", "£9,978.09", "£1,938.83", "−81%"],
+          ["Conversion value", "£29,276.40", "£29,217.99", "Level"],
+          ["ROAS (conversion value ÷ cost)", "293%", "1,507%", "5.1x"],
+          ["Conversions", "318", "146", "−54%"],
+          ["Cost per conversion", "£31.34", "£13.28", "−58%"],
+          ["Average order value", "£91.94", "£200.12", "2.2x"],
+          ["Conversion rate", "1.49%", "3.78%", "2.5x"],
+          ["Click-through rate", "1.03%", "2.04%", "2.0x"],
+          ["Clicks", "21,325", "3,858", "Fewer, better clicks"],
+          ["Average CPC", "£0.47", "£0.50", "Similar"],
+        ],
+        note: "The previous agency's figures cover about 17 months with active spend. Race Digital's cover 3.5 months.",
+      },
+      {
+        caption: "Campaign results, 1 Sep – 15 Dec 2026",
+        head: ["Campaign", "Spend", "Clicks", "Conversions", "Conv. value", "ROAS"],
+        rows: [
+          ["PMax · iCarsoft Specific", "£1,638.94", "3,381", "128", "£27,234.68", "1,662%"],
+          ["PMax · ANCEL DS600 BT", "£299.89", "477", "18", "£1,983.31", "661%"],
+          ["Total", "£1,938.83", "3,858", "146", "£29,217.99", "1,507%"],
+        ],
+      },
+    ],
+    monthly: {
+      title: "Monthly ROAS, every month with ad spend",
+      suffix: "%",
+      points: [
+        { label: "Apr 23", value: 104, tone: "muted" },
+        { label: "May 23", value: 320, tone: "muted" },
+        { label: "Jun 23", value: 381, tone: "muted" },
+        { label: "Jul 23", value: 749, tone: "muted" },
+        { label: "Jan 24", value: 472, tone: "muted" },
+        { label: "Feb 24", value: 569, tone: "muted" },
+        { label: "Mar 24", value: 469, tone: "muted" },
+        { label: "Apr 24", value: 415, tone: "muted" },
+        { label: "May 24", value: 456, tone: "muted" },
+        { label: "Jun 24", value: 669, tone: "muted" },
+        { label: "Jul 24", value: 271, tone: "muted" },
+        { label: "Aug 24", value: 0, tone: "flag" },
+        { label: "Sep 24", value: 0, tone: "flag" },
+        { label: "Oct 24", value: 0, tone: "flag" },
+        { label: "Nov 24", value: 0, tone: "flag" },
+        { label: "Dec 24", value: 0, tone: "flag" },
+        { label: "Jan 25", value: 0, tone: "flag" },
+        { label: "Sep 26", value: 1916, tone: "brand" },
+        { label: "Oct 26", value: 1953, tone: "brand" },
+        { label: "Nov 26", value: 1485, tone: "brand" },
       ],
-      note: "Comparison windows differ: 17 months for the previous agency versus 3.5 months for Race Digital.",
+      legend: [
+        { label: "Previous agency", tone: "muted" },
+        { label: "Spend with no recorded conversions", tone: "flag" },
+        { label: "Race Digital", tone: "brand" },
+      ],
+      note: "Months with no ad spend are left out. Red markers are months where money was spent and no conversions were recorded. Chart runs to November 2026.",
     },
+    gallery: [
+      {
+        src: albionshireOverviewImg,
+        caption:
+          "Google Ads overview, Feb 2023 – Dec 2026. The red line is ROAS; the spike on the right is Race Digital's relaunch.",
+        width: 2822,
+        height: 1438,
+      },
+    ],
     source:
-      "Source: Albionshire Diagnostics Google Ads account. ROAS = conversion value ÷ cost. Windows: 17 months (previous agency) vs 3.5 months (Race Digital).",
-    snapshot: { duration: "3.5 months", channels: "Google Ads" },
+      "Source: Albionshire Google Ads account. ROAS = conversion value ÷ cost. Previous agency: 1 Feb 2023 – 31 Jan 2025 (about 17 months with active spend). Race Digital: 1 Sep – 15 Dec 2026 (3.5 months).",
+    snapshot: {
+      start: "1 Sep 2026",
+      duration: "3.5 months (to 15 Dec 2026)",
+      channels: "Google Ads, Performance Max",
+      source: "Albionshire Google Ads account",
+    },
+    pdf: "/case-studies/google-ads-case-study-albionshire-diagnostics.pdf",
     published: "2026-12-15",
-    modified: "2026-12-15",
+    modified: "2026-12-16",
     serviceSlugs: ["ppc-services-ahmedabad"],
     metaTitle: "Google Ads Case Study: ROAS 293% to 1,507% | Race Digital",
     metaDescription:
-      "Same £29.2K revenue on 81% less spend. How Race Digital lifted Albionshire Diagnostics' Google Ads ROAS from 293% to 1,507% and cut cost per conversion from £31.34 to £13.28.",
+      "Albionshire Diagnostics matched £29K in conversion value on 81% less ad spend. See how Race Digital lifted Google Ads ROAS from 293% to 1,507%.",
   },
   {
     slug: "google-ad-grants-american-go-foundation",
@@ -127,41 +227,142 @@ export const caseStudies: CaseStudy[] = [
     industry: "Nonprofit",
     location: "United States",
     duration: "1 Sep – 15 Dec 2026",
-    headline: "How a revived Google Ad Grant delivered 1,149 program actions at",
-    accent: "US$1.75 each.",
+    headline: "How we revived a dormant Google Ad Grant and cut cost per action from US$8.62 to",
+    accent: "US$1.75.",
     summary:
-      "American Go Foundation's Google Ad Grants account needed two suspensions resolved and a cost per action of US$8.62 brought down. Between 1 September and 15 December 2026 it produced 1,149 program actions at US$1.75 each, with US$0 media cost.",
+      "The American Go Foundation's Google Ad Grant, worth up to US$10,000 a month, had not served an ad since early 2018 and had been deactivated by Google. After two suspensions were resolved, the account drove 1,149 tracked program actions in 3.5 months at no media cost to AGF.",
     challenge: [
-      "The Google Ad Grants account had two suspensions to resolve, and cost per action stood at US$8.62.",
+      "The American Go Foundation (AGF) is a US 501(c)(3) nonprofit that brings the board game Go to schools, libraries and youth programs. When AGF came to us in August 2026, its Google Ad Grant was doing nothing: the account had not served a single ad since early 2018.",
+      "In 2016 and 2017 the account spent US$136,050 and served 3.16 million impressions with zero conversions tracked. Ads then stopped in early 2018, and the grant went unused for 8.5 years.",
+      "Google had deactivated the account for account management policy: too few active ad groups and ads, single-word keywords and no smart bidding strategy. Our first support case took six follow-ups and three weeks before Google replied with the fixes required.",
+      "A second deactivation followed in November under the website policy, with no reason given in the notice. A recently restructured website also left some ads and sitelinks pointing at old or broken page addresses.",
     ],
     approach: [
       {
-        title: "Resolved two account suspensions",
-        note: "Both Google Ad Grants suspensions were cleared so the account could serve ads again.",
+        title: "Persistent support escalation",
+        note: "We kept the Google support case moving until it named specific fixes, then made them within four days.",
+      },
+      {
+        title: "Compliant campaign rebuild",
+        note: "We built a new Search campaign with two active ad groups, each with two Responsive Search Ads, and paused every legacy campaign.",
+      },
+      {
+        title: "Keyword clean-up",
+        note: "We removed all single-word keywords and replaced them with multi-word, mission-led search phrases.",
+      },
+      {
+        title: "Smart Bidding",
+        note: "We moved the account to Maximize Conversions, the bidding strategy Ad Grants requires. Google confirmed full compliance on 3 September 2026 and restored the US$10,000 monthly limit.",
+      },
+      {
+        title: "Mission-based conversion tracking",
+        note: "We connected Google Analytics 4 and imported two actions that show real program interest: Learn to Play page views and click-throughs to the Kids Go Server.",
+      },
+      {
+        title: "Website policy fixes",
+        note: "We added AGF's legal name, 501(c)(3) status, EIN and mailing address to every page, clarified the nonprofit Store, fixed broken links and sped up the homepage on mobile.",
+      },
+      {
+        title: "Domain compliance",
+        note: "We moved ads and a sitelink off kidsgoserver.com, a domain not approved on the grant, to a matching agfgo.org page, and audited every ad and asset. The account was reinstated on 26 November, about five and a half hours after we confirmed the fix.",
+      },
+      {
+        title: "Ongoing optimisation",
+        note: "We refined ad groups and search terms while Smart Bidding learned, bringing cost per action down month on month.",
       },
     ],
     results: [
-      { value: "1,149", label: "Program actions", range: "1 Sep – 15 Dec 2026" },
-      { value: "US$1.75", was: "US$8.62", label: "Cost per action" },
-      { value: "2", label: "Suspensions resolved" },
-      { value: "US$0", label: "Media cost" },
+      { value: "1,149", label: "Program actions tracked", range: "1 Sep – 15 Dec 2026" },
+      { value: "US$1.75", was: "US$8.62", label: "Cost per action (80% lower)" },
+      { value: "2", label: "Policy suspensions resolved" },
+      { value: "US$0", label: "Media cost to AGF (US$4,831 covered by the grant)" },
     ],
     outcome: [
-      "In three and a half months the grant produced 1,149 program actions at no media cost, and cost per action fell from US$8.62 to US$1.75.",
+      "AGF's grant had been sitting unused for over eight years, and the spend before that had never been measured. By resolving two suspensions, rebuilding the account around Ad Grants policy and tracking actions tied to AGF's mission, we turned free advertising into a working channel for the foundation.",
+      "Cost per program action fell from US$8.62 to US$1.75 in three and a half months, at no media cost to AGF. The account earned 2,204 clicks from 30,105 impressions at a 7.32% click-through rate, above the 5% minimum Google sets for Ad Grants, and 52% of clicks led to a tracked program action.",
     ],
-    source: "Source: American Go Foundation Google Ad Grants account, 1 Sep – 15 Dec 2026.",
+    comparison: [
+      {
+        caption: "Monthly performance",
+        head: ["Month (2026)", "Impressions", "Clicks", "CTR", "Grant spend", "Program actions", "Cost / action"],
+        rows: [
+          ["September", "3,699", "270", "7.30%", "US$1,004", "116.5", "US$8.62"],
+          ["October", "8,919", "737", "8.26%", "US$1,335", "160.5", "US$8.32"],
+          ["November", "11,893", "717", "6.03%", "US$1,568", "343", "US$4.57"],
+          ["December (1–15)", "5,595", "480", "8.58%", "US$924", "529", "US$1.75"],
+          ["Total", "30,105", "2,204", "7.32%", "US$4,831", "1,149", "US$4.20"],
+        ],
+        note: "Program actions = 665 Learn to Play page views + 484 Kids Go Server click-throughs, tracked via Google Analytics 4.",
+      },
+      {
+        caption: "Before and after",
+        head: ["", "2016 to 2017", "2018 to Aug 2026", "Sep to Dec 2026"],
+        rows: [
+          ["Account status", "Active", "Dormant, then suspended", "Compliant and serving"],
+          ["Grant spend", "US$136,050", "None after early 2018", "US$4,831"],
+          ["Conversion tracking", "None", "None", "GA4 program actions"],
+          ["Tracked actions", "0", "0", "1,149"],
+          ["Cost per action", "Unknown", "–", "US$4.20 overall, US$1.75 in December"],
+        ],
+      },
+    ],
+    monthly: [
+      {
+        title: "Program actions per month",
+        points: [
+          { label: "Sep", value: 116.5, tone: "muted" },
+          { label: "Oct", value: 160.5, tone: "muted" },
+          { label: "Nov", value: 343, tone: "muted" },
+          { label: "Dec 1–15", value: 529, tone: "brand" },
+        ],
+        note: "The first half of December alone delivered more program actions than any full month before it. November includes an eight-day suspension (18 to 26 November).",
+      },
+      {
+        title: "Cost per program action (US$)",
+        prefix: "US$",
+        points: [
+          { label: "Sep", value: 8.62, tone: "muted" },
+          { label: "Oct", value: 8.32, tone: "muted" },
+          { label: "Nov", value: 4.57, tone: "muted" },
+          { label: "Dec 1–15", value: 1.75, tone: "brand" },
+        ],
+      },
+    ],
+    gallery: [
+      {
+        src: agfBeforeImg,
+        caption: "Before: 1 Jan 2016 – 31 Dec 2017. US$136,049.52 of grant spend and 0 conversions tracked. The account then went dormant for over eight years.",
+        width: 1568,
+        height: 701,
+      },
+      {
+        src: agfAfterImg,
+        caption: "After: 1 Sep – 15 Dec 2026. 1,149 conversions tracked on US$4,831.35 of grant spend, rising through the period.",
+        width: 1568,
+        height: 701,
+      },
+      {
+        src: agfRecoveryImg,
+        caption: "Recovery after suspension, last 30 days. The flat line is the November website-policy suspension; ads resumed once Google reinstated the account, and diagnostics now show no outstanding issues.",
+        width: 1568,
+        height: 781,
+      },
+    ],
+    source:
+      "Source: AGF Google Ads account, 15 December 2026. Program actions = 665 Learn to Play page views + 484 Kids Go Server click-throughs, tracked via Google Analytics 4.",
     snapshot: {
-      start: "1 Sep 2026",
-      duration: "To 15 Dec 2026",
-      channels: "Google Ad Grants",
-      source: "Google Ad Grants account",
+      start: "Aug 2026",
+      duration: "Data to 15 Dec 2026",
+      channels: "Google Ad Grants, GA4 tracking, website policy fixes",
+      source: "AGF Google Ads account",
     },
+    pdf: "/case-studies/google-ad-grants-case-study-american-go-foundation.pdf",
     published: "2026-12-15",
-    modified: "2026-12-15",
+    modified: "2026-12-16",
     serviceSlugs: ["google-ad-grants-nonprofits", "ppc-services-ahmedabad"],
-    metaTitle: "Google Ad Grants Case Study: 1,149 Actions at US$1.75 | Race Digital",
+    metaTitle: "Google Ad Grants Revival: 1,149 Actions | Race Digital",
     metaDescription:
-      "How Race Digital revived American Go Foundation's Google Ad Grant: 1,149 program actions, cost per action cut from US$8.62 to US$1.75, two suspensions resolved, US$0 media cost.",
+      "How Race Digital revived a dormant Google Ad Grant for the American Go Foundation: 1,149 program actions and cost per action cut from US$8.62 to US$1.75.",
   },
   {
     slug: "wordpress-malware-recovery",
