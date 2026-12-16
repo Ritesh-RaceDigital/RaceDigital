@@ -19,11 +19,14 @@ export type ServiceContent = {
   faqNote: string;
   metaTitle: string;
   metaDescription: string;
+  /** Case studies shown as proof, in order. Falls back to the first matching case study. */
+  proofSlugs?: string[];
 };
 
 export const services: ServiceContent[] = [
   {
     slug: "seo",
+    proofSlugs: ["naan-kabob", "beatroute", "london-door-company", "search-ai-visibility-audit"],
     nav: "SEO",
     eyebrow: "search engine optimisation",
     title: "SEO strategies that drive",
@@ -127,6 +130,7 @@ export const services: ServiceContent[] = [
   },
   {
     slug: "ppc-services-ahmedabad",
+    proofSlugs: ["google-ads-albionshire", "google-ad-grants-american-go-foundation"],
     nav: "PPC Services in Ahmedabad",
     eyebrow: "ppc & google ads · ahmedabad",
     title: "PPC Services in",
@@ -243,6 +247,7 @@ export const services: ServiceContent[] = [
   },
   {
     slug: "paid-social-ads",
+    proofSlugs: ["warranty67", "brooklyn-fitboxing", "origin-property"],
     nav: "Paid Social Ads",
     eyebrow: "paid social advertising",
     title: "Drive conversions through",
@@ -524,6 +529,7 @@ export const services: ServiceContent[] = [
   },
   {
     slug: "web-design",
+    proofSlugs: ["wordpress-malware-recovery"],
     nav: "Web Design",
     eyebrow: "web design & ux",
     title: "Websites built to",
@@ -620,6 +626,150 @@ export const services: ServiceContent[] = [
     metaTitle: "Web Design Agency in Ahmedabad, India — Race Digital",
     metaDescription:
       "Professional web design and UX from Race Digital. Custom websites, e-commerce builds and redesigns that load fast, rank well and convert visitors.",
+  },
+  {
+    slug: "google-ad-grants-nonprofits",
+    proofSlugs: ["google-ad-grants-american-go-foundation"],
+    nav: "Google Ad Grants for Nonprofits",
+    eyebrow: "google ad grants · nonprofits",
+    title: "Google Ad Grants management for",
+    accent: "nonprofits.",
+    intro:
+      "Eligible nonprofits can run Google Search ads at no media cost through Google Ad Grants. We set up, revive and manage grant accounts so the free budget turns into volunteers, donors and program sign-ups.",
+    bullets: [
+      "Suspended or underperforming grant accounts revived",
+      "Campaigns built around program actions, not clicks",
+      "Cost per action tracked from day one",
+    ],
+    aside: "A free media budget only helps if someone is steering it.",
+    lead: {
+      heading: "Make the grant work as hard as a paid budget",
+      body: [
+        "Google Ad Grants gives eligible nonprofits search advertising at no media cost, but the programme has strict account-quality rules, and accounts that slip can be suspended.",
+        "We keep the account compliant and aim it at the actions your organisation cares about. For the American Go Foundation that meant resolving two suspensions and producing 1,149 program actions at US$1.75 each between 1 September and 15 December 2026.",
+      ],
+    },
+    offeringsHeading: "What we handle for grant accounts",
+    offeringsAside: "Compliance and performance, together.",
+    offerings: [
+      {
+        title: "Suspension recovery",
+        note: "We diagnose why an account was suspended, fix the cause and handle the reinstatement.",
+      },
+      {
+        title: "Campaign and keyword rebuild",
+        note: "Account structure and keywords rebuilt around the actions that matter to your programmes.",
+      },
+      {
+        title: "Conversion tracking",
+        note: "Program actions tracked properly so cost per action is a number you can trust.",
+      },
+      {
+        title: "Monthly reporting",
+        note: "Plain-language reports covering actions, cost per action and the next month's plan.",
+      },
+    ],
+    reasonsHeading: "Why nonprofits choose Race Digital",
+    reasons: [
+      {
+        title: "Measured outcomes",
+        note: "We report cost per action against a stated baseline and date range.",
+      },
+      {
+        title: "Transparent reporting",
+        note: "You see the same account data we do.",
+      },
+    ],
+    faqNote: "Quick answers about Google Ad Grants.",
+    faqs: [
+      {
+        q: "Can any nonprofit use Google Ad Grants?",
+        a: "Google sets eligibility rules for the programme. We can review your organisation and account against them before you commit to anything.",
+      },
+      {
+        q: "Do you also manage paid Google Ads for nonprofits?",
+        a: "Yes. We can run a paid budget alongside the grant if you want to reach beyond the grant's limits.",
+      },
+      {
+        q: "My grant account was suspended. Can you help?",
+        a: "Yes. Resolving suspensions is part of the work. We resolved two for the American Go Foundation.",
+      },
+    ],
+    metaTitle: "Google Ad Grants Management for Nonprofits | Race Digital",
+    metaDescription:
+      "Google Ad Grants management for nonprofits: suspension recovery, campaign rebuilds and cost-per-action tracking. 1,149 program actions at US$1.75 each for one client.",
+  },
+  {
+    slug: "ai-search-visibility-audit",
+    proofSlugs: ["search-ai-visibility-audit"],
+    nav: "AI Search Visibility (AEO/GEO) Audit",
+    eyebrow: "aeo · geo · ai search",
+    title: "AI search visibility audit:",
+    accent: "be the answer, not just a link.",
+    intro:
+      "People now ask AI assistants where to book, buy and hire. We audit how often AI answers name your business, how you rank for the non-brand searches that bring new customers, and which fixes matter first.",
+    bullets: [
+      "Every check logged with a screenshot",
+      "Root causes, not a list of symptoms",
+      "A prioritised fix list",
+    ],
+    aside: "Being recommended by AI and being found on Google are different problems.",
+    lead: {
+      heading: "See where AI and Google disagree about your business",
+      body: [
+        "A business can be recommended often by AI assistants and still be invisible on Google for the searches that bring new customers. Our audit measures both.",
+        "For a Guatemala adventure tour operator we logged 312 checks, found 7 root causes and prioritised 30 fixes. The business was named in 135 of 192 AI answers but reached page one for only 6 of 104 non-brand searches.",
+      ],
+    },
+    offeringsHeading: "What the audit covers",
+    offeringsAside: "Evidence first, then fixes.",
+    offerings: [
+      {
+        title: "AI answer tracking",
+        note: "We run a fixed set of questions through AI assistants and record whether and how your business is named.",
+      },
+      {
+        title: "Non-brand search check",
+        note: "We test the non-brand searches your customers use and record where you rank.",
+      },
+      {
+        title: "Root-cause analysis",
+        note: "Findings are grouped into causes so one fix can clear many symptoms.",
+      },
+      {
+        title: "Prioritised fix list",
+        note: "Every fix is ranked so your team or ours knows what to ship first.",
+      },
+    ],
+    reasonsHeading: "Why an evidence-led audit",
+    reasons: [
+      {
+        title: "Screenshots for every check",
+        note: "Nothing in the report is asserted without evidence you can inspect.",
+      },
+      {
+        title: "Built on real rankings",
+        note: "We measure actual search positions, not estimates.",
+      },
+    ],
+    faqNote: "Quick answers about AEO and GEO.",
+    faqs: [
+      {
+        q: "What are AEO and GEO?",
+        a: "Answer engine optimisation and generative engine optimisation. Both aim to get your business named in answers from AI assistants and AI search results.",
+      },
+      {
+        q: "Does this replace SEO?",
+        a: "No. The audit covers both AI answers and classic Google rankings, because the same fixes often help both.",
+      },
+      {
+        q: "Can you also implement the fixes?",
+        a: "Yes. We can hand the list to your team or work through it with you.",
+      },
+    ],
+    metaTitle: "AI Search Visibility (AEO/GEO) Audit | Race Digital",
+    metaDescription:
+      "AI search visibility audit: 312 checks, 7 root causes, 30 prioritised fixes. See how often AI names your business and where you rank on non-brand Google searches.",
   },
 ];
 

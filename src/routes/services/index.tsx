@@ -36,7 +36,7 @@ function ServicesIndex() {
     <PageShell>
       <PageHero
         eyebrow="what we do"
-        title="Six disciplines,"
+        title="Eight disciplines,"
         accent="one growth plan."
         intro="We don't sell channels in isolation. Search, paid media, content and web are planned together, so every rupee you spend makes the next one work harder."
         bullets={[

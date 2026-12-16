@@ -47,14 +47,28 @@ export type CaseStudy = {
   anonymized?: boolean;
   industry: string;
   location: string;
-  duration: string;
+  /** Engagement length or date range. Hidden when empty. */
+  duration?: string;
   headline: string;
   accent: string;
   summary: string;
   challenge: string[];
   approach: { title: string; note: string }[];
-  results: { value: string; label: string }[];
+  /** `was` is the baseline shown as "was → now". Cards and detail page read the same fields. */
+  results: { value: string; label: string; was?: string; range?: string }[];
   outcome: string[];
+  published?: string;
+  modified?: string;
+  /** Snapshot box. Each empty field is hidden. */
+  snapshot?: { start?: string; duration?: string; channels?: string; source?: string; team?: string };
+  /** Before/after table (e.g. previous agency vs Race Digital). */
+  comparison?: { caption: string; head: string[]; rows: string[][]; note?: string };
+  /** Monthly series drawn as an SVG bar chart. `flag` marks a month in red (e.g. zero conversions). */
+  monthly?: { title: string; unit?: string; points: { label: string; value: number; flag?: boolean }[]; note?: string };
+  /** "Source:" line: account, date range and metric definitions. */
+  source?: string;
+  /** Descriptive-named PDF in /public/case-studies, if one exists. */
+  pdf?: string;
   quote?: { text: string; who: string };
   serviceSlugs: string[];
   metaTitle: string;
@@ -62,6 +76,174 @@ export type CaseStudy = {
 };
 
 export const caseStudies: CaseStudy[] = [
+  {
+    slug: "google-ads-albionshire",
+    image: "/cases/google-ads-albionshire.svg",
+    client: "Albionshire Diagnostics",
+    industry: "E-commerce",
+    location: "United Kingdom",
+    duration: "3.5 months",
+    headline: "How we held revenue at £29.2K on 81% less ad spend and lifted ROAS from 293% to",
+    accent: "1,507%.",
+    summary:
+      "After Race Digital took over its Google Ads, Albionshire Diagnostics generated the same £29.2K revenue on 81% less spend. ROAS rose from 293% to 1,507% and cost per conversion fell from £31.34 to £13.28.",
+    challenge: [
+      "Under the previous agency, the account returned a 293% ROAS and each conversion cost £31.34, measured across 17 months.",
+    ],
+    approach: [],
+    results: [
+      { value: "1,507%", was: "293%", label: "Return on ad spend (ROAS)" },
+      { value: "£13.28", was: "£31.34", label: "Cost per conversion" },
+      { value: "81% less", label: "Ad spend for the same £29.2K revenue" },
+    ],
+    outcome: [
+      "The same £29.2K of revenue now costs 81% less to generate, so every pound of budget works harder.",
+    ],
+    comparison: {
+      caption: "Previous agency vs Race Digital",
+      head: ["Metric", "Previous agency (17 months)", "Race Digital (3.5 months)"],
+      rows: [
+        ["ROAS", "293%", "1,507%"],
+        ["Cost per conversion", "£31.34", "£13.28"],
+        ["Revenue", "£29.2K", "£29.2K"],
+        ["Ad spend", "Baseline", "81% lower"],
+      ],
+      note: "Comparison windows differ: 17 months for the previous agency versus 3.5 months for Race Digital.",
+    },
+    source:
+      "Source: Albionshire Diagnostics Google Ads account. ROAS = conversion value ÷ cost. Windows: 17 months (previous agency) vs 3.5 months (Race Digital).",
+    snapshot: { duration: "3.5 months", channels: "Google Ads" },
+    published: "2026-12-15",
+    modified: "2026-12-15",
+    serviceSlugs: ["ppc-services-ahmedabad"],
+    metaTitle: "Google Ads Case Study: ROAS 293% to 1,507% | Race Digital",
+    metaDescription:
+      "Same £29.2K revenue on 81% less spend. How Race Digital lifted Albionshire Diagnostics' Google Ads ROAS from 293% to 1,507% and cut cost per conversion from £31.34 to £13.28.",
+  },
+  {
+    slug: "google-ad-grants-american-go-foundation",
+    image: "/cases/google-ad-grants-american-go-foundation.svg",
+    client: "American Go Foundation",
+    industry: "Nonprofit",
+    location: "United States",
+    duration: "1 Sep – 15 Dec 2026",
+    headline: "How a revived Google Ad Grant delivered 1,149 program actions at",
+    accent: "US$1.75 each.",
+    summary:
+      "American Go Foundation's Google Ad Grants account needed two suspensions resolved and a cost per action of US$8.62 brought down. Between 1 September and 15 December 2026 it produced 1,149 program actions at US$1.75 each, with US$0 media cost.",
+    challenge: [
+      "The Google Ad Grants account had two suspensions to resolve, and cost per action stood at US$8.62.",
+    ],
+    approach: [
+      {
+        title: "Resolved two account suspensions",
+        note: "Both Google Ad Grants suspensions were cleared so the account could serve ads again.",
+      },
+    ],
+    results: [
+      { value: "1,149", label: "Program actions", range: "1 Sep – 15 Dec 2026" },
+      { value: "US$1.75", was: "US$8.62", label: "Cost per action" },
+      { value: "2", label: "Suspensions resolved" },
+      { value: "US$0", label: "Media cost" },
+    ],
+    outcome: [
+      "In three and a half months the grant produced 1,149 program actions at no media cost, and cost per action fell from US$8.62 to US$1.75.",
+    ],
+    source: "Source: American Go Foundation Google Ad Grants account, 1 Sep – 15 Dec 2026.",
+    snapshot: {
+      start: "1 Sep 2026",
+      duration: "To 15 Dec 2026",
+      channels: "Google Ad Grants",
+      source: "Google Ad Grants account",
+    },
+    published: "2026-12-15",
+    modified: "2026-12-15",
+    serviceSlugs: ["google-ad-grants-nonprofits", "ppc-services-ahmedabad"],
+    metaTitle: "Google Ad Grants Case Study: 1,149 Actions at US$1.75 | Race Digital",
+    metaDescription:
+      "How Race Digital revived American Go Foundation's Google Ad Grant: 1,149 program actions, cost per action cut from US$8.62 to US$1.75, two suspensions resolved, US$0 media cost.",
+  },
+  {
+    slug: "wordpress-malware-recovery",
+    image: "/cases/wordpress-malware-recovery.svg",
+    client: "US hospitality woodworking maker",
+    anonymized: true,
+    industry: "Manufacturing",
+    location: "United States",
+    headline: "How we recovered a hacked WordPress site: 117 spam pages removed and",
+    accent: "0 malware left.",
+    summary:
+      "A US hospitality woodworking maker's WordPress site was infected. We removed 117 spam pages (returned as 410 Gone), verified 0 malware across 48,607 files and cleared every Search Console issue.",
+    challenge: [],
+    approach: [
+      {
+        title: "Removed 117 spam pages",
+        note: "Each page now returns 410 Gone, telling search engines it has been permanently removed.",
+      },
+      {
+        title: "Scanned every file",
+        note: "48,607 files checked, with 0 malware remaining.",
+      },
+      {
+        title: "Cleared Search Console",
+        note: "0 issues reported after recovery.",
+      },
+    ],
+    results: [
+      { value: "117", label: "Spam pages removed (410 Gone)" },
+      { value: "0", label: "Malware across 48,607 files" },
+      { value: "0", label: "Search Console issues" },
+    ],
+    outcome: [],
+    published: "2026-12-15",
+    modified: "2026-12-15",
+    serviceSlugs: ["web-design"],
+    metaTitle: "WordPress Malware Recovery: 117 Spam Pages Removed | Race Digital",
+    metaDescription:
+      "WordPress malware recovery case study: 117 spam pages removed with 410 Gone, 0 malware across 48,607 files and 0 Search Console issues.",
+  },
+  {
+    slug: "search-ai-visibility-audit",
+    image: "/cases/search-ai-visibility-audit.svg",
+    client: "Guatemala adventure tour operator",
+    anonymized: true,
+    industry: "Travel & tourism",
+    location: "Guatemala",
+    headline: "An AI and search visibility audit: named in 135 of 192 AI answers, but page one for only",
+    accent: "6 of 104 non-brand searches.",
+    summary:
+      "We logged 312 checks with screenshots, traced 7 root causes and prioritised 30 fixes. The operator is named in 135 of 192 AI answers, yet reaches page one for only 6 of 104 non-brand searches.",
+    challenge: [
+      "AI assistants already recommend the business, but it is nearly invisible on Google for the non-brand searches that bring new customers.",
+    ],
+    approach: [
+      {
+        title: "Logged 312 checks with screenshots",
+        note: "Search results and AI answers audited and evidenced one check at a time.",
+      },
+      {
+        title: "Traced 7 root causes",
+        note: "Grouped the findings so each fix addresses a cause, not a symptom.",
+      },
+      {
+        title: "Prioritised 30 fixes",
+        note: "A ranked list the team can work through in order.",
+      },
+    ],
+    results: [
+      { value: "135 of 192", label: "AI answers that name the client" },
+      { value: "6 of 104", label: "Non-brand searches on page one" },
+      { value: "312", label: "Checks logged with screenshots" },
+      { value: "30", label: "Prioritised fixes from 7 root causes" },
+    ],
+    outcome: [],
+    published: "2026-12-15",
+    modified: "2026-12-15",
+    serviceSlugs: ["seo", "ai-search-visibility-audit"],
+    metaTitle: "AI & Search Visibility Audit: 135 of 192 AI Answers | Race Digital",
+    metaDescription:
+      "Search and AI visibility audit: 312 checks, 7 root causes, 30 fixes. A tour operator named in 135 of 192 AI answers but on page one for only 6 of 104 non-brand searches.",
+  },
   {
     slug: "naan-kabob",
     image: naanKabobImg,

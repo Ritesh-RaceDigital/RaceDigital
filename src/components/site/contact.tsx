@@ -20,7 +20,7 @@ const interests = [
 const lines = [
   { k: "Office", v: "B-810, WTT Tower, Makarba, Ahmedabad, Gujarat 380051" },
   { k: "Write", v: "info@racedigital.in", href: "mailto:info@racedigital.in" },
-  { k: "Call", v: "+91 635 366 3006", href: "tel:+916353663006" },
+  { k: "Call", v: "+91 63536 63006", href: "tel:+916353663006" },
   { k: "Hours", v: "Mon–Sat, 10am to 7pm IST" },
 ];
 

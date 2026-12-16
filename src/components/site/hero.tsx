@@ -11,18 +11,19 @@ import {
 } from "lucide-react";
 
 import { Reveal } from "./reveal";
-import { Counter } from "./counter";
+import { Link } from "@tanstack/react-router";
 
 import teamRitesh from "@/assets/team-ritesh.webp";
 import teamMomin from "@/assets/team-momin.webp";
 import teamNafe from "@/assets/team-nafe.webp";
 import teamSalina from "@/assets/team-salina.webp";
 
+// Every stat links to the case study it comes from.
 const stats = [
-  { to: 50, suffix: "+", label: "Satisfied clients" },
-  { to: 2, suffix: "+", label: "Years in business" },
-  { to: 6, label: "Core service lines" },
-  { to: 190, suffix: "%", label: "Best traffic lift delivered" },
+  { value: "1,507%", label: "ROAS for a UK retailer, up from 293%", slug: "google-ads-albionshire" },
+  { value: "US$1.75", label: "cost per action on a Google Ad Grant, down from US$8.62", slug: "google-ad-grants-american-go-foundation" },
+  { value: "0 → 30K", label: "monthly organic visitors for a restaurant", slug: "naan-kabob" },
+  { value: "117 → 0", label: "spam pages removed and malware cleared on a hacked WordPress site", slug: "wordpress-malware-recovery" },
 ];
 
 const proofFaces = [
@@ -154,13 +155,13 @@ export function Hero() {
 
       <div className="relative mx-auto max-w-[1440px] px-5 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
         <p className="letter-in tag" style={{ animationDelay: "40ms" }}>
-          Empowering digital success · Ahmedabad
+          Performance marketing for international SMBs · Ahmedabad studio
         </p>
 
         <h1 className="display-xl mt-6 max-w-[20ch] -ml-[0.06em] lg:max-w-[calc(100vw-30rem)] lg:text-[clamp(2.75rem,5.6vw,5rem)] xl:max-w-[calc(100vw-44rem)] xl:text-[clamp(3.5rem,4.6vw,5.25rem)]">
-          <Letters text="Digital marketing solutions &" />{" "}
+          <Letters text="Google Ads, SEO & web results for" />{" "}
           <span className="text-muted-foreground">
-            <Letters text="tactics that drive growth in Ahmedabad" />
+            <Letters text="SMBs in the US, UK, Canada and Australia" />
           </span>
         </h1>
 
@@ -240,12 +241,19 @@ export function Hero() {
 
         <div className="mt-16 grid gap-px overflow-hidden rounded-2xl bg-border sm:grid-cols-2 lg:grid-cols-4 lg:mt-24">
           {stats.map((s, i) => (
-            <Reveal key={s.label} delay={i * 80} className="group bg-background px-6 py-8 sm:px-8 sm:py-10">
-              <span className="block h-[3px] w-8 bg-g-blue transition-all duration-500 group-hover:w-16" />
-              <p className="mt-5 font-display text-4xl font-normal tracking-tight sm:text-[3.4rem]">
-                <Counter to={s.to} suffix={s.suffix} decimals={0} />
-              </p>
-              <p className="mt-2 text-sm text-muted-foreground">{s.label}</p>
+            <Reveal key={s.label} delay={i * 80} className="group bg-background">
+              <Link
+                to="/case-studies/$slug"
+                params={{ slug: s.slug }}
+                className="block px-6 py-8 sm:px-8 sm:py-10"
+              >
+                <span className="block h-[3px] w-8 bg-g-blue transition-all duration-500 group-hover:w-16" />
+                <p className="mt-5 font-display text-4xl font-normal tracking-tight sm:text-[3rem]">
+                  {s.value}
+                </p>
+                <p className="mt-2 text-sm text-muted-foreground">{s.label}</p>
+                <span className="mt-3 inline-block text-xs font-medium text-g-blue-ink">Read the case study →</span>
+              </Link>
             </Reveal>
           ))}
         </div>

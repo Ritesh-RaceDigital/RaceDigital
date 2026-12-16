@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
 
 import { PageShell } from "@/components/site/page-shell";
 import { PageHero } from "@/components/site/page-hero";
@@ -30,6 +31,9 @@ export const Route = createFileRoute("/case-studies/")({
 });
 
 function CaseStudiesIndex() {
+  const [industry, setIndustry] = useState<string>("");
+  const industryList = Array.from(new Set(caseStudies.map((c) => c.industry))).sort();
+  const shown = industry ? caseStudies.filter((c) => c.industry === industry) : caseStudies;
   return (
     <PageShell>
       <PageHero
@@ -47,8 +51,26 @@ function CaseStudiesIndex() {
 
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
         <CaseStudyCategoryNav />
+        <div className="mt-5 flex flex-wrap items-center gap-3">
+          <label htmlFor="industry-filter" className="tag">
+            Industry
+          </label>
+          <select
+            id="industry-filter"
+            value={industry}
+            onChange={(e) => setIndustry(e.target.value)}
+            className="rounded-full border border-border bg-background px-4 py-2 text-sm"
+          >
+            <option value="">All industries</option>
+            {industryList.map((i) => (
+              <option key={i} value={i}>
+                {i}
+              </option>
+            ))}
+          </select>
+        </div>
         <div className="mt-10">
-          <CaseStudyList studies={caseStudies} />
+          <CaseStudyList studies={shown} />
         </div>
       </section>
 

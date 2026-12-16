@@ -8,11 +8,13 @@ import { Reveal } from "./reveal";
 import { Ticker } from "./ticker";
 import type { ServiceContent } from "@/lib/services-content";
 import { services } from "@/lib/services-content";
-import { caseStudies } from "@/lib/case-studies-content";
+import { caseStudies, getCaseStudy, type CaseStudy } from "@/lib/case-studies-content";
 
 export function ServicePage({ service }: { service: ServiceContent }) {
   const others = services.filter((s) => s.slug !== service.slug);
-  const proof = caseStudies.find((c) => c.serviceSlugs.includes(service.slug));
+  const proofs: CaseStudy[] = service.proofSlugs
+    ? service.proofSlugs.map((slug) => getCaseStudy(slug)).filter((c): c is CaseStudy => Boolean(c))
+    : caseStudies.filter((c) => c.serviceSlugs.includes(service.slug)).slice(0, 1);
 
   return (
     <PageShell>
@@ -109,41 +111,43 @@ export function ServicePage({ service }: { service: ServiceContent }) {
         </div>
       </section>
 
-      {/* Proof — one relevant case study */}
-      {proof && (
+      {/* Proof: case studies for this service */}
+      {proofs.length > 0 && (
         <section className="border-y border-border bg-paper-deep">
           <div className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
-            <Reveal className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
-              <div>
-                <p className="tag">Proof it works</p>
-                <h2 className="mt-4 max-w-[14ch] text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">
-                  {proof.headline} <span className="text-g-blue-ink">{proof.accent}</span>
-                </h2>
-                <p className="mt-5 max-w-md text-sm leading-relaxed text-muted-foreground">
-                  {proof.summary}
-                </p>
-                <Link
-                  to="/case-studies/$slug"
-                  params={{ slug: proof.slug }}
-                  className="pill group mt-7 inline-flex"
-                >
-                  Read the full case study
-                  <span className="pill-chip group-hover:translate-x-0.5">
-                    <ChevronRight className="size-4" strokeWidth={2.4} />
-                  </span>
-                </Link>
-              </div>
-              <div className="grid gap-6 sm:grid-cols-3">
-                {proof.results.map((r) => (
-                  <div key={r.label}>
-                    <p className="font-display text-3xl font-extrabold tracking-tight text-g-blue sm:text-4xl">
-                      {r.value}
-                    </p>
-                    <p className="mt-1 text-sm text-muted-foreground">{r.label}</p>
-                  </div>
-                ))}
-              </div>
+            <Reveal>
+              <p className="tag">Proof it works</p>
+              <h2 className="mt-4 max-w-xl text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">
+                Results from real accounts.
+              </h2>
             </Reveal>
+            <div className="mt-12 grid gap-10 md:grid-cols-2">
+              {proofs.map((proof, i) => (
+                <Reveal key={proof.slug} delay={i * 70} className="border-t border-border pt-6">
+                  <p className="tag">{proof.client}</p>
+                  <p className="mt-3 text-lg font-bold leading-snug tracking-tight">
+                    {proof.headline} <span className="text-g-blue-ink">{proof.accent}</span>
+                  </p>
+                  <div className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
+                    {proof.results.slice(0, 3).map((r) => (
+                      <p key={r.label}>
+                        <span className="font-display text-2xl font-extrabold tracking-tight text-g-blue-ink">
+                          {r.value}
+                        </span>
+                        <span className="ml-2 text-xs text-muted-foreground">{r.label}</span>
+                      </p>
+                    ))}
+                  </div>
+                  <Link
+                    to="/case-studies/$slug"
+                    params={{ slug: proof.slug }}
+                    className="link-draw mt-5 inline-block text-sm font-medium"
+                  >
+                    Read the full case study →
+                  </Link>
+                </Reveal>
+              ))}
+            </div>
           </div>
         </section>
       )}

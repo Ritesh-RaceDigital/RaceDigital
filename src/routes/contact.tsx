@@ -8,7 +8,7 @@ import { Reveal } from "@/components/site/reveal";
 
 const title = "Get a Free Marketing Audit | Contact Race Digital, Ahmedabad";
 const description =
-  "Get a free audit of your Google Ads, SEO or website. Call +91 635 366 3006, email info@racedigital.in or visit us in Makarba, Ahmedabad. Reply within 1 working day.";
+  "Get a free audit of your Google Ads, SEO or website. Call +91 63536 63006, email info@racedigital.in or visit us in Makarba, Ahmedabad. Reply within 1 working day.";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/contact")({
 const details = [
   {
     label: "Call",
-    value: "+91 635 366 3006",
+    value: "+91 63536 63006",
     href: "tel:+916353663006",
     note: "Mon–Sat, 10am to 7pm IST",
   },

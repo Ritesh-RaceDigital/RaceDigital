@@ -85,13 +85,23 @@ export const caseStudyCategories: CaseStudyCategory[] = [
   },
   {
     slug: "web-design",
-    label: "Web Design",
+    label: "Web & Security",
     serviceSlug: "web-design",
-    title: "Web design case studies:",
-    accent: "sites built to convert.",
+    title: "Web design and security case studies:",
+    accent: "sites built to convert and to stay clean.",
     intro:
       "Fast, mobile-first websites and site structures that made it easier for visitors to find what they need and take the next step.",
     matchService: "web-design",
+  },
+  {
+    slug: "ai-visibility",
+    label: "AEO / GEO",
+    serviceSlug: "ai-search-visibility-audit",
+    title: "AI search visibility case studies:",
+    accent: "be the answer, not just a link.",
+    intro:
+      "Audits of how AI assistants and Google treat a business, with every check evidenced and every fix prioritised.",
+    matchService: "ai-search-visibility-audit",
   },
 ];
 

@@ -64,7 +64,7 @@ export function CaseStudyList({ studies }: { studies: CaseStudy[] }) {
                 {c.client}
               </h2>
               <p className="mt-2 text-sm text-muted-foreground">
-                {c.location} · {c.duration}
+                {c.location}{c.duration ? ` · ${c.duration}` : ""}
                 {c.anonymized && " · Client name withheld under NDA"}
               </p>
             </div>
@@ -80,7 +80,9 @@ export function CaseStudyList({ studies }: { studies: CaseStudy[] }) {
                     <span className="font-display text-xl font-extrabold tracking-tight">
                       {r.value}
                     </span>
-                    <span className="ml-2 text-xs text-muted-foreground">{r.label}</span>
+                    <span className="ml-2 text-xs text-muted-foreground">
+                      {r.was ? `${r.label} (was ${r.was})` : r.label}
+                    </span>
                   </span>
                 ))}
               </div>

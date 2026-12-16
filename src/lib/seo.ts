@@ -87,7 +87,13 @@ export function organizationLd() {
       postalCode: ORG.postalCode,
       addressCountry: ORG.country,
     },
-    areaServed: ["Ahmedabad", "Gujarat", "India"],
+    // Add the Clutch, Google Business Profile and Upwork profile URLs here once confirmed.
+    sameAs: [
+      "https://www.linkedin.com/company/racedigital/",
+      "https://www.instagram.com/theracedigital/",
+      "https://www.facebook.com/profile.php?id=61573025625154",
+    ],
+    areaServed: ["Ahmedabad", "Gujarat", "India", "United States", "United Kingdom", "Canada", "Australia"],
     knowsAbout: [
       "Search engine optimisation",
       "Pay per click advertising",

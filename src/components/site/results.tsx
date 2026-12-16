@@ -2,45 +2,16 @@ import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 
 import { Reveal } from "./reveal";
+import { getCaseStudy, type CaseStudy } from "@/lib/case-studies-content";
 
-const cases = [
-  {
-    client: "NAAN KABOB",
-    sector: "Restaurant · Greater Toronto Area",
-    problem:
-      "A new restaurant with one branch and no online presence, up against established Middle Eastern eateries that already owned every local search.",
-    strategy:
-      "Keyword research, local SEO and Google Maps optimisation, search-led content and local backlinks.",
-    result: "0 → 30K",
-    resultLabel: "monthly organic visitors",
-    sub: "Google Maps listing became a key driver of footfall",
-    accent: "text-g-blue",
-  },
-  {
-    client: "Toyota Dealer Group",
-    sector: "Automotive · Dealer network",
-    problem:
-      "A large site with strong brand demand, but thin organic coverage of model and service searches.",
-    strategy:
-      "Technical clean-up, model-level content and internal linking mapped to how buyers actually search.",
-    result: "+40%",
-    resultLabel: "monthly website users",
-    sub: "Service page enquiries up 3x alongside it",
-    accent: "text-g-red",
-  },
-  {
-    client: "The Cupule Wedding Venue",
-    sector: "Hospitality · Events",
-    problem:
-      "A beautiful venue nobody could find — enquiries depended entirely on word of mouth and listing sites.",
-    strategy:
-      "Search-led content, local SEO and a conversion pass on the enquiry journey across every landing page.",
-    result: "+190%",
-    resultLabel: "organic traffic",
-    sub: "Conversions up 30% alongside it",
-    accent: "text-g-green",
-  },
-];
+const featured = [
+  "google-ads-albionshire",
+  "google-ad-grants-american-go-foundation",
+  "naan-kabob",
+  "warranty67",
+]
+  .map((slug) => getCaseStudy(slug))
+  .filter((c): c is CaseStudy => Boolean(c));
 
 export function Results() {
   return (
@@ -63,43 +34,51 @@ export function Results() {
           {/* column headers — desktop only */}
           <div className="hidden grid-cols-12 gap-10 pb-4 lg:grid">
             <p className="tag col-span-3">client</p>
-            <p className="tag col-span-3">the problem</p>
+            <p className="tag col-span-3">the story</p>
             <p className="tag col-span-3">what we did</p>
             <p className="tag col-span-3 text-right">the number</p>
           </div>
 
-          {cases.map((c) => (
+          {featured.map((c) => (
             <Reveal
-              key={c.client}
+              key={c.slug}
               as="article"
               delay={40}
               className="hairline grid gap-6 py-10 lg:grid-cols-12 lg:gap-10 lg:py-12"
             >
               <div className="lg:col-span-3">
                 <h3 className="font-display text-[1.45rem] leading-tight tracking-tight">
-                  {c.client}
+                  <Link
+                    to="/case-studies/$slug"
+                    params={{ slug: c.slug }}
+                    className="transition-colors hover:text-g-blue"
+                  >
+                    {c.client}
+                  </Link>
                 </h3>
                 <p className="mt-2 text-xs uppercase tracking-[0.14em] text-muted-foreground">
-                  {c.sector}
+                  {c.industry} · {c.location}
                 </p>
               </div>
 
               <p className="text-[0.95rem] leading-relaxed text-muted-foreground lg:col-span-3">
-                <span className="tag mb-2 block lg:hidden">the problem</span>
-                {c.problem}
+                <span className="tag mb-2 block lg:hidden">the story</span>
+                {c.summary}
               </p>
 
               <p className="text-[0.95rem] leading-relaxed text-muted-foreground lg:col-span-3">
                 <span className="tag mb-2 block lg:hidden">what we did</span>
-                {c.strategy}
+                {c.approach.length > 0 ? c.approach.map((a) => a.title).join(" · ") : c.challenge[0] ?? ""}
               </p>
 
               <div className="lg:col-span-3 lg:text-right">
-                <p className={`font-display text-[2.6rem] leading-none tracking-tight ${c.accent}`}>
-                  {c.result}
+                <p className="font-display text-[2.6rem] leading-none tracking-tight text-g-blue-ink">
+                  {c.results[0].value}
                 </p>
-                <p className="mt-2 text-[0.95rem]">{c.resultLabel}</p>
-                <p className="mt-1.5 text-xs text-muted-foreground">{c.sub}</p>
+                <p className="mt-2 text-[0.95rem]">{c.results[0].label}</p>
+                {c.results[0].was && (
+                  <p className="mt-1.5 text-xs text-muted-foreground">was {c.results[0].was}</p>
+                )}
               </div>
             </Reveal>
           ))}

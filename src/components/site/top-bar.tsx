@@ -23,7 +23,7 @@ export function TopBar() {
             className="flex items-center gap-2 font-medium text-background/80 transition-colors hover:text-g-yellow"
           >
             <Phone className="size-3.5" strokeWidth={2.2} />
-            +91 635 366 3006
+            +91 63536 63006
           </a>
         </div>
         <div className="flex items-center divide-x divide-background/15">

@@ -7,7 +7,10 @@ import { Reveal } from "@/components/site/reveal";
 import { FinalCta } from "@/components/site/final-cta";
 import { caseStudies, getCaseStudy } from "@/lib/case-studies-content";
 import { services } from "@/lib/services-content";
-import { pageHead, breadcrumbLd } from "@/lib/seo";
+import { ComparisonTable, MonthlyChart } from "@/components/site/case-study-blocks";
+import { pageHead, breadcrumbLd, SITE_URL } from "@/lib/seo";
+
+const CALENDLY = "https://calendly.com/ritesh-p-racedigital/30min";
 
 export const Route = createFileRoute("/case-studies/$slug")({
   loader: ({ params }) => {
@@ -24,15 +27,37 @@ export const Route = createFileRoute("/case-studies/$slug")({
         ],
       };
     }
-    const { metaTitle, metaDescription, client } = loaderData.study;
+    const { metaTitle, metaDescription, client, published, modified, image } = loaderData.study;
+    const url = `${SITE_URL}/case-studies/${params.slug}`;
+    const absImage = image.startsWith("/") ? `${SITE_URL}${image}` : undefined;
     return {
       ...pageHead({
         title: metaTitle,
         description: metaDescription,
         path: `/case-studies/${params.slug}`,
         type: "article",
+        image: absImage,
       }),
       scripts: [
+        ...(published
+          ? [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "Article",
+                  headline: metaTitle,
+                  description: metaDescription,
+                  datePublished: published,
+                  dateModified: modified ?? published,
+                  mainEntityOfPage: url,
+                  ...(absImage ? { image: absImage } : {}),
+                  author: { "@id": `${SITE_URL}/#organization` },
+                  publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Race Digital", url: SITE_URL },
+                }),
+              },
+            ]
+          : []),
         {
           type: "application/ld+json",
           children: JSON.stringify(
@@ -52,7 +77,20 @@ export const Route = createFileRoute("/case-studies/$slug")({
 function CaseStudyRoute() {
   const { study } = Route.useLoaderData();
   const related = services.filter((s) => study.serviceSlugs.includes(s.slug));
-  const others = caseStudies.filter((c) => c.slug !== study.slug).slice(0, 3);
+  // Related: same service first, then fill with anything else.
+  const pool = caseStudies.filter((c) => c.slug !== study.slug);
+  const sameService = pool.filter((c) => c.serviceSlugs.some((s) => study.serviceSlugs.includes(s)));
+  const others = [...sameService, ...pool.filter((c) => !sameService.includes(c))].slice(0, 3);
+  const snap = study.snapshot;
+  const snapRows = snap
+    ? ([
+        ["Started", snap.start],
+        ["Duration", snap.duration],
+        ["Channels", snap.channels],
+        ["Data source", snap.source],
+        ["Team", snap.team],
+      ] as const).filter(([, v]) => Boolean(v))
+    : [];
 
   return (
     <PageShell>
@@ -63,7 +101,7 @@ function CaseStudyRoute() {
         intro={study.summary}
         bullets={[
           `Client: ${study.client}`,
-          `Engagement: ${study.duration}`,
+          ...(study.duration ? [`Engagement: ${study.duration}`] : []),
           `Channels: ${related.map((r) => r.nav).join(", ")}`,
           ...(study.anonymized ? ["Client name withheld under NDA"] : []),
         ]}
@@ -83,19 +121,39 @@ function CaseStudyRoute() {
         />
       </div>
 
-      {/* Result ledger */}
+      {/* Key stats strip: each stat shows its baseline when we have one */}
       <section className="border-b border-border bg-paper-deep">
-        <div className="mx-auto grid max-w-[1440px] gap-x-10 gap-y-8 px-5 py-14 sm:grid-cols-3 md:px-8">
+        <div
+          className={`mx-auto grid max-w-[1440px] gap-x-10 gap-y-8 px-5 py-14 sm:grid-cols-2 md:px-8 ${study.results.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}
+        >
           {study.results.map((r, i) => (
             <Reveal key={r.label} delay={i * 70}>
-              <p className="font-display text-4xl font-extrabold tracking-tight text-g-blue sm:text-[3.2rem]">
+              <p className="font-display text-4xl font-extrabold tracking-tight text-g-blue-ink sm:text-[3rem]">
                 {r.value}
               </p>
+              {r.was && (
+                <p className="mt-1 text-sm font-medium text-muted-foreground">was {r.was}</p>
+              )}
               <p className="mt-2 text-sm text-muted-foreground">{r.label}</p>
+              {r.range && <p className="mt-1 text-xs text-muted-foreground">{r.range}</p>}
             </Reveal>
           ))}
         </div>
       </section>
+
+      {/* Snapshot */}
+      {snapRows.length > 0 && (
+        <section className="mx-auto max-w-[1440px] px-5 pt-14 md:px-8">
+          <dl className="grid gap-x-10 gap-y-5 rounded-2xl border border-border bg-card p-6 sm:grid-cols-2 lg:grid-cols-4">
+            {snapRows.map(([k, v]) => (
+              <div key={k}>
+                <dt className="tag">{k}</dt>
+                <dd className="mt-2 text-sm font-medium">{v}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
 
       {/* Proof: real screenshots from analytics, ad platforms and Google */}
       {study.gallery && study.gallery.length > 0 && (
@@ -130,7 +188,8 @@ function CaseStudyRoute() {
         </section>
       )}
 
-      {/* Challenge */}
+      {/* Starting point */}
+      {study.challenge.length > 0 && (
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <Reveal className="lg:sticky lg:top-28 lg:self-start">
@@ -152,7 +211,10 @@ function CaseStudyRoute() {
         </div>
       </section>
 
+      )}
+
       {/* Approach */}
+      {study.approach.length > 0 && (
       <section className="border-y border-border bg-paper-deep">
         <div className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
           <Reveal>
@@ -179,11 +241,29 @@ function CaseStudyRoute() {
         </div>
       </section>
 
+      )}
+
+      {/* Results: table, chart, source line */}
+      {(study.comparison || study.monthly || study.source) && (
+        <section className="mx-auto max-w-[1440px] px-5 py-16 md:px-8 md:py-24">
+          <Reveal>
+            <p className="tag">The results</p>
+          </Reveal>
+          <div className="mt-8 grid gap-10 lg:grid-cols-2">
+            {study.comparison && <ComparisonTable data={study.comparison} />}
+            {study.monthly && <MonthlyChart data={study.monthly} />}
+          </div>
+          {study.source && (
+            <p className="mt-8 border-t border-border pt-4 text-sm text-muted-foreground">{study.source}</p>
+          )}
+        </section>
+      )}
+
       {/* Outcome + quote */}
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr]">
           <Reveal className="space-y-6">
-            <p className="tag">The outcome</p>
+            {study.outcome.length > 0 && <p className="tag">The outcome</p>}
             {study.outcome.map((p) => (
               <p
                 key={p.slice(0, 24)}
@@ -192,12 +272,25 @@ function CaseStudyRoute() {
                 {p}
               </p>
             ))}
-            <Link to="/contact" className="pill group mt-2 inline-flex">
-              Get a free quote
-              <span className="pill-chip group-hover:translate-x-0.5">
-                <ChevronRight className="size-4" strokeWidth={2.4} />
-              </span>
-            </Link>
+            <div className="mt-2 flex flex-wrap items-center gap-4">
+              <a href={CALENDLY} className="pill group" rel="noopener">
+                Book a 30-minute call
+                <span className="pill-chip group-hover:translate-x-0.5">
+                  <ChevronRight className="size-4" strokeWidth={2.4} />
+                </span>
+              </a>
+              <Link to="/contact" className="pill group border-transparent bg-secondary">
+                Get a similar plan
+                <span className="pill-chip bg-foreground text-background group-hover:translate-x-0.5">
+                  <ChevronRight className="size-4" strokeWidth={2.4} />
+                </span>
+              </Link>
+              {study.pdf && (
+                <a href={study.pdf} className="link-draw text-sm font-medium" download>
+                  Download the PDF version
+                </a>
+              )}
+            </div>
           </Reveal>
 
           <Reveal delay={80}>

@@ -23,6 +23,8 @@ const columns = [
       { label: "Content marketing", href: "/services/content-marketing" },
       { label: "Link building", href: "/services/link-building" },
       { label: "Web design", href: "/services/web-design" },
+      { label: "Google Ad Grants", href: "/services/google-ad-grants-nonprofits" },
+      { label: "AI search audit", href: "/services/ai-search-visibility-audit" },
     ],
   },
   {
@@ -92,7 +94,7 @@ export function SiteFooter() {
         <div className="mt-14 flex flex-col gap-4 border-t border-border pt-6 text-xs text-muted-foreground md:flex-row md:items-center md:justify-between">
           <p>
             © {new Date().getFullYear()} Race Digital · B-810, WTT Tower, Makarba, Ahmedabad,
-            Gujarat 380051 · +91 635 366 3006
+            Gujarat 380051 · +91 63536 63006
           </p>
           <div className="flex flex-wrap gap-6">
             <Link to="/privacy-policy" className="link-draw">Privacy policy</Link>

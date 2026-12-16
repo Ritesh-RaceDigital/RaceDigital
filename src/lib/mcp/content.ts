@@ -79,7 +79,7 @@ export const tools = [
 export const contact = {
   studio: "B-810, WTT Tower, Makarba, Ahmedabad, Gujarat 380051",
   email: "info@racedigital.in",
-  phone: "+91 635 366 3006",
+  phone: "+91 63536 63006",
   whatsapp: "https://wa.me/916353663006",
   hours: "Mon–Sat, 10am to 7pm IST",
   responseTime: "Within one working day",

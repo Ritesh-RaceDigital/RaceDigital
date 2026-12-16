@@ -14,6 +14,11 @@ const groups = [
         note: "Get found online with expert SEO solutions. Complement it with engaging, user-friendly web designs optimized for all devices.",
       },
       {
+        title: "AI Search Visibility Audit",
+        slug: "ai-search-visibility-audit",
+        note: "See how often AI assistants name your business and where you rank for non-brand searches, with a prioritised fix list.",
+      },
+      {
         title: "Link Building",
         slug: "link-building",
         note: "Strengthen your online presence with high-quality backlinks. Our tailored link-building strategies improve search rankings, boost traffic, and enhance your website's authority.",
@@ -28,6 +33,11 @@ const groups = [
         title: "PPC Advertising",
         slug: "ppc-services-ahmedabad",
         note: "Maximize your ROI with targeted PPC campaigns. We create data-driven strategies to boost visibility, drive traffic, and deliver measurable results for your business.",
+      },
+      {
+        title: "Google Ad Grants for Nonprofits",
+        slug: "google-ad-grants-nonprofits",
+        note: "Free Google Search ads for eligible nonprofits, revived and managed for volunteers, donors and program actions.",
       },
       {
         title: "Paid Social Ads",

@@ -46,7 +46,7 @@ export function PageHero({
                 </span>
               </Link>
               <a href="tel:+916353663006" className="pill group border-transparent bg-secondary">
-                Call +91 635 366 3006
+                Call +91 63536 63006
                 <span className="pill-chip bg-foreground text-background group-hover:translate-x-0.5">
                   <ChevronRight className="size-4" strokeWidth={2.4} />
                 </span>
