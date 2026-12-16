@@ -31,7 +31,9 @@ export function Awards() {
           </Reveal>
         </div>
 
-        <div className="mt-14 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div
+          className={`mt-14 grid gap-x-10 gap-y-10 ${recognitions.length > 1 ? "sm:grid-cols-2 lg:grid-cols-4" : ""}`}
+        >
           {recognitions.map((r, i) => (
             <Reveal key={r.title} delay={i * 70} className="border-t border-border pt-5">
               <h3 className="font-display text-lg font-extrabold leading-snug tracking-tight">

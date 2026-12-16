@@ -142,7 +142,7 @@ function TeamPage() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
             {team.map((m, i) => (
               <Reveal key={m.name} delay={(i % 3) * 70}>
                 <article className="group">

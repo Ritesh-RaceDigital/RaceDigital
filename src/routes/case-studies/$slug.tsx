@@ -124,7 +124,11 @@ function CaseStudyRoute() {
       {/* Key stats strip: each stat shows its baseline when we have one */}
       <section className="border-b border-border bg-paper-deep">
         <div
-          className={`mx-auto grid max-w-[1440px] gap-x-10 gap-y-8 px-5 py-14 sm:grid-cols-2 md:px-8 ${study.results.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}
+          className={`mx-auto grid max-w-[1440px] gap-x-10 gap-y-8 px-5 py-14 md:px-8 ${
+            ["", "text-center", "sm:grid-cols-2", "sm:grid-cols-3", "sm:grid-cols-2 lg:grid-cols-4"][
+              Math.min(study.results.length, 4)
+            ]
+          }`}
         >
           {study.results.map((r, i) => (
             <Reveal key={r.label} delay={i * 70}>
@@ -144,7 +148,11 @@ function CaseStudyRoute() {
       {/* Snapshot */}
       {snapRows.length > 0 && (
         <section className="mx-auto max-w-[1440px] px-5 pt-14 md:px-8">
-          <dl className="grid gap-x-10 gap-y-5 rounded-2xl border border-border bg-card p-6 sm:grid-cols-2 lg:grid-cols-4">
+          <dl
+            className={`grid gap-x-10 gap-y-5 rounded-2xl border border-border bg-card p-6 ${
+              ["", "", "sm:grid-cols-2", "sm:grid-cols-3", "sm:grid-cols-2 lg:grid-cols-4"][Math.min(snapRows.length, 4)]
+            }`}
+          >
             {snapRows.map(([k, v]) => (
               <div key={k}>
                 <dt className="tag">{k}</dt>
@@ -249,7 +257,7 @@ function CaseStudyRoute() {
           <Reveal>
             <p className="tag">The results</p>
           </Reveal>
-          <div className="mt-8 grid gap-10 lg:grid-cols-2">
+          <div className={`mt-8 grid gap-10 ${study.comparison && study.monthly ? "lg:grid-cols-2" : ""}`}>
             {study.comparison && <ComparisonTable data={study.comparison} />}
             {study.monthly && <MonthlyChart data={study.monthly} />}
           </div>

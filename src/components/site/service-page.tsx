@@ -121,7 +121,15 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                 Results from real accounts.
               </h2>
             </Reveal>
-            <div className="mt-12 grid gap-10 md:grid-cols-2">
+            <div
+              className={`mt-12 grid gap-10 ${
+                proofs.length === 1
+                  ? "mx-auto max-w-3xl"
+                  : proofs.length === 3
+                    ? "md:grid-cols-3"
+                    : "md:grid-cols-2"
+              }`}
+            >
               {proofs.map((proof, i) => (
                 <Reveal key={proof.slug} delay={i * 70} className="border-t border-border pt-6">
                   <p className="tag">{proof.client}</p>
