@@ -9,9 +9,9 @@ import { PerksStrip } from "@/components/site/perks-strip";
 import { Method } from "@/components/site/method";
 import { services } from "@/lib/services-content";
 
-const title = "Digital Marketing Services in Ahmedabad — Race Digital";
+const title = "Google Ads & SEO Agency in Ahmedabad | Free Audit — Race Digital";
 const description =
-  "SEO, PPC, paid social ads, content marketing, link building and web design from Race Digital, Ahmedabad. Tailored strategies built for measurable ROI.";
+  "Google Ads, SEO, paid social, content, link building and web design from an Ahmedabad agency. Strategies built for measurable ROI. Get a free audit today.";
 
 export const Route = createFileRoute("/services/")({
   head: () => ({

@@ -6,9 +6,9 @@ import { PageHero } from "@/components/site/page-hero";
 import { Contact } from "@/components/site/contact";
 import { Reveal } from "@/components/site/reveal";
 
-const title = "Contact Race Digital — Digital Marketing Agency in Ahmedabad";
+const title = "Get a Free Marketing Audit | Contact Race Digital, Ahmedabad";
 const description =
-  "Talk to Race Digital about SEO, PPC, paid social, content and web design. Call +91 635 366 3006, email info@racedigital.in, or visit us in Makarba, Ahmedabad.";
+  "Get a free audit of your Google Ads, SEO or website. Call +91 635 366 3006, email info@racedigital.in or visit us in Makarba, Ahmedabad. Reply within 1 working day.";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({

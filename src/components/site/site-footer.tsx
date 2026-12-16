@@ -18,7 +18,7 @@ const columns = [
     title: "Services",
     links: [
       { label: "SEO", href: "/services/seo" },
-      { label: "PPC advertising", href: "/services/ppc" },
+      { label: "PPC advertising", href: "/services/ppc-services-ahmedabad" },
       { label: "Paid social ads", href: "/services/paid-social-ads" },
       { label: "Content marketing", href: "/services/content-marketing" },
       { label: "Link building", href: "/services/link-building" },

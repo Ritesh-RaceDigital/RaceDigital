@@ -47,9 +47,38 @@ function isH3SwallowedErrorBody(body: string): boolean {
 // Lovable's MCP/debug endpoints are not used by the public site; hide them in production.
 const BLOCKED_PATH = /^\/(mcp|\.mcp|\.well-known\/oauth-protected-resource)(\/|$)/;
 
+// Legacy / duplicate URLs → the one canonical address (301). Keeps Google from indexing both.
+const LEGACY_REDIRECTS: Record<string, string> = {
+  "/seo": "/services/seo",
+  "/ppc": "/services/ppc-services-ahmedabad",
+  "/services/ppc": "/services/ppc-services-ahmedabad",
+  "/paid-social-ads": "/services/paid-social-ads",
+  "/content-marketing": "/services/content-marketing",
+  "/link-building": "/services/link-building",
+  "/web-design": "/services/web-design",
+  "/e-commerce-custom-web-design": "/services/web-design",
+  "/creative": "/services",
+  "/reputation-management": "/services",
+  "/about-us": "/about",
+  "/portfolio": "/case-studies",
+};
+
+/** Returns a 301 when the path has a trailing slash or is a legacy URL; otherwise null. */
+function canonicalRedirect(request: Request): Response | null {
+  const url = new URL(request.url);
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  const path = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, "") : url.pathname;
+  const target = LEGACY_REDIRECTS[path] ?? path;
+  if (target === url.pathname) return null;
+  url.pathname = target;
+  return new Response(null, { status: 301, headers: { location: url.toString() } });
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const redirect = canonicalRedirect(request);
+      if (redirect) return redirect;
       if (import.meta.env.PROD && BLOCKED_PATH.test(new URL(request.url).pathname)) {
         return new Response("Not found", { status: 404, headers: { "content-type": "text/plain" } });
       }

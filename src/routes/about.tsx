@@ -11,9 +11,9 @@ import { Awards } from "@/components/site/awards";
 import { Voices } from "@/components/site/voices";
 import studio from "@/assets/studio.webp";
 
-const title = "About Race Digital — Data-Driven Marketing Agency, Ahmedabad";
+const title = "About Race Digital | Google Ads & SEO Agency in Ahmedabad";
 const description =
-  "Race Digital is a data-driven digital marketing agency in Makarba, Ahmedabad. Meet the team behind SEO, PPC, paid social, content and web design.";
+  "Meet the Ahmedabad team behind Google Ads, SEO and web design campaigns that grow revenue, not vanity metrics. Small team, named account lead, transparent reporting.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
