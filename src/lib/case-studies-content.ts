@@ -35,6 +35,9 @@ import agfBeforeImg from "@/assets/cases/agf-before.webp";
 import agfAfterImg from "@/assets/cases/agf-after.webp";
 import agfRecoveryImg from "@/assets/cases/agf-recovery.webp";
 import albionshireOverviewImg from "@/assets/cases/albionshire-overview.webp";
+import malwareScanImg from "@/assets/cases/malware-1.webp";
+import malwareSecurityImg from "@/assets/cases/malware-2.webp";
+import malwareManualImg from "@/assets/cases/malware-3.webp";
 import healthcareImg from "@/assets/cases/healthcare-clinic-network.jpg";
 
 export type Comparison = { caption: string; head: string[]; rows: string[][]; note?: string };
@@ -371,79 +374,227 @@ export const caseStudies: CaseStudy[] = [
     anonymized: true,
     industry: "Manufacturing",
     location: "United States",
-    headline: "How we recovered a hacked WordPress site: 117 spam pages removed and",
-    accent: "0 malware left.",
+    duration: "Nov 2026",
+    headline: "How we recovered a hacked WordPress website and removed",
+    accent: "117 casino spam pages.",
     summary:
-      "A US hospitality woodworking maker's WordPress site was infected. We removed 117 spam pages (returned as 410 Gone), verified 0 malware across 48,607 files and cleared every Search Console issue.",
-    challenge: [],
+      "A US maker of handcrafted wooden products for restaurants, hotels and stadium venues had a hacked WordPress site: casino and betting pages were being published on its domain and the homepage showed broken code. We removed 117 spam pages, found 0 malware across 48,607 files and 14,906 database objects, and cleared every Google security check.",
+    challenge: [
+      "The client makes custom serving trays, beverage flights, caddies and hotel room supplies, and wins orders from chefs and hotel managers. Its WordPress site had turned from a sales tool into a liability, and the attack went much deeper than the visible spam.",
+      "117 casino and betting spam pages were published under the site's archives, borrowing the brand's domain reputation in Google.",
+      "Backdoor files and extra administrator accounts had been left behind, so the attacker could get back in after a normal cleanup.",
+      "A casino link was hidden inside the homepage content in the database, invisible to visitors but visible to search engines. A hidden Turkish betting doorway page was stored in a separate folder, outside the normal WordPress content.",
+      "The homepage was broken, built on 2017 page-builder and slider plugins, one of them with a known security weakness. The server was outdated too: an unsupported PHP version and a 40 MB memory limit stopped security scans from finishing.",
+    ],
     approach: [
       {
-        title: "Removed 117 spam pages",
-        note: "Each page now returns 410 Gone, telling search engines it has been permanently removed.",
+        title: "Backup before any change",
+        note: "A full backup of files and database, so every step could be reversed safely.",
       },
       {
-        title: "Scanned every file",
-        note: "48,607 files checked, with 0 malware remaining.",
+        title: "Deep infection audit",
+        note: "We inspected files, database, users and scheduled tasks, and verified WordPress core files against official checksums.",
       },
       {
-        title: "Cleared Search Console",
-        note: "0 issues reported after recovery.",
+        title: "Spam removal the right way",
+        note: "All 117 spam pages were removed and set to return 410 Gone, which tells Google to drop them permanently.",
+      },
+      {
+        title: "Backdoor and access cleanup",
+        note: "We removed backdoor files and unknown administrator accounts, leaving only the owner's account.",
+      },
+      {
+        title: "Homepage restoration",
+        note: "We fixed the broken page-builder output and removed leftover template text, keeping the original design and content.",
+      },
+      {
+        title: "Updates and hardening",
+        note: "We updated WordPress, WooCommerce, Yoast SEO and all plugins, removed unused themes and plugins, configured the Wordfence firewall, enforced HTTPS and raised the memory limit to 256 MB so full scans complete.",
+      },
+      {
+        title: "Google cleanup",
+        note: "We connected Google Search Console, cleaned the sitemap and confirmed through site: searches that no spam remained in Google.",
+      },
+      {
+        title: "Final verification round",
+        note: "A deeper database and file search uncovered the hidden homepage casino link and the doorway folder. Both were removed and re-verified before sign-off.",
       },
     ],
     results: [
-      { value: "117", label: "Spam pages removed (410 Gone)" },
-      { value: "0", label: "Malware across 48,607 files" },
-      { value: "0", label: "Search Console issues" },
+      { value: "117", label: "Spam pages removed, all returning 410 Gone" },
+      { value: "0", label: "Malware found: 48,607 files and 14,906 database objects scanned" },
+      { value: "0", label: "Google security issues and manual actions" },
+      { value: "1", label: "Admin account left: the owner's" },
     ],
-    outcome: [],
+    outcome: [
+      "Deleting the visible spam posts would have left this website one login away from being hacked again. By tracing the infection to its source, removing the backdoors, hidden links and doorway pages, and verifying the result with two independent malware scanners and Google Search Console, we returned the site to a clean, secure and working state.",
+      "Every step was documented in a final report with screenshot evidence, so the client knows exactly what was found, what was fixed and what to do next.",
+    ],
+    comparison: {
+      caption: "Handover checks",
+      head: ["Check", "Result"],
+      rows: [
+        ["Spam pages", "117 removed, all returning 410 Gone"],
+        ["Wordfence and Imunify360 scans", "No malware in 48,607 files and 14,906 database objects"],
+        ["Google Search Console: security issues", "No issues detected"],
+        ["Google Search Console: manual actions", "No issues detected"],
+        ["Administrator accounts", "1: the owner's"],
+      ],
+    },
+    gallery: [
+      {
+        src: malwareScanImg,
+        caption: "Hosting malware scanner (Imunify360) after cleanup: files and database, no malware found. Real-time scanner on.",
+        width: 1411,
+        height: 372,
+      },
+      {
+        src: malwareSecurityImg,
+        caption: "Google Search Console, Security issues: no issues detected.",
+        width: 1190,
+        height: 180,
+      },
+      {
+        src: malwareManualImg,
+        caption: "Google Search Console, Manual actions: no issues detected.",
+        width: 1233,
+        height: 180,
+      },
+    ],
+    source:
+      "Source: Imunify360 and Wordfence scans after cleanup, and Google Search Console security issues and manual actions reports. Client details are anonymised.",
+    snapshot: {
+      start: "Nov 2026",
+      channels: "WordPress malware removal, security hardening, technical SEO, Search Console cleanup, maintenance",
+      source: "Wordfence, Imunify360 and Google Search Console",
+    },
+    pdf: "/case-studies/wordpress-malware-recovery-case-study-hospitality-woodworking.pdf",
     published: "2026-12-15",
-    modified: "2026-12-15",
+    modified: "2026-12-16",
     serviceSlugs: ["web-design"],
-    metaTitle: "WordPress Malware Recovery: 117 Spam Pages Removed | Race Digital",
+    metaTitle: "WordPress Malware Removal: 117 Spam Pages Gone | Race Digital",
     metaDescription:
-      "WordPress malware recovery case study: 117 spam pages removed with 410 Gone, 0 malware across 48,607 files and 0 Search Console issues.",
+      "How Race Digital recovered a hacked WordPress site: 117 casino spam pages removed with 410 Gone, 0 malware after two scans and 0 Search Console issues.",
   },
   {
     slug: "search-ai-visibility-audit",
     image: "/cases/search-ai-visibility-audit.svg",
-    client: "Guatemala adventure tour operator",
+    client: "Guatemala enduro motorcycle tour operator",
     anonymized: true,
     industry: "Travel & tourism",
     location: "Guatemala",
-    headline: "An AI and search visibility audit: named in 135 of 192 AI answers, but page one for only",
-    accent: "6 of 104 non-brand searches.",
+    duration: "Nov – Dec 2026",
+    headline: "How we found why a tour operator that AI tools recommend was almost invisible on",
+    accent: "Google.",
     summary:
-      "We logged 312 checks with screenshots, traced 7 root causes and prioritised 30 fixes. The operator is named in 135 of 192 AI answers, yet reaches page one for only 6 of 104 non-brand searches.",
+      "A Guatemala operator of guided enduro motorcycle tours for US and Canadian riders was named in 135 of 192 AI answers but reached Google's first page for only 6 of 104 non-brand searches. An independent, evidence-first audit logged 312 checks, confirmed 7 root causes and prioritised 30 fixes.",
     challenge: [
-      "AI assistants already recommend the business, but it is nearly invisible on Google for the non-brand searches that bring new customers.",
+      "An earlier report had told the operator that AI tools could not find it. Before paying for fixes, the owner wanted an independent, read-only audit that separated proven problems from opinion, measured how the business really appeared in Google and in AI answers, and checked whether the website told riders the truth about its own booking terms.",
+      "The real problem was not where the earlier report had looked. AI tools already recommended the operator; Google did not. It was named in 135 of 192 AI answers, but on Google's first page in only 6 of 104 non-brand searches.",
+      "There was no page per tour: three trips shared two pages, so nothing could rank for searches like \"5 day motorcycle tour Guatemala\". Itineraries and FAQ answers were hidden from Google inside pop-ups and collapsed sections, with only 1 of 14 FAQ answers readable.",
+      "Navigation was built from buttons instead of links, leaving the tours page and the only article with no internal links; the article had never been crawled. 11 statements contradicted the booking terms, including \"free cancellation\" and \"no hidden fees\", which AI tools then repeated to riders.",
+      "Old URLs redirected to the homepage, including one that had brought 2,684 visits in a year. Enquiry tracking recorded 11 to 17 of roughly 400 enquiries a year, so no channel could be judged on results. The owner also changed the site mid-audit, so every affected finding needed two dated states.",
     ],
     approach: [
       {
-        title: "Logged 312 checks with screenshots",
-        note: "Search results and AI answers audited and evidenced one check at a time.",
+        title: "Agreed scope before any work",
+        note: "A signed service agreement, read-only access to Search Console and Analytics, and no changes to the live website.",
       },
       {
-        title: "Traced 7 root causes",
-        note: "Grouped the findings so each fix addresses a cause, not a symptom.",
+        title: "Repeatable visibility baseline",
+        note: "15 Google searches run 8 times each (US and Canada, desktop and mobile, two rounds) and 8 buyer questions asked 24 times across four AI tools. All 312 results were logged with screenshots, so the same test can be repeated later.",
       },
       {
-        title: "Prioritised 30 fixes",
-        note: "A ranked list the team can work through in order.",
+        title: "See what Google sees",
+        note: "We compared Google's own crawled and live-tested copy of each page with what visitors see, and crawled the whole site with JavaScript on and off.",
+      },
+      {
+        title: "Indexing root causes",
+        note: "We worked through Search Console page indexing, URL inspection and crawl stats, then checked the status code and destination of 19 old and current URLs.",
+      },
+      {
+        title: "Fact matrix",
+        note: "We checked every price, policy, guide, bike, group-size and rider-requirement statement against the current Terms and Conditions and the tour brochures, and confirmed the open points with the owner in writing.",
+      },
+      {
+        title: "Claim-by-claim verification",
+        note: "We labelled each of the 30 claims in the earlier report as supported, partly supported, not reproduced or needing information, with the evidence for each.",
+      },
+      {
+        title: "Competitor benchmark",
+        note: "We compared search visibility and website content with four operators and two listing sites, including the market leader.",
+      },
+      {
+        title: "Dated re-checks",
+        note: "When the owner edited the site on 1 December, we re-tested the changed pages, recorded both states and agreed a change freeze until delivery.",
       },
     ],
     results: [
-      { value: "135 of 192", label: "AI answers that name the client" },
-      { value: "6 of 104", label: "Non-brand searches on page one" },
-      { value: "312", label: "Checks logged with screenshots" },
-      { value: "30", label: "Prioritised fixes from 7 root causes" },
+      { value: "312", label: "Checks recorded: 120 Google results and 192 AI answers, each with a screenshot" },
+      { value: "7", label: "Root causes confirmed in Search Console, crawls or Google's own HTML" },
+      { value: "30", label: "Fixes prioritised in three phases, each with effort and how to measure it" },
+      { value: "11", label: "Website statements contradicting the booking terms" },
     ],
-    outcome: [],
+    outcome: [
+      "The business did not have an AI problem. It had a Google problem and a facts problem. AI tools already put it level with the market leader, but Google could not see its tours, its itineraries or most of its answers, and the website contradicted its own booking terms in ways that AI tools passed on to riders.",
+      "Because every finding was tied to evidence and dated, the owner received a clear order of work: correct the facts first, then fix the structure that hides the tours from Google, then add the answers no competitor gives. The same 312 checks can be repeated after the fixes to show exactly what changed.",
+    ],
+    comparison: [
+      {
+        caption: "Old pages were sending visitors to the homepage",
+        head: ["Old page", "Lands on now", "Should land on"],
+        rows: [
+          ["Main tour page (2,684 visits a year)", "Homepage", "Tours page"],
+          ["Trail dates, fleet, team, FAQ, contact, terms", "Homepage", "Matching page or section"],
+          ["Partners page", "Homepage, via a section link", "Partners page"],
+          ["Privacy policy", "Privacy page", "Correct"],
+          ["Current Terms page", "\"Page not found\"", "Republished terms page"],
+        ],
+        note: "All old pages used permanent (301) redirects, which keeps their search value; 7 of 11 pointed it at the wrong page.",
+      },
+      {
+        caption: "The earlier report's 30 claims, checked",
+        head: ["Verdict", "Claims"],
+        rows: [
+          ["Supported", "18"],
+          ["Partly supported", "9"],
+          ["Not confirmed", "3"],
+        ],
+      },
+    ],
+    monthly: [
+      {
+        title: "Named in AI answers to six buying questions (of 144)",
+        points: [
+          { label: "Client", value: 106, tone: "brand" },
+          { label: "Market leader", value: 106, tone: "muted" },
+        ],
+        note: "AI tools recommended the operator as often as the market leader.",
+      },
+      {
+        title: "In Google's top three results (of 120 checks)",
+        points: [
+          { label: "Client", value: 7, tone: "brand" },
+          { label: "Market leader", value: 57, tone: "muted" },
+        ],
+        note: "Google did not. All five of the client's first places were searches for its own name.",
+      },
+    ],
+    source:
+      "Source: visibility baseline of 15 Google searches and 8 AI questions (ChatGPT, Perplexity, Gemini and Copilot), US and Canada, 26 November to 4 December 2026. Search Console and GA4 analysis, site crawls and a redirect check of old URLs.",
+    snapshot: {
+      start: "Nov 2026",
+      duration: "Baseline 26 Nov – 4 Dec 2026",
+      channels: "Technical SEO audit, AEO/GEO audit, Search Console and GA4, structured data, competitor analysis",
+      source: "Search Console, GA4, Google results and AI answers",
+    },
+    pdf: "/case-studies/search-and-ai-visibility-audit-case-study-adventure-tour-operator.pdf",
     published: "2026-12-15",
-    modified: "2026-12-15",
+    modified: "2026-12-16",
     serviceSlugs: ["seo", "ai-search-visibility-audit"],
-    metaTitle: "AI & Search Visibility Audit: 135 of 192 AI Answers | Race Digital",
+    metaTitle: "Search & AI Visibility Audit: 312 Checks | Race Digital",
     metaDescription:
-      "Search and AI visibility audit: 312 checks, 7 root causes, 30 fixes. A tour operator named in 135 of 192 AI answers but on page one for only 6 of 104 non-brand searches.",
+      "Why a tour operator named in 135 of 192 AI answers reached Google page one for only 6 of 104 searches. 312 checks, 7 root causes, 30 prioritised fixes.",
   },
   {
     slug: "naan-kabob",
