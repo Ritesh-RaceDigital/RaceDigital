@@ -121,25 +121,26 @@ function CaseStudyRoute() {
         />
       </div>
 
-      {/* Key stats strip: each stat shows its baseline when we have one */}
+      {/* Key stats: centred cards that share the row, whatever the count */}
       <section className="border-b border-border bg-paper-deep">
-        <div
-          className={`mx-auto grid max-w-[1440px] gap-x-10 gap-y-8 px-5 py-14 md:px-8 ${
-            ["", "text-center", "sm:grid-cols-2", "sm:grid-cols-3", "sm:grid-cols-2 lg:grid-cols-4"][
-              Math.min(study.results.length, 4)
-            ]
-          }`}
-        >
+        <div className="mx-auto flex max-w-[1100px] flex-wrap justify-center gap-4 px-5 py-14 md:gap-6 md:px-8 md:py-16">
           {study.results.map((r, i) => (
-            <Reveal key={r.label} delay={i * 70}>
-              <p className="font-display text-4xl font-extrabold tracking-tight text-g-blue-ink sm:text-[3rem]">
+            <Reveal
+              key={r.label}
+              delay={i * 70}
+              className="flex min-w-[15rem] flex-1 basis-[15rem] flex-col items-center rounded-2xl border border-border bg-background px-6 py-9 text-center shadow-[0_18px_40px_-30px_rgba(40,20,10,0.35)]"
+            >
+              <span className="block h-[3px] w-8 bg-g-blue" />
+              <p className="mt-5 font-display text-[2.6rem] font-extrabold leading-none tracking-tight text-g-blue-ink sm:text-[3.2rem]">
                 {r.value}
               </p>
+              <p className="mt-3 text-sm font-medium text-foreground">{r.label}</p>
               {r.was && (
-                <p className="mt-1 text-sm font-medium text-muted-foreground">was {r.was}</p>
+                <p className="mt-2 rounded-full bg-secondary px-3 py-1 text-xs font-medium text-muted-foreground">
+                  was {r.was}
+                </p>
               )}
-              <p className="mt-2 text-sm text-muted-foreground">{r.label}</p>
-              {r.range && <p className="mt-1 text-xs text-muted-foreground">{r.range}</p>}
+              {r.range && <p className="mt-2 text-xs text-muted-foreground">{r.range}</p>}
             </Reveal>
           ))}
         </div>
