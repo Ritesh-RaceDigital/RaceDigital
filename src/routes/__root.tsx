@@ -99,6 +99,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
     scripts: [
+      // Google tag (GTM-PH78DC3X). Lives in the root route so every page, current and future,
+      // gets it exactly once. Do not add it to individual pages.
+      { src: "https://www.googletagmanager.com/gtm.js?id=GTM-PH78DC3X", async: true },
+      {
+        children: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+      },
       {
         type: "application/ld+json",
         children: JSON.stringify(organizationLd()),
