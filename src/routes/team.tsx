@@ -14,7 +14,7 @@ import { leadership, team, teamValues } from "@/lib/team-content";
 const founderStats = [
   { to: 2, suffix: "+", label: "Years in business" },
   { to: 50, suffix: "+", label: "Clients served" },
-  { to: 6, label: "Service lines" },
+  { to: 8, label: "Service lines" },
 ];
 
 const title = "Meet the Team — Race Digital, Ahmedabad";

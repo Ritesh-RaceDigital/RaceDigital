@@ -75,7 +75,7 @@ export function Services() {
             <p className="tag">what we do</p>
             <h2 className="display-lg mt-7 max-w-[18ch]">
               Solutions that drive results.{" "}
-              <span className="text-muted-foreground">Six disciplines, one team.</span>
+              <span className="text-muted-foreground">Eight disciplines, one team.</span>
             </h2>
           </Reveal>
           <Reveal delay={90}>

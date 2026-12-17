@@ -36,7 +36,7 @@ export const Route = createFileRoute("/about")({
 const stats = [
   { to: 50, suffix: "+", label: "Satisfied clients" },
   { to: 2, suffix: "+", label: "Years in business" },
-  { to: 6, label: "Core service lines" },
+  { to: 8, label: "Core service lines" },
   { to: 190, suffix: "%", label: "Best traffic lift delivered" },
 ];
 
