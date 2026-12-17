@@ -122,39 +122,70 @@ export function ServicePage({ service }: { service: ServiceContent }) {
               </h2>
             </Reveal>
             <div
-              className={`mt-12 grid gap-10 ${
-                proofs.length === 1
-                  ? "mx-auto max-w-3xl"
-                  : proofs.length === 3
-                    ? "md:grid-cols-3"
-                    : "md:grid-cols-2"
+              className={`mt-12 grid gap-6 ${
+                proofs.length === 3
+                  ? "lg:grid-cols-3"
+                  : proofs.length === 2
+                    ? "md:grid-cols-2"
+                    : ""
               }`}
             >
-              {proofs.map((proof, i) => (
-                <Reveal key={proof.slug} delay={i * 70} className="border-t border-border pt-6">
-                  <p className="tag">{proof.client}</p>
-                  <p className="mt-3 text-lg font-bold leading-snug tracking-tight">
-                    {proof.headline} <span className="text-g-blue-ink">{proof.accent}</span>
-                  </p>
-                  <div className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
-                    {proof.results.slice(0, 3).map((r) => (
-                      <p key={r.label}>
-                        <span className="font-display text-2xl font-extrabold tracking-tight text-g-blue-ink">
-                          {r.value}
-                        </span>
-                        <span className="ml-2 text-xs text-muted-foreground">{r.label}</span>
-                      </p>
-                    ))}
-                  </div>
-                  <Link
-                    to="/case-studies/$slug"
-                    params={{ slug: proof.slug }}
-                    className="link-draw mt-5 inline-block text-sm font-medium"
+              {proofs.map((proof, i) => {
+                const wide = proofs.length === 1;
+                return (
+                  <Reveal
+                    key={proof.slug}
+                    delay={i * 70}
+                    className={`rounded-2xl border border-border bg-background p-7 md:p-9 ${
+                      wide ? "grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-14" : ""
+                    }`}
                   >
-                    Read the full case study →
-                  </Link>
-                </Reveal>
-              ))}
+                    <div>
+                      <p className="tag">{proof.client}</p>
+                      <p
+                        className={`mt-3 font-bold leading-snug tracking-tight ${
+                          wide ? "text-2xl md:text-[1.7rem]" : "text-lg"
+                        }`}
+                      >
+                        {proof.headline} <span className="text-g-blue-ink">{proof.accent}</span>
+                      </p>
+                      <Link
+                        to="/case-studies/$slug"
+                        params={{ slug: proof.slug }}
+                        className="link-draw mt-6 inline-block text-sm font-medium"
+                      >
+                        Read the full case study →
+                      </Link>
+                    </div>
+                    <dl
+                      className={`${wide ? "" : "mt-6 border-t border-border pt-6"} grid gap-4 ${
+                        wide ? (proof.results.length >= 3 ? "sm:grid-cols-3" : proof.results.length === 2 ? "sm:grid-cols-2" : "") : ""
+                      }`}
+                    >
+                      {proof.results.slice(0, 3).map((r) => (
+                        <div
+                          key={r.label}
+                          className={
+                            wide
+                              ? "rounded-xl bg-paper-deep p-5"
+                              : "flex items-baseline gap-3"
+                          }
+                        >
+                          <dt className="sr-only">{r.label}</dt>
+                          <dd>
+                            <span className="font-display text-3xl font-extrabold tracking-tight text-g-blue-ink">
+                              {r.value}
+                            </span>
+                            <span className={`text-xs text-muted-foreground ${wide ? "mt-1 block" : "ml-2"}`}>
+                              {r.label}
+                            </span>
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                  </Reveal>
+                );
+              })}
             </div>
           </div>
         </section>

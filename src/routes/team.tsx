@@ -1,5 +1,6 @@
 import { pageHead, breadcrumbLd } from "@/lib/seo";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { ChevronRight } from "lucide-react";
 
 import { PageShell } from "@/components/site/page-shell";
 import { PageHero } from "@/components/site/page-hero";
@@ -60,8 +61,8 @@ function TeamPage() {
 
         {leadership.length === 1 ? (
           <Reveal className="mt-10">
-            <div className="grid gap-12 lg:grid-cols-[minmax(0,26rem)_1fr] lg:items-center">
-              <div className="group relative overflow-hidden rounded-[1.75rem] bg-secondary">
+            <div className="grid overflow-hidden rounded-[1.75rem] border border-border bg-paper-deep lg:grid-cols-[minmax(0,26rem)_1fr] lg:items-stretch">
+              <div className="group relative overflow-hidden bg-secondary">
                 <img
                   src={leadership[0].photo}
                   srcSet={`${leadership[0].photoSm} 320w, ${leadership[0].photo} 640w`}
@@ -70,26 +71,26 @@ function TeamPage() {
                   loading="lazy"
                   width={640}
                   height={800}
-                  className="aspect-[4/5] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                  className="aspect-[4/5] h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                 />
                 <span className="absolute bottom-4 left-4 rounded-full bg-background/90 px-3 py-1 text-[0.65rem] uppercase tracking-[0.18em] text-muted-foreground backdrop-blur">
                   {leadership[0].focus}
                 </span>
               </div>
 
-              <div>
+              <div className="flex flex-col justify-center p-8 md:p-12 lg:p-16">
                 <h2 className="font-display text-[2.1rem] font-extrabold leading-tight tracking-tight sm:text-[2.6rem]">
                   {leadership[0].name}
                 </h2>
                 <p className="mt-2 text-base font-medium text-g-blue-ink">{leadership[0].role}</p>
                 <span className="mt-6 block h-px w-16 bg-g-blue" />
-                <p className="mt-6 max-w-lg text-[1.05rem] leading-relaxed text-muted-foreground">
+                <p className="mt-6 max-w-2xl text-[1.15rem] leading-relaxed text-muted-foreground">
                   {leadership[0].note}
                 </p>
 
-                <dl className="mt-10 grid max-w-lg grid-cols-3 gap-6 border-t border-border pt-8">
+                <dl className="mt-10 grid max-w-2xl grid-cols-3 gap-4">
                   {founderStats.map((s) => (
-                    <div key={s.label}>
+                    <div key={s.label} className="rounded-xl bg-background p-5">
                       <dd className="font-display text-[1.9rem] font-extrabold tracking-tight">
                         <Counter to={s.to} suffix={s.suffix} />
                       </dd>
@@ -99,6 +100,22 @@ function TeamPage() {
                     </div>
                   ))}
                 </dl>
+
+                <div className="mt-10 flex flex-wrap items-center gap-4">
+                  <Link to="/contact" className="pill group">
+                    Get your free audit
+                    <span className="pill-chip group-hover:translate-x-0.5">
+                      <ChevronRight className="size-4" strokeWidth={2.4} />
+                    </span>
+                  </Link>
+                  <a
+                    href="https://calendly.com/ritesh-p-racedigital/30min"
+                    rel="noopener"
+                    className="link-draw text-sm font-medium"
+                  >
+                    Book a 30-minute call →
+                  </a>
+                </div>
               </div>
             </div>
           </Reveal>
