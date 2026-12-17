@@ -155,13 +155,13 @@ export function Hero() {
 
       <div className="relative mx-auto max-w-[1440px] px-5 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
         <p className="letter-in tag" style={{ animationDelay: "40ms" }}>
-          Performance marketing for international SMBs · Ahmedabad studio
+          Performance marketing for SMBs worldwide · Ahmedabad studio
         </p>
 
         <h1 className="display-xl mt-6 max-w-[20ch] -ml-[0.06em] lg:max-w-[calc(100vw-30rem)] lg:text-[clamp(2.75rem,5.6vw,5rem)] xl:max-w-[calc(100vw-44rem)] xl:text-[clamp(3.5rem,4.6vw,5.25rem)]">
           <Letters text="Google Ads, SEO & web results for" />{" "}
           <span className="text-muted-foreground">
-            <Letters text="SMBs in the US, UK, Canada and Australia" />
+            <Letters text="SMBs worldwide" />
           </span>
         </h1>
 

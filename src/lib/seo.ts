@@ -107,10 +107,8 @@ export function organizationLd() {
       "https://www.instagram.com/theracedigital/",
       "https://www.facebook.com/profile.php?id=61573025625154",
     ],
-    areaServed: ["United States", "United Kingdom", "Canada", "Australia", "India"].map((name) => ({
-      "@type": "Country",
-      name,
-    })),
+    // Serves clients worldwide (not limited to specific countries).
+    areaServed: "Worldwide",
     knowsAbout: [
       "Search engine optimisation",
       "Pay per click advertising",

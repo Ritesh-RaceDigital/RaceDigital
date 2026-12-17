@@ -24,8 +24,7 @@ export function Voices() {
             </h2>
             <p className="mt-6 max-w-md leading-relaxed text-background/65">
               Race Digital is a digital marketing studio based in Ahmedabad, India, running Google Ads,
-              SEO and web projects for small and mid-sized businesses in the US, UK, Canada and
-              Australia.
+              SEO and web projects for small and mid-sized businesses worldwide.
             </p>
             <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4 text-sm text-background/55">
               <p>

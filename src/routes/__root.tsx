@@ -81,11 +81,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Race Digital: Google Ads & SEO for US, UK & Canada SMBs" },
+      { title: "Race Digital: Google Ads & SEO for SMBs Worldwide" },
       {
         name: "description",
         content:
-          "Race Digital runs Google Ads, SEO, paid social and web design for SMBs in the US, UK, Canada and Australia. Get a free audit. Based in Ahmedabad, India.",
+          "Race Digital runs Google Ads, SEO, paid social and web design for SMBs worldwide. Get a free audit. Based in Ahmedabad, India.",
       },
       { name: "author", content: "Race Digital" },
       { property: "og:type", content: "website" },
