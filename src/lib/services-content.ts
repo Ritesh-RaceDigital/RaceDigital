@@ -338,7 +338,7 @@ export const services: ServiceContent[] = [
       },
       {
         q: "What's the minimum budget required to start?",
-        a: "We recommend a minimum of ₹25,000–₹50,000 per month depending on platform and campaign type, customised to your goals and expected returns.",
+        a: "It depends on the platform, audience and campaign type. We scope a realistic ad budget around your goals and expected returns in your free audit.",
       },
     ],
     metaTitle: "Paid Social Ads Agency in Ahmedabad — Race Digital",
@@ -539,7 +539,7 @@ export const services: ServiceContent[] = [
     bullets: [
       "Your vision, our execution",
       "Crafting ideas into digital reality",
-      "Competitive pricing, quality work",
+      "Clear scope, quality work",
     ],
     aside: "Your website is the front door. Most of them slam shut in five seconds.",
     lead: {
@@ -604,7 +604,7 @@ export const services: ServiceContent[] = [
       },
       {
         q: "How much does a new website cost?",
-        a: "Cost varies with design complexity, number of pages, functionality and integrations. We offer transparent, scalable pricing.",
+        a: "Cost varies with design complexity, number of pages, functionality and integrations. We scope it with you after a free audit, in writing, before any work begins.",
       },
       {
         q: "Can you assist with SEO and digital marketing strategies?",

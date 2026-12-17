@@ -50,7 +50,7 @@ export const posts: BlogPost[] = [
       {
         heading: "One page per service, written like a human",
         paragraphs: [
-          "A single 'Services' page trying to rank for six things will rank for none of them. Split them, give each one a real intro, real pricing signals, and a real next step.",
+          "A single 'Services' page trying to rank for six things will rank for none of them. Split them, give each one a real intro, real proof points, and a real next step.",
           "Then link them to each other from the body copy, not just the footer. Internal links are the most under-used lever in Indian SMB sites.",
         ],
       },
