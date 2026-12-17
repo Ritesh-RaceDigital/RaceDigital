@@ -49,7 +49,7 @@ function Letters({ text, className = "" }: { text: string; className?: string })
                 <span
                   key={`${ch}-${c}`}
                   className="letter-in inline-block"
-                  style={{ animationDelay: `${140 + i * 22}ms` }}
+                  style={{ animationDelay: `${Math.min(i * 8, 280)}ms` }}
                 >
                   {ch}
                 </span>

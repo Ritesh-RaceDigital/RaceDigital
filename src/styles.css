@@ -285,15 +285,15 @@
   }
 }
 
+/* Visible by default (server HTML, no-JS, above the fold). The Reveal component only sets
+   data-armed on elements that start below the fold, which then fade in when scrolled to. */
 @utility reveal {
-  opacity: 0;
-  transform: translateY(18px);
   transition:
     opacity 0.7s cubic-bezier(0.2, 0.8, 0.2, 1),
     transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
-  &[data-visible="true"] {
-    opacity: 1;
-    transform: none;
+  &[data-armed="true"]:not([data-visible="true"]) {
+    opacity: 0;
+    transform: translateY(18px);
   }
 }
 
@@ -306,20 +306,19 @@
 }
 
 /* Per-letter headline reveal */
+/* Text is always opaque so the headline paints (and counts for LCP) on first frame;
+   only the small upward settle is animated. */
 @keyframes letter-in {
   from {
-    opacity: 0;
-    transform: translateY(0.55em) rotate(2deg);
+    transform: translateY(0.4em);
   }
   to {
-    opacity: 1;
     transform: none;
   }
 }
 
 @utility letter-in {
-  opacity: 0;
-  animation: letter-in 0.62s cubic-bezier(0.2, 0.85, 0.25, 1) forwards;
+  animation: letter-in 0.5s cubic-bezier(0.2, 0.85, 0.25, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {

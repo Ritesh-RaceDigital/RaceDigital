@@ -13,10 +13,18 @@ export function Reveal({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
+  // "armed" = hidden until scrolled into view. Only ever set for elements that start below the
+  // fold, so above-the-fold content (and everything without JavaScript) is visible immediately.
+  const [armed, setArmed] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+    if (el.getBoundingClientRect().top < window.innerHeight) {
+      setVisible(true);
+      return;
+    }
+    setArmed(true);
     const io = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -34,6 +42,7 @@ export function Reveal({
     <Tag
       ref={ref as never}
       data-visible={visible}
+      data-armed={armed}
       style={{ transitionDelay: `${delay}ms` }}
       className={`reveal ${className}`}
     >
