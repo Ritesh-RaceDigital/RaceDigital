@@ -1,6 +1,8 @@
 import { ChevronRight, MessageCircle } from "lucide-react";
 import { useState, type FormEvent } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useNavigate } from "@tanstack/react-router";
+
+import { track } from "@/lib/analytics";
 
 import { Reveal } from "./reveal";
 
@@ -29,6 +31,7 @@ export function Contact() {
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(false);
+  const navigate = useNavigate();
 
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -53,9 +56,12 @@ export function Contact() {
       });
       const result = await res.json();
       if (result.success) {
+        track("form_submit", { form_name: "contact", interest });
         setSent(true);
         form.reset();
         setInterest(interests[0]);
+        // Dedicated confirmation URL so GTM/GA4 can use a page-view conversion as a backup signal.
+        void navigate({ to: "/thank-you" });
       } else {
         setError(true);
       }
