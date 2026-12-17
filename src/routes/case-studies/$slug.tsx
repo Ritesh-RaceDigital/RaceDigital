@@ -39,25 +39,22 @@ export const Route = createFileRoute("/case-studies/$slug")({
         image: absImage,
       }),
       scripts: [
-        ...(published
-          ? [
-              {
-                type: "application/ld+json",
-                children: JSON.stringify({
-                  "@context": "https://schema.org",
-                  "@type": "Article",
-                  headline: metaTitle,
-                  description: metaDescription,
-                  datePublished: published,
-                  dateModified: modified ?? published,
-                  mainEntityOfPage: url,
-                  ...(absImage ? { image: absImage } : {}),
-                  author: { "@id": `${SITE_URL}/#organization` },
-                  publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Race Digital", url: SITE_URL },
-                }),
-              },
-            ]
-          : []),
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: metaTitle,
+            description: metaDescription,
+            // TODO(owner): older case studies have no confirmed publish date. Add `published`/`modified`
+            // in case-studies-content.ts when known; dates are omitted rather than invented.
+            ...(published ? { datePublished: published, dateModified: modified ?? published } : {}),
+            mainEntityOfPage: url,
+            ...(absImage ? { image: absImage } : {}),
+            author: { "@id": `${SITE_URL}/#organization` },
+            publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "Race Digital", url: SITE_URL },
+          }),
+        },
         {
           type: "application/ld+json",
           children: JSON.stringify(

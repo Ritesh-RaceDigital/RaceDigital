@@ -12,6 +12,9 @@ export const ORG = {
   country: "IN",
 };
 
+/** TODO(owner): fill with real coordinates, e.g. { latitude: 23.xxxx, longitude: 72.xxxx }. */
+const GEO: { latitude: number; longitude: number } | null = null;
+
 type PageSeo = {
   title: string;
   description: string;
@@ -78,7 +81,6 @@ export function organizationLd() {
     url: SITE_URL,
     telephone: ORG.phone,
     email: ORG.email,
-    priceRange: "$$",
     address: {
       "@type": "PostalAddress",
       streetAddress: ORG.street,
@@ -87,13 +89,28 @@ export function organizationLd() {
       postalCode: ORG.postalCode,
       addressCountry: ORG.country,
     },
+    // TODO(owner): add exact coordinates of the Makarba office (latitude/longitude from Google Maps).
+    // Not guessed on purpose: wrong geo data is worse than none. Set GEO below and it is emitted automatically.
+    ...(GEO ? { geo: { "@type": "GeoCoordinates", latitude: GEO.latitude, longitude: GEO.longitude } } : {}),
+    // Source: contact page ("Mon–Sat, 10am to 7pm IST").
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "10:00",
+        closes: "19:00",
+      },
+    ],
     // Add the Clutch, Google Business Profile and Upwork profile URLs here once confirmed.
     sameAs: [
       "https://www.linkedin.com/company/racedigital/",
       "https://www.instagram.com/theracedigital/",
       "https://www.facebook.com/profile.php?id=61573025625154",
     ],
-    areaServed: ["Ahmedabad", "Gujarat", "India", "United States", "United Kingdom", "Canada", "Australia"],
+    areaServed: ["United States", "United Kingdom", "Canada", "Australia", "India"].map((name) => ({
+      "@type": "Country",
+      name,
+    })),
     knowsAbout: [
       "Search engine optimisation",
       "Pay per click advertising",
