@@ -67,6 +67,12 @@ const LEGACY_REDIRECTS: Record<string, string> = {
 function canonicalRedirect(request: Request): Response | null {
   const url = new URL(request.url);
   if (request.method !== "GET" && request.method !== "HEAD") return null;
+  // www → apex, permanently (a host-level redirect with a 307 is overridden by the host config).
+  if (url.hostname === "www.racedigital.in") {
+    url.hostname = "racedigital.in";
+    url.protocol = "https:";
+    return new Response(null, { status: 301, headers: { location: url.toString() } });
+  }
   const path = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, "") : url.pathname;
   const target = LEGACY_REDIRECTS[path] ?? path;
   if (target === url.pathname) return null;
