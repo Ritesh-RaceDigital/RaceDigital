@@ -15,3 +15,10 @@ The site pushes these events to `window.dataLayer` (see `src/lib/analytics.ts`).
 Data Layer Variables to create: `form_name`, `interest`, `link_url`, `link_text`.
 Test in GTM **Preview** mode before publishing. The tag loads on first interaction, so open Preview
 and click or scroll once before looking for events.
+
+## Consent Mode v2
+Defaults are `denied` for analytics_storage, ad_storage, ad_user_data, ad_personalization; the banner
+(`src/components/site/cookie-consent.tsx`) sends an `update`. In GTM, turn on **Consent Overview**
+and set consent requirements on tags: GA4 needs `analytics_storage`; Google Ads / remarketing tags need
+`ad_storage`, `ad_user_data`, `ad_personalization`. Custom HTML tags will NOT run under the strict
+CSP (no inline scripts allowed); use built-in tag templates instead.

@@ -11,11 +11,9 @@
  * The dataLayer array is created here if GTM has not loaded yet (GTM is deferred to first
  * interaction), so events queue and are processed as soon as the container starts.
  */
-type DataLayerEvent = { event: string; [key: string]: unknown };
-
 declare global {
   interface Window {
-    dataLayer?: DataLayerEvent[];
+    dataLayer?: unknown[];
   }
 }
 

@@ -44,6 +44,36 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+/**
+ * Content-Security-Policy with a per-request nonce: no 'unsafe-inline' for scripts.
+ * Inline scripts are only the framework's hydration scripts, which carry the nonce
+ * (see src/router.tsx). Everything else is an external file from our own origin, plus GTM/GA.
+ * Styles keep 'unsafe-inline' (React style attributes); this does not allow script execution.
+ */
+function buildCsp(nonce: string): string {
+  return [
+    "default-src 'self'",
+    `script-src 'self' 'nonce-${nonce}' https://www.googletagmanager.com`,
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: blob: https:",
+    "font-src 'self' data:",
+    "connect-src 'self' https://api.web3forms.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com",
+    "form-action 'self' https://api.web3forms.com",
+    "frame-src https://www.googletagmanager.com",
+    "frame-ancestors 'none'",
+    "base-uri 'self'",
+    "object-src 'none'",
+    "upgrade-insecure-requests",
+  ].join("; ");
+}
+
+function newNonce(): string {
+  const bytes = crypto.getRandomValues(new Uint8Array(16));
+  let bin = "";
+  for (const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin);
+}
+
 // Lovable's MCP/debug endpoints are not used by the public site; hide them in production.
 const BLOCKED_PATH = /^\/(mcp|\.mcp|\.well-known\/oauth-protected-resource)(\/|$)/;
 
@@ -89,8 +119,18 @@ export default {
         return new Response("Not found", { status: 404, headers: { "content-type": "text/plain" } });
       }
       const handler = await getServerEntry();
+      const nonce = newNonce();
+      // Never trust a client-supplied value: overwrite. (Mutated in place; the runtime's request
+      // object is not always a plain Request, so it cannot be cloned safely.)
+      request.headers.set("x-csp-nonce", nonce);
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      const normalized = await normalizeCatastrophicSsrResponse(response);
+      if ((normalized.headers.get("content-type") ?? "").includes("text/html")) {
+        const out = new Response(normalized.body, normalized);
+        out.headers.set("Content-Security-Policy", buildCsp(nonce));
+        return out;
+      }
+      return normalized;
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {

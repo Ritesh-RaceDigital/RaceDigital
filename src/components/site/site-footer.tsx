@@ -1,3 +1,4 @@
+import { openConsentPreferences } from "@/lib/consent";
 import { Link } from "@tanstack/react-router";
 
 import { Logo } from "./logo";
@@ -99,6 +100,7 @@ export function SiteFooter() {
           <div className="flex flex-wrap gap-6">
             <Link to="/privacy-policy" className="link-draw">Privacy policy</Link>
             <Link to="/terms" className="link-draw">Terms</Link>
+            <button type="button" onClick={openConsentPreferences} className="link-draw">Cookie preferences</button>
             <a href="mailto:info@racedigital.in" className="link-draw">info@racedigital.in</a>
           </div>
         </div>
