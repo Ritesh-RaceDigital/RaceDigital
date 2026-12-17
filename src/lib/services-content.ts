@@ -697,7 +697,7 @@ export const services: ServiceContent[] = [
     ],
     metaTitle: "Google Ad Grants Management for Nonprofits | Race Digital",
     metaDescription:
-      "Google Ad Grants management for nonprofits: suspension recovery, campaign rebuilds and cost-per-action tracking. 1,149 program actions at US$1.75 each for one client.",
+      "Google Ad Grants management for nonprofits: suspension recovery, campaign rebuilds and cost-per-action tracking. 1,149 actions at US$1.75 each for one client.",
   },
   {
     slug: "ai-search-visibility-audit",
@@ -769,7 +769,7 @@ export const services: ServiceContent[] = [
     ],
     metaTitle: "AI Search Visibility (AEO/GEO) Audit | Race Digital",
     metaDescription:
-      "AI search visibility audit: 312 checks, 7 root causes, 30 prioritised fixes. See how often AI names your business and where you rank on non-brand Google searches.",
+      "AI search visibility audit: 312 checks, 7 root causes, 30 prioritised fixes. See how often AI names your business and where you rank on non-brand searches.",
   },
 ];
 

@@ -13,7 +13,7 @@ import studio from "@/assets/studio.webp";
 
 const title = "About Race Digital | Google Ads & SEO Agency in Ahmedabad";
 const description =
-  "Meet the Ahmedabad team behind Google Ads, SEO and web design campaigns that grow revenue, not vanity metrics. Small team, named account lead, transparent reporting.";
+  "Meet the team behind Race Digital's Google Ads, SEO and web design work. Small team, named account lead, transparent reporting. Based in Ahmedabad, India.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({

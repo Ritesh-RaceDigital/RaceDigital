@@ -8,7 +8,7 @@ import { FinalCta } from "@/components/site/final-cta";
 import { caseStudies } from "@/lib/case-studies-content";
 import { pageHead, breadcrumbLd } from "@/lib/seo";
 
-const title = "Google Ads & SEO Success Stories: Real Results | Race Digital";
+const title = "Google Ads & SEO Case Studies | Race Digital";
 const description =
   "Google Ads success stories with real numbers: #1 Map Pack rankings, 0 to 30,000 monthly organic visitors, 3,029% more ticket sales. See how we did it.";
 

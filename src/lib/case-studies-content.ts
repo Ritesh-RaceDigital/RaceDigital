@@ -472,7 +472,7 @@ export const caseStudies: CaseStudy[] = [
     published: "2026-12-15",
     modified: "2026-12-16",
     serviceSlugs: ["web-design"],
-    metaTitle: "WordPress Malware Removal: 117 Spam Pages Gone | Race Digital",
+    metaTitle: "WordPress Malware Removal: 117 Spam Pages | Race Digital",
     metaDescription:
       "How Race Digital recovered a hacked WordPress site: 117 casino spam pages removed with 410 Gone, 0 malware after two scans and 0 Search Console issues.",
   },
@@ -647,9 +647,9 @@ export const caseStudies: CaseStudy[] = [
       "The Google Maps listing became a key driver of footfall, ranking prominently for relevant local searches, while content and local outreach established NAAN KABOB as a go-to name for Middle Eastern food in the Greater Toronto Area.",
     ],
     serviceSlugs: ["seo", "content-marketing", "link-building", "web-design"],
-    metaTitle: "NAAN KABOB Case Study — 0 to 30,000 Organic Visitors | Race Digital",
+    metaTitle: "NAAN KABOB: 0 to 30,000 Organic Visitors | Race Digital",
     metaDescription:
-      "How Race Digital took a new Toronto restaurant from zero to roughly 30,000 monthly organic visitors with local SEO, Google Maps optimisation, content and link building.",
+      "How Race Digital took a new Toronto restaurant from zero to about 30,000 monthly organic visitors with local SEO, Maps, content and link building.",
   },
   {
     slug: "roofing-contractors",
@@ -702,9 +702,9 @@ export const caseStudies: CaseStudy[] = [
       "The Roof Medic took the top spot for \"roofing contractor in Milton\" with a 5.0 rating from 150+ reviews, bringing steady enquiries for roof replacements, emergency patching, winter leak repairs and insurance work, without relying on paid ads.",
     ],
     serviceSlugs: ["seo", "content-marketing", "link-building"],
-    metaTitle: "Roofing Local SEO Case Study — #1 in the Map Pack | Race Digital",
+    metaTitle: "Roofing SEO Case Study: #1 in the Map Pack | Race Digital",
     metaDescription:
-      "How Race Digital ranked two Ontario roofing contractors #1 in the Google Map Pack in Mississauga and Milton with Google Business Profile optimisation, reviews and local content.",
+      "How Race Digital ranked two Ontario roofing contractors #1 in the Google Map Pack in Mississauga and Milton with profile work, reviews and local content.",
   },
   {
     slug: "london-door-company",
@@ -755,9 +755,9 @@ export const caseStudies: CaseStudy[] = [
       "The recovery shows how quickly technical fixes combined with content built around conversion can turn organic growth into qualified leads.",
     ],
     serviceSlugs: ["seo", "content-marketing", "link-building"],
-    metaTitle: "SEO Recovery Case Study — +70% Organic Traffic | Race Digital",
+    metaTitle: "SEO Case Study: +70% Organic Traffic | Race Digital",
     metaDescription:
-      "How Race Digital grew organic traffic by 70% and online enquiries by 40% in three months for a London luxury door company with technical SEO, content and link building.",
+      "How Race Digital grew organic traffic 70% and enquiries 40% in three months for a London luxury door company with technical SEO, content and link building.",
   },
   {
     slug: "air-riderz",
@@ -806,9 +806,9 @@ export const caseStudies: CaseStudy[] = [
       "The case shows how a tailored SEO and paid search strategy, built around each location, can drive footfall for a multi-location business.",
     ],
     serviceSlugs: ["seo", "content-marketing", "link-building", "ppc-services-ahmedabad", "web-design"],
-    metaTitle: "Multi-Location SEO Case Study — +376% Organic Users | Race Digital",
+    metaTitle: "Multi-Location SEO: +376% Organic Users | Race Digital",
     metaDescription:
-      "How Race Digital grew organic users by 376% and ticket purchases by 3,029% in seven months for a four-location trampoline park with location pages, local SEO and paid search.",
+      "How Race Digital grew organic users 376% and ticket purchases 3,029% in seven months for a four-location trampoline park with local SEO and paid search.",
   },
   {
     slug: "beatroute",
@@ -861,9 +861,9 @@ export const caseStudies: CaseStudy[] = [
       "BeatRoute now ranks on Google's first page for 50+ high-intent keywords, and its blog alone brings in more than 7,000 organic visits a month that feed the sales pipeline.",
     ],
     serviceSlugs: ["seo", "content-marketing", "link-building", "web-design"],
-    metaTitle: "B2B SaaS SEO Case Study — +266% Traffic, +367% Demos | Race Digital",
+    metaTitle: "B2B SaaS SEO: +266% Traffic, +367% Demos | Race Digital",
     metaDescription:
-      "How Race Digital grew BeatRoute's organic traffic from 6,000 to 22,000 users a month and demo bookings by 367% with keyword strategy, content, technical SEO and CRO.",
+      "How Race Digital grew BeatRoute's organic traffic from 6,000 to 22,000 users a month and demo bookings 367% with keyword strategy, content and technical SEO.",
   },
   {
     slug: "ecommerce-packaging-google-ads",
@@ -908,9 +908,9 @@ export const caseStudies: CaseStudy[] = [
       "Cost per conversion now holds between ₹71 and ₹85 every month. Every ₹1 of ad spend returns ₹16, and the next phase focuses on average order value and expanding the best campaigns.",
     ],
     serviceSlugs: ["ppc-services-ahmedabad"],
-    metaTitle: "E-commerce Google Ads Case Study — 2x Revenue, −40% CPA | Race Digital",
+    metaTitle: "E-commerce Google Ads: 2x Revenue, -40% CPA | Race Digital",
     metaDescription:
-      "How Race Digital doubled conversion value for an e-commerce packaging supplier on Google Ads, lifting ROAS from 12.85 to 16.01 and cutting cost per conversion by 40%.",
+      "How Race Digital doubled conversion value for a packaging e-commerce store on Google Ads, lifting ROAS from 12.85 to 16.01 and cutting cost per conversion 40%.",
   },
   {
     slug: "icebeanie",
@@ -956,9 +956,9 @@ export const caseStudies: CaseStudy[] = [
       "Monthly store sales grew from $3,336 in October 2024 to $7,138 in January 2025, orders rose from 46 to 117 and the conversion rate nearly doubled from 1.08% to 2.08%, with growth coming from both Google Ads and organic search.",
     ],
     serviceSlugs: ["ppc-services-ahmedabad", "seo", "web-design"],
-    metaTitle: "IceBeanie Google Ads Case Study — 91% to 218% ROAS | Race Digital",
+    metaTitle: "IceBeanie Google Ads: 91% to 218% ROAS | Race Digital",
     metaDescription:
-      "How Race Digital took Shark Tank-backed IceBeanie from 91% to 218% Google Ads ROAS in three months and more than doubled monthly sales and orders with paid search and SEO.",
+      "How Race Digital took Shark Tank-backed IceBeanie from 91% to 218% Google Ads ROAS in three months and more than doubled monthly sales and orders.",
   },
   {
     slug: "warranty67",
@@ -1051,7 +1051,7 @@ export const caseStudies: CaseStudy[] = [
       "Pairing strong, varied creative with Meta's automation proved an effective way to scale results for a franchise operating across multiple regions.",
     ],
     serviceSlugs: ["paid-social-ads"],
-    metaTitle: "Brooklyn Fitboxing Meta Ads Case Study — +79% Sales | Race Digital",
+    metaTitle: "Brooklyn Fitboxing Meta Ads: +79% Sales | Race Digital",
     metaDescription:
       "How Meta Advantage+ shopping campaigns delivered 79% more sales and a 44% lower cost per acquisition for Brooklyn Fitboxing International.",
   },
@@ -1094,7 +1094,7 @@ export const caseStudies: CaseStudy[] = [
       "Native, relatable short-form video engaged younger audiences and drove conversions more efficiently than traditional formal ads.",
     ],
     serviceSlugs: ["paid-social-ads"],
-    metaTitle: "PureGym Reels Ads Case Study — −81% Cost per ThruPlay | Race Digital",
+    metaTitle: "PureGym Reels Ads: -81% Cost per ThruPlay | Race Digital",
     metaDescription:
       "How authentic Facebook and Instagram Reels ads increased PureGym membership sign-ups by 11% and cut cost per ThruPlay by 81%.",
   },
@@ -1187,9 +1187,9 @@ export const caseStudies: CaseStudy[] = [
       "Centre of Healing Minds appears at the top of the local pack for \"therapist in Mississauga\" with a 4.7-star rating from 80 reviews, bringing more calls, website clicks and direction requests from Maps.",
     ],
     serviceSlugs: ["seo"],
-    metaTitle: "Local SEO & Google Business Profile Case Study | Race Digital",
+    metaTitle: "Local SEO & Google Business Profile Results | Race Digital",
     metaDescription:
-      "How Race Digital ranked For God Shakes (Ottawa) and Centre of Healing Minds (Mississauga) in Google's local top 3 with Google Business Profile optimisation and local SEO.",
+      "How Race Digital ranked For God Shakes (Ottawa) and Centre of Healing Minds (Mississauga) in Google's local top 3 with profile and local SEO work.",
   },
   {
     slug: "toyota-dealership",
@@ -1238,7 +1238,7 @@ export const caseStudies: CaseStudy[] = [
       who: "General manager, dealer group",
     },
     serviceSlugs: ["seo", "content-marketing", "web-design"],
-    metaTitle: "Toyota Dealer Group Case Study — 40% More Traffic | Race Digital",
+    metaTitle: "Toyota Dealer Group: 40% More Traffic | Race Digital",
     metaDescription:
       "Technical SEO, service-led content and local search work that grew a Toyota Dealer Group's monthly website users by 40% and tripled service enquiries.",
   },

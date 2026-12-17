@@ -27,7 +27,7 @@ export const Route = createFileRoute("/case-studies/category/$category")({
     const path = `/case-studies/category/${params.category}`;
     return {
       ...pageHead({
-        title: `${label} Case Studies — Real Client Results | Race Digital`,
+        title: `${label} Case Studies | Race Digital`,
         description: intro,
         path,
       }),
