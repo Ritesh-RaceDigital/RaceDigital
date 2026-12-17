@@ -9,6 +9,8 @@ import { Counter } from "@/components/site/counter";
 import { Ticker } from "@/components/site/ticker";
 import { Awards } from "@/components/site/awards";
 import { Voices } from "@/components/site/voices";
+import { caseStudies } from "@/lib/case-studies-content";
+import { leadership, team } from "@/lib/team-content";
 import studio from "@/assets/studio.webp";
 
 const title = "About Race Digital | Google Ads & SEO Agency in Ahmedabad";
@@ -33,11 +35,12 @@ export const Route = createFileRoute("/about")({
   component: AboutPage,
 });
 
+// Every figure is counted from site data or comes from a published case study.
 const stats = [
-  { to: 50, suffix: "+", label: "Satisfied clients" },
-  { to: 2, suffix: "+", label: "Years in business" },
+  { to: caseStudies.length, label: "Published case studies" },
   { to: 8, label: "Core service lines" },
-  { to: 190, suffix: "%", label: "Best traffic lift delivered" },
+  { to: leadership.length + team.length, label: "Specialists in one room" },
+  { to: 1507, suffix: "%", label: "ROAS lift, Albionshire case study" },
 ];
 
 const beliefs = [
@@ -63,7 +66,7 @@ const life = [
   "Open desks, loud debates, quiet focus hours",
   "Weekly teardown sessions on live campaigns",
   "Certified across Google Ads, GA4 and Meta",
-  "Recognised as a growing agency partner in Gujarat",
+  "Eight disciplines under one roof in Makarba",
 ];
 
 function AboutPage() {

@@ -1,19 +1,11 @@
-import {
-  ChevronRight,
-  Search,
-  MousePointerClick,
-  Megaphone,
-  BarChart3,
-  Target,
-  PenTool,
-  Zap,
-} from "lucide-react";
+import { ChevronRight } from "lucide-react";
 
 import { Reveal } from "./reveal";
 import { Link } from "@tanstack/react-router";
 
 import { caseStudies } from "@/lib/case-studies-content";
 
+import albionshireImg from "@/assets/cases/albionshire-overview.webp";
 import teamRitesh from "@/assets/team-ritesh-av.webp";
 import teamMomin from "@/assets/team-momin-av.webp";
 import teamNafe from "@/assets/team-nafe-av.webp";
@@ -70,89 +62,44 @@ export function Hero() {
       <span className="pointer-events-none absolute -right-40 -top-24 size-[520px] rounded-full bg-g-yellow-soft blur-3xl" />
       <span className="pointer-events-none absolute -left-52 top-[38rem] size-[420px] rounded-full bg-g-blue-soft blur-3xl" />
 
-      {/* radial growth ecosystem — six disciplines orbiting one focus */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute right-0 top-36 hidden origin-top-right scale-[0.82] lg:block xl:scale-100"
+      {/* real result: a client's own Google Ads dashboard, not an abstract graphic */}
+      <Link
+        to="/case-studies/$slug"
+        params={{ slug: "google-ads-albionshire" }}
+        aria-label="Read the Albionshire Diagnostics Google Ads case study"
+        className="group absolute right-8 top-32 hidden w-[26rem] lg:block xl:w-[36rem]"
       >
-        <div className="relative size-[32rem]">
-          {/* orbit rings */}
-          <span className="absolute inset-8 rounded-full border border-g-blue/10" />
-          <span className="absolute inset-[6.75rem] rounded-full border border-g-blue/15" />
-          <span className="absolute inset-[11rem] rounded-full bg-g-yellow-soft blur-2xl" />
-
-          {/* dashed flight path + nodes */}
-          <svg className="absolute inset-0 size-full" viewBox="0 0 512 512" fill="none">
-            <circle
-              cx="256"
-              cy="256"
-              r="210"
-              stroke="rgba(242,101,34,0.28)"
-              strokeWidth="1.5"
-              strokeDasharray="2 11"
-              strokeLinecap="round"
-            />
-            {[90, 30, -30, -90, -150, 150].map((deg) => {
-              const rad = (deg * Math.PI) / 180;
-              return (
-                <circle
-                  key={deg}
-                  cx={256 + 210 * Math.cos(rad)}
-                  cy={256 - 210 * Math.sin(rad)}
-                  r="3.5"
-                  fill="rgba(242,101,34,0.55)"
-                />
-              );
-            })}
-          </svg>
-
-          {/* center focus */}
-          <div className="absolute left-1/2 top-1/2 z-10 -translate-x-1/2 -translate-y-1/2">
-            <div className="floaty flex size-24 rotate-6 flex-col items-center justify-center gap-1.5 rounded-[1.75rem] border border-g-blue/25 bg-background shadow-[0_0_0_1px_rgba(242,101,34,0.08),0_24px_70px_-20px_rgba(242,101,34,0.7)]">
-              <Zap
-                className="size-9 fill-g-blue/15 text-g-blue"
-                strokeWidth={1.75}
-                style={{ filter: "drop-shadow(0 0 12px rgba(242,101,34,0.85))" }}
-              />
-              <span className="font-display text-[0.62rem] font-semibold uppercase tracking-[0.22em] text-g-blue-ink">
-                Growth
-              </span>
-            </div>
+        <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-[0_40px_90px_-40px_rgba(242,101,34,0.55)] transition-transform duration-500 group-hover:-translate-y-1">
+          <div className="flex items-center gap-1.5 border-b border-border bg-secondary px-4 py-2.5">
+            <span className="size-2.5 rounded-full bg-g-red/70" />
+            <span className="size-2.5 rounded-full bg-g-yellow" />
+            <span className="size-2.5 rounded-full bg-g-green/70" />
+            <span className="ml-3 truncate text-[0.65rem] uppercase tracking-[0.16em] text-muted-foreground">
+              Google Ads · Albionshire Diagnostics (UK)
+            </span>
           </div>
-
-          {/* orbiting disciplines */}
-          {[
-            { Icon: Search, label: "SEO", x: 256, y: 46, d: "0s" },
-            { Icon: MousePointerClick, label: "PPC", x: 438, y: 151, d: "1.1s" },
-            { Icon: Megaphone, label: "Social", x: 438, y: 361, d: "2.2s" },
-            { Icon: BarChart3, label: "Analytics", x: 256, y: 466, d: "3.3s" },
-            { Icon: Target, label: "Leads", x: 74, y: 361, d: "4.4s" },
-            { Icon: PenTool, label: "Content", x: 74, y: 151, d: "5.5s" },
-          ].map(({ Icon, label, x, y, d }) => (
-            <div
-              key={label}
-              className="absolute -translate-x-1/2 -translate-y-1/2"
-              style={{ left: x, top: y }}
-            >
-              <div
-                className="floaty pointer-events-auto flex size-24 flex-col items-center justify-center gap-2 rounded-[1.5rem] border border-white bg-background/80 shadow-[0_18px_55px_-22px_rgba(242,101,34,0.6)] backdrop-blur-md transition-transform duration-300 hover:scale-110"
-                style={{ animationDelay: d }}
-              >
-                <span className="flex size-10 items-center justify-center rounded-xl bg-g-blue-soft text-g-blue transition-colors duration-300 hover:bg-g-blue hover:text-white">
-                  <Icon
-                    className="size-5"
-                    strokeWidth={2}
-                    style={{ filter: "drop-shadow(0 0 6px rgba(242,101,34,0.5))" }}
-                  />
-                </span>
-                <span className="font-display text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-foreground/70">
-                  {label}
-                </span>
-              </div>
-            </div>
-          ))}
+          <img
+            src={albionshireImg}
+            alt="Google Ads account overview for Albionshire Diagnostics"
+            width={1600}
+            height={816}
+            loading="lazy"
+            decoding="async"
+            className="block h-auto w-full"
+          />
         </div>
-      </div>
+        <p className="mt-3 text-right text-[0.7rem] text-muted-foreground">
+          Screenshot from the client&apos;s Google Ads account. Full numbers in the case study.
+        </p>
+        <div className="absolute -bottom-6 -left-8 rounded-xl border border-border bg-background px-5 py-4 shadow-lg">
+          <p className="font-display text-3xl font-extrabold leading-none text-g-blue-ink">1,507%</p>
+          <p className="mt-1 text-xs text-muted-foreground">ROAS, up from 293%</p>
+        </div>
+        <div className="absolute -right-3 -top-5 rounded-xl border border-border bg-background px-5 py-4 shadow-lg">
+          <p className="font-display text-2xl font-extrabold leading-none">81% less</p>
+          <p className="mt-1 text-xs text-muted-foreground">ad spend, same revenue</p>
+        </div>
+      </Link>
 
       <div className="relative mx-auto max-w-[1440px] px-5 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
         <p className="letter-in tag" style={{ animationDelay: "40ms" }}>

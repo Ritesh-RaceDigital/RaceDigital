@@ -1,17 +1,9 @@
 import { pageHead, breadcrumbLd, ORG, SITE_URL } from "@/lib/seo";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
-import {
-  BarChart3,
-  ChevronRight,
-  LayoutTemplate,
-  Megaphone,
-  MousePointerClick,
-  PenTool,
-  Search,
-  type LucideIcon,
-} from "lucide-react";
+import { ChevronRight } from "lucide-react";
 
 import { PageShell } from "@/components/site/page-shell";
+import { BlogCover } from "@/components/site/blog-cover";
 import { Reveal } from "@/components/site/reveal";
 import { FinalCta } from "@/components/site/final-cta";
 import { posts, formatPostDate, getReadTime, type BlogPost } from "@/lib/blog-content";
@@ -63,48 +55,8 @@ export const Route = createFileRoute("/blog/$slug")({
   component: BlogPostRoute,
 });
 
-const categoryIcons: Record<string, LucideIcon> = {
-  SEO: Search,
-  PPC: MousePointerClick,
-  "Paid Social": Megaphone,
-  Content: PenTool,
-  Analytics: BarChart3,
-  "Web Design": LayoutTemplate,
-};
-
 function FeaturedImage({ post }: { post: BlogPost }) {
-  if (post.image) {
-    return (
-      <img
-        src={post.image}
-        alt={post.title}
-        className="aspect-[16/9] w-full rounded-3xl object-cover object-[center_55%]"
-        fetchPriority="high"
-        width={1600}
-        height={900}
-      />
-    );
-  }
-  const Icon = categoryIcons[post.category] ?? Search;
-  return (
-    <div
-      role="img"
-      aria-label={`${post.category} — ${post.title}`}
-      className="relative flex aspect-[21/9] w-full items-center justify-center overflow-hidden rounded-3xl border border-border bg-gradient-to-br from-g-yellow-soft via-background to-g-blue-soft"
-    >
-      <span className="pointer-events-none absolute -left-16 -top-20 size-72 rounded-full bg-g-blue/10 blur-3xl" />
-      <span className="pointer-events-none absolute -bottom-24 -right-10 size-80 rounded-full bg-g-blue/15 blur-3xl" />
-      <span className="pointer-events-none absolute inset-6 rounded-[1.25rem] border border-g-blue/10 sm:inset-10" />
-      <div className="relative flex flex-col items-center gap-4">
-        <span className="flex size-20 items-center justify-center rounded-3xl border border-white bg-background/80 text-g-blue shadow-[0_24px_60px_-24px_rgba(242,101,34,0.7)] backdrop-blur-md sm:size-28">
-          <Icon className="size-9 sm:size-12" strokeWidth={1.75} />
-        </span>
-        <span className="font-display text-xs font-semibold uppercase tracking-[0.28em] text-g-blue-ink">
-          {post.category}
-        </span>
-      </div>
-    </div>
-  );
+  return <BlogCover category={post.category} title={post.title} className="aspect-[21/9] rounded-3xl" />;
 }
 
 function BlogPostRoute() {

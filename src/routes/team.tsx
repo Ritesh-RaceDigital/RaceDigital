@@ -9,13 +9,13 @@ import { FinalCta } from "@/components/site/final-cta";
 import { Counter } from "@/components/site/counter";
 import { CultureGallery } from "@/components/site/culture-gallery";
 import { leadership, team, teamValues } from "@/lib/team-content";
+import { caseStudies } from "@/lib/case-studies-content";
 
-// Same figures used in the homepage hero stats — repeated here so a single
-// founder's spotlight has real credibility markers instead of empty space.
-const founderStats = [
-  { to: 2, suffix: "+", label: "Years in business" },
-  { to: 50, suffix: "+", label: "Clients served" },
+// Figures are counted from site data, not typed in by hand.
+const founderStats: { to: number; suffix?: string; label: string }[] = [
+  { to: caseStudies.length, label: "Published case studies" },
   { to: 8, label: "Service lines" },
+  { to: leadership.length + team.length, label: "Specialists" },
 ];
 
 const title = "Meet the Team — Race Digital, Ahmedabad";

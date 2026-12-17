@@ -5,6 +5,7 @@ import { ChevronRight } from "lucide-react";
 import { PageShell } from "@/components/site/page-shell";
 import { PageHero } from "@/components/site/page-hero";
 import { Reveal } from "@/components/site/reveal";
+import { BlogCover } from "@/components/site/blog-cover";
 import { FinalCta } from "@/components/site/final-cta";
 import { posts, formatPostDate, getReadTime } from "@/lib/blog-content";
 
@@ -40,7 +41,7 @@ function BlogIndex() {
         title="What we've learned,"
         accent="written down."
         intro="Every post here comes out of real accounts — the audits, the tests that failed, the fixes that moved a number. If it hasn't worked for a client, it doesn't get published."
-        bullets={["Written by the people doing the work", "Specific to Indian SMB budgets", "No gated PDFs"]}
+        bullets={["Written by the people doing the work", "Specific to small-business budgets", "No gated PDFs"]}
         aside="Have a question we haven't answered? Ask and we'll write it up."
       />
 
@@ -50,18 +51,13 @@ function BlogIndex() {
             <Link
               to="/blog/$slug"
               params={{ slug: lead.slug }}
-              className="group grid gap-8 rounded-[2rem] border border-border bg-secondary/40 p-8 md:grid-cols-[1.2fr_1fr] md:items-end md:p-12"
+              className="group grid gap-8 rounded-[2rem] border border-border bg-secondary/40 p-6 md:grid-cols-[1fr_1.1fr] md:items-center md:gap-12 md:p-10"
             >
-              {lead.image && (
-                <img
-                  src={lead.image}
-                  alt={lead.title}
-                  fetchPriority="high"
-                  width={1600}
-                  height={900}
-                  className="aspect-[16/9] w-full rounded-2xl object-cover object-[center_55%] md:col-span-2"
-                />
-              )}
+              <BlogCover
+                category={lead.category}
+                title={lead.title}
+                className="aspect-[4/3] rounded-2xl md:row-span-2"
+              />
               <div>
                 <p className="text-xs uppercase tracking-[0.18em] text-g-blue-ink">{lead.category}</p>
                 <h2 className="mt-5 font-display text-[2rem] font-extrabold leading-[1.05] tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[2.8rem]">
@@ -93,18 +89,12 @@ function BlogIndex() {
                 params={{ slug: p.slug }}
                 className="group grid gap-4 border-t border-border py-9 last:border-b md:grid-cols-[15rem_minmax(0,1.1fr)_minmax(0,1fr)_auto] md:items-center md:gap-8"
               >
-                {p.image ? (
-                  <img
-                    src={p.image}
-                    alt={p.title}
-                    loading="lazy"
-                    width={800}
-                    height={600}
-                    className="aspect-[4/3] w-full rounded-2xl object-cover object-[center_55%]"
-                  />
-                ) : (
-                  <span />
-                )}
+                <BlogCover
+                  category={p.category}
+                  title={p.title}
+                  compact
+                  className="aspect-[4/3] rounded-2xl md:row-span-2"
+                />
                 <div>
                   <span className="text-xs uppercase tracking-[0.18em] text-g-blue-ink">
                     {p.category}

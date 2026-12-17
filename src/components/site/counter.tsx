@@ -14,7 +14,7 @@ export function Counter({
   return (
     <span className={`tabular-nums ${className}`}>
       {prefix}
-      {to.toFixed(decimals)}
+      {to.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals })}
       {suffix}
     </span>
   );

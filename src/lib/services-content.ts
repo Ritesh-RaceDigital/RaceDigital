@@ -492,8 +492,8 @@ export const services: ServiceContent[] = [
         note: "Every link reported with its metrics, so you can verify the value of each placement.",
       },
       {
-        title: "85% client retention",
-        note: "Results-driven strategy at competitive rates — most clients stay long after the first campaign.",
+        title: "Scoped to your goals",
+        note: "We set scope after a free audit, so effort goes into the links that can move your rankings.",
       },
     ],
     faqNote: "Quick answers for your link building and SEO queries.",
@@ -577,7 +577,7 @@ export const services: ServiceContent[] = [
         note: "Clean markup, fast Core Web Vitals and discoverable structure so marketing isn't fighting the build.",
       },
     ],
-    reasonsHeading: "Why we're considered among India's best",
+    reasonsHeading: "Why choose us for web design",
     reasons: [
       {
         title: "Experience that shows",

@@ -7,8 +7,6 @@ import { SiteNav } from "@/components/site/site-nav";
 import { Hero } from "@/components/site/hero";
 import { Ticker } from "@/components/site/ticker";
 import { Services } from "@/components/site/services";
-import { PerksStrip } from "@/components/site/perks-strip";
-import { WhyUs } from "@/components/site/why-us";
 import { Method } from "@/components/site/method";
 import { Results } from "@/components/site/results";
 import { Voices } from "@/components/site/voices";
@@ -46,8 +44,6 @@ function Index() {
         <Hero />
         <Ticker />
         <Services />
-        <PerksStrip />
-        <WhyUs />
         <Method />
         <Results />
         <Voices />
