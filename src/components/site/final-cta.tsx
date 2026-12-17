@@ -24,7 +24,7 @@ export function FinalCta() {
             </p>
             <div className="mt-11 flex flex-wrap items-center gap-4">
               <Link to="/contact" className="pill group bg-card">
-                Get a free audit
+                Get your free audit
                 <span className="pill-chip group-hover:translate-x-0.5">
                   <ChevronRight className="size-4" strokeWidth={2.4} />
                 </span>

@@ -141,7 +141,7 @@ export function Services() {
             worth funding first.
           </p>
           <Link to="/contact" className="pill group shrink-0">
-            Get a free audit
+            Get your free audit
             <span className="pill-chip group-hover:translate-x-0.5">
               <ChevronRight className="size-4" strokeWidth={2.4} />
             </span>

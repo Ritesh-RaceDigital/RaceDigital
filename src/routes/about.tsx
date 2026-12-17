@@ -126,7 +126,7 @@ function AboutPage() {
               the whole pitch.
             </p>
             <Link to="/contact" className="pill group mt-2 inline-flex">
-              Work with us
+              Get your free audit
               <span className="pill-chip group-hover:translate-x-0.5">
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>

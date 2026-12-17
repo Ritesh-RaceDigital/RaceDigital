@@ -300,7 +300,7 @@ function CaseStudyRoute() {
                 </span>
               </a>
               <Link to="/contact" className="pill group border-transparent bg-secondary">
-                Get a similar plan
+                Get your free audit
                 <span className="pill-chip bg-foreground text-background group-hover:translate-x-0.5">
                   <ChevronRight className="size-4" strokeWidth={2.4} />
                 </span>

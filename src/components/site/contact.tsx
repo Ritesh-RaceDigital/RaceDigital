@@ -42,7 +42,7 @@ export function Contact() {
 
     data.append("access_key", WEB3FORMS_ACCESS_KEY);
     data.set("interest", interest);
-    data.set("subject", `Quote request — ${name || "New enquiry"} (${interest})`);
+    data.set("subject", `Free audit request — ${name || "New enquiry"} (${interest})`);
     data.set("from_name", "Race Digital website");
 
     setSending(true);
@@ -92,7 +92,7 @@ export function Contact() {
                 Begin your <span className="text-muted-foreground">success journey today.</span>
               </h2>
               <p className="mt-7 max-w-sm text-[1.05rem] leading-relaxed text-muted-foreground">
-                Reach out today for a free quote and discover how our tailored marketing strategies
+                Reach out today for a free audit and discover how our tailored marketing strategies
                 can elevate your business. With our expert team by your side, achieving your goals
                 is just a click away.
               </p>
@@ -259,14 +259,14 @@ export function Contact() {
 
                 <div className="mt-11 flex flex-wrap items-center justify-between gap-5 border-t border-border pt-8">
                   <p className="max-w-[26ch] text-xs leading-relaxed text-muted-foreground">
-                    No newsletter, no CRM drip. Just a free quote and a reply.
+                    No newsletter, no CRM drip. Just a free audit and a reply.
                   </p>
                   <button
                     type="submit"
                     disabled={sending}
                     className="pill group border-foreground disabled:opacity-60"
                   >
-                    {sending ? "Sending…" : "Get a quote"}
+                    {sending ? "Sending…" : "Get my free audit"}
                     <span className="pill-chip group-hover:translate-x-0.5">
                       <ChevronRight className="size-4" strokeWidth={2.4} />
                     </span>

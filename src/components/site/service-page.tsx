@@ -48,7 +48,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
               </p>
             ))}
             <Link to="/contact" className="pill group mt-2 inline-flex">
-              Get a free quote
+              Get your free audit
               <span className="pill-chip group-hover:translate-x-0.5">
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>
@@ -195,7 +195,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
           </Reveal>
           <Reveal delay={80}>
             <Link to="/contact" className="pill group">
-              Start a project
+              Get your free audit
               <span className="pill-chip group-hover:translate-x-0.5">
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>

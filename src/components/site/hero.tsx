@@ -183,7 +183,7 @@ export function Hero() {
             style={{ animationDelay: "820ms" }}
           >
             <a href="#talk" className="pill group">
-              Start a project
+              Get your free audit
               <span className="pill-chip group-hover:translate-x-0.5">
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>

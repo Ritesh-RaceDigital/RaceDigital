@@ -40,7 +40,7 @@ export function PageHero({
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link to="/contact" className="pill group">
-                Start a project
+                Get your free audit
                 <span className="pill-chip group-hover:translate-x-0.5">
                   <ChevronRight className="size-4" strokeWidth={2.4} />
                 </span>
