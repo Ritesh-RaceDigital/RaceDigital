@@ -99,11 +99,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
     scripts: [
-      // Google Tag Manager (GTM-PH78DC3X): Google's standard container snippet. Lives in the root
+      // Google Tag Manager (GTM-PH78DC3X): Google's standard container snippet, loaded deferred (see below). Lives in the root
       // route so every page, current and future, gets it exactly once. Do not add it per page.
       // The matching <noscript> iframe is rendered right after <body> in RootShell.
       {
-        children: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PH78DC3X');`,
+        // Deferred: GTM loads on the first user interaction, or 3.5 s after the page has loaded,
+        // whichever comes first, so it never competes with first paint or hydration. The container
+        // still fires its page view (gtm.js) when it loads. Visitors who leave before either
+        // happens are not counted; the <noscript> iframe only covers visitors without JavaScript.
+        children: `(function(w,d){var done=false,ev=['pointerdown','keydown','scroll','touchstart'];function go(){if(done)return;done=true;ev.forEach(function(e){w.removeEventListener(e,go)});(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(w,d,'script','dataLayer','GTM-PH78DC3X');}ev.forEach(function(e){w.addEventListener(e,go,{once:true,passive:true})});function arm(){setTimeout(go,3500)}if(d.readyState==='complete')arm();else w.addEventListener('load',arm);})(window,document);`,
       },
       {
         type: "application/ld+json",
