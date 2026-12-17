@@ -129,14 +129,14 @@ export const services: ServiceContent[] = [
       "Ethical, data-driven SEO from Race Digital, Ahmedabad. Keyword research, technical SEO, content and link building built to grow organic traffic and revenue.",
   },
   {
-    slug: "ppc-services-ahmedabad",
+    slug: "ppc",
     proofSlugs: ["google-ads-albionshire", "google-ad-grants-american-go-foundation"],
-    nav: "PPC Services in Ahmedabad",
-    eyebrow: "ppc & google ads · ahmedabad",
-    title: "PPC Services in",
-    accent: "Ahmedabad that pay back.",
+    nav: "PPC Services",
+    eyebrow: "ppc & google ads",
+    title: "PPC services",
+    accent: "that pay back.",
     intro:
-      "Race Digital is a PPC agency based in Makarba, Ahmedabad. We run Google Ads and paid search for local and national brands, with tracking that ties every rupee of spend to a lead or a sale.",
+      "Race Digital is a PPC agency running Google Ads and paid search for small and mid-sized businesses worldwide, with tracking that ties every dollar of spend to a lead or a sale.",
     bullets: [
       "Search, display, remarketing and shopping",
       "Budget discipline and wasted-spend cuts",
@@ -148,7 +148,7 @@ export const services: ServiceContent[] = [
       body: [
         "In a fast-paced digital world, visibility matters. We help businesses of every size grow with high-performing Google Ads and PPC campaigns that drive real results — more traffic, more leads, more sales.",
         "Unlike organic strategies that take time, PPC provides instant visibility, putting your business in front of the right audience at the right time. Our data-driven approach makes sure your ad spend is optimised for maximum return.",
-        "We work from our studio at B-810, WTT Tower, Makarba, Ahmedabad 380051, so Ahmedabad and Gujarat businesses can meet the people running their account. Our process is simple: audit the account and tracking, rebuild campaigns around profitable intent, launch, then review search terms and cost per lead every week. Our fee is a monthly management fee separate from your ad spend, scoped after the audit. Read our Google Ads, D2C and lead-generation case studies below to see the results.",
+        "Our process is simple: audit the account and tracking, rebuild campaigns around profitable intent, launch, then review search terms and cost per lead every week. Our fee is a monthly management fee separate from your ad spend, scoped after the audit. Read our Google Ads, D2C and lead-generation case studies below to see the results.",
       ],
     },
     offeringsHeading: "Our Google Ads & PPC services",
@@ -209,11 +209,11 @@ export const services: ServiceContent[] = [
         a: "Campaigns can start driving traffic within days of launch. Meaningful optimisation data usually takes two to four weeks to accumulate.",
       },
       {
-        q: "Do you offer PPC services in Ahmedabad?",
-        a: "Yes. Race Digital is based in Makarba, Ahmedabad (B-810, WTT Tower). We manage Google Ads for Ahmedabad and Gujarat businesses as well as brands across India and overseas, and you can meet the team in person.",
+        q: "Where is your team based, and who do you work with?",
+        a: "Race Digital is based in Makarba, Ahmedabad, India (B-810, WTT Tower). We manage Google Ads for businesses worldwide, and you can meet the team in person if you are in Ahmedabad.",
       },
       {
-        q: "How much do PPC services cost in Ahmedabad?",
+        q: "How are PPC services charged?",
         a: "You pay two things: your ad spend, which goes to Google, and a monthly management fee to us. We quote the fee after a free audit, based on account size and scope, so there are no surprise charges.",
       },
       {
@@ -241,9 +241,9 @@ export const services: ServiceContent[] = [
         a: "Monthly reports covering spend, CTR, CPC, conversions and cost per acquisition, with the next month's plan attached.",
       },
     ],
-    metaTitle: "PPC Services in Ahmedabad | Google Ads Agency — Race Digital",
+    metaTitle: "PPC & Google Ads Management | Race Digital",
     metaDescription:
-      "PPC services in Ahmedabad from Race Digital: Google Ads, shopping and remarketing managed for lower cost per lead. See real results and get a free audit.",
+      "PPC services from Race Digital: Google Ads, shopping and remarketing managed for lower cost per lead. See real results and get a free audit.",
   },
   {
     slug: "paid-social-ads",

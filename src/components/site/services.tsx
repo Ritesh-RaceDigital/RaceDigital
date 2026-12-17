@@ -31,7 +31,7 @@ const groups = [
     items: [
       {
         title: "PPC Advertising",
-        slug: "ppc-services-ahmedabad",
+        slug: "ppc",
         note: "Maximize your ROI with targeted PPC campaigns. We create data-driven strategies to boost visibility, drive traffic, and deliver measurable results for your business.",
       },
       {

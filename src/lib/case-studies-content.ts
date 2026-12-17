@@ -218,7 +218,7 @@ export const caseStudies: CaseStudy[] = [
     pdf: "/case-studies/google-ads-case-study-albionshire-diagnostics.pdf",
     published: "2026-12-15",
     modified: "2026-12-16",
-    serviceSlugs: ["ppc-services-ahmedabad"],
+    serviceSlugs: ["ppc"],
     metaTitle: "Google Ads Case Study: ROAS 293% to 1,507% | Race Digital",
     metaDescription:
       "Albionshire Diagnostics matched £29K in conversion value on 81% less ad spend. See how Race Digital lifted Google Ads ROAS from 293% to 1,507%.",
@@ -362,7 +362,7 @@ export const caseStudies: CaseStudy[] = [
     pdf: "/case-studies/google-ad-grants-case-study-american-go-foundation.pdf",
     published: "2026-12-15",
     modified: "2026-12-16",
-    serviceSlugs: ["google-ad-grants-nonprofits", "ppc-services-ahmedabad"],
+    serviceSlugs: ["google-ad-grants-nonprofits", "ppc"],
     metaTitle: "Google Ad Grants Revival: 1,149 Actions | Race Digital",
     metaDescription:
       "How Race Digital revived a dormant Google Ad Grant for the American Go Foundation: 1,149 program actions and cost per action cut from US$8.62 to US$1.75.",
@@ -805,7 +805,7 @@ export const caseStudies: CaseStudy[] = [
       "Over the first seven months of 2024, compared with the same period a year earlier, organic traffic grew 392%, paid traffic 59%, overall traffic 260% and total sessions 265%, with key events up more than 3,000%.",
       "The case shows how a tailored SEO and paid search strategy, built around each location, can drive footfall for a multi-location business.",
     ],
-    serviceSlugs: ["seo", "content-marketing", "link-building", "ppc-services-ahmedabad", "web-design"],
+    serviceSlugs: ["seo", "content-marketing", "link-building", "ppc", "web-design"],
     metaTitle: "Multi-Location SEO: +376% Organic Users | Race Digital",
     metaDescription:
       "How Race Digital grew organic users 376% and ticket purchases 3,029% in seven months for a four-location trampoline park with local SEO and paid search.",
@@ -907,7 +907,7 @@ export const caseStudies: CaseStudy[] = [
       "Comparing June–September with February–May 2026, ad spend rose 59% while conversion value doubled, conversions grew 165% and ROAS improved from 12.85 to 16.01. Every month beat the earlier benchmark, and August was the best of the eight.",
       "Cost per conversion now holds between ₹71 and ₹85 every month. Every ₹1 of ad spend returns ₹16, and the next phase focuses on average order value and expanding the best campaigns.",
     ],
-    serviceSlugs: ["ppc-services-ahmedabad"],
+    serviceSlugs: ["ppc"],
     metaTitle: "E-commerce Google Ads: 2x Revenue, -40% CPA | Race Digital",
     metaDescription:
       "How Race Digital doubled conversion value for a packaging e-commerce store on Google Ads, lifting ROAS from 12.85 to 16.01 and cutting cost per conversion 40%.",
@@ -955,7 +955,7 @@ export const caseStudies: CaseStudy[] = [
       "Since starting on 23 October 2024, ROAS climbed every month: 91.32% in October, 152.81% in November and 218.05% in December, while cost per conversion fell from $58.18 to $27.75.",
       "Monthly store sales grew from $3,336 in October 2024 to $7,138 in January 2025, orders rose from 46 to 117 and the conversion rate nearly doubled from 1.08% to 2.08%, with growth coming from both Google Ads and organic search.",
     ],
-    serviceSlugs: ["ppc-services-ahmedabad", "seo", "web-design"],
+    serviceSlugs: ["ppc", "seo", "web-design"],
     metaTitle: "IceBeanie Google Ads: 91% to 218% ROAS | Race Digital",
     metaDescription:
       "How Race Digital took Shark Tank-backed IceBeanie from 91% to 218% Google Ads ROAS in three months and more than doubled monthly sales and orders.",
@@ -1006,7 +1006,7 @@ export const caseStudies: CaseStudy[] = [
       "From launch through month two, cost per lead improved from $2.97 to $2.74 and cost per sale fell from $75.65 to $42.11, even as daily budget quadrupled.",
       "Meta ads generated 2,090 leads and 197 sales, with a 4.67% average CTR and $0.99 average CPC, creating a foundation that can scale further with new creative and audience segments.",
     ],
-    serviceSlugs: ["paid-social-ads", "ppc-services-ahmedabad"],
+    serviceSlugs: ["paid-social-ads", "ppc"],
     metaTitle: "Meta Ads Lead Gen Case Study — CPL Under $3 | Race Digital",
     metaDescription:
       "How Race Digital scaled Warranty67's Meta ads from $13 to $52.65 a day, generating 2,090 leads at $2.65 each and 6x more sales.",
@@ -1340,7 +1340,7 @@ export const caseStudies: CaseStudy[] = [
       text: "The weekly number we look at now is margin, not revenue. That change alone was worth the retainer.",
       who: "Founder, D2C décor brand",
     },
-    serviceSlugs: ["ppc-services-ahmedabad", "paid-social-ads", "web-design"],
+    serviceSlugs: ["ppc", "paid-social-ads", "web-design"],
     metaTitle: "D2C Ecommerce Case Study — 4.1x ROAS | Race Digital",
     metaDescription:
       "Feed optimisation, server-side tracking and margin-led scaling that took a D2C home décor brand from 1.4x to 4.1x blended return on ad spend.",
@@ -1444,7 +1444,7 @@ export const caseStudies: CaseStudy[] = [
       text: "Patients used to call the wrong branch. Now they book the right one, at the right time, on their own.",
       who: "Operations head, clinic network",
     },
-    serviceSlugs: ["seo", "web-design", "ppc-services-ahmedabad"],
+    serviceSlugs: ["seo", "web-design", "ppc"],
     metaTitle: "Healthcare SEO Case Study — 112% Bookings | Race Digital",
     metaDescription:
       "Local SEO and a rebuilt booking flow that doubled appointments for a six-clinic network in Ahmedabad, with 41% of bookings made after hours.",

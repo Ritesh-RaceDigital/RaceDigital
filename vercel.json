@@ -23,9 +23,9 @@
     }
   ],
   "redirects": [
-    { "source": "/services/ppc", "destination": "/services/ppc-services-ahmedabad", "permanent": true },
+    { "source": "/services/ppc-services-ahmedabad", "destination": "/services/ppc", "permanent": true },
     { "source": "/seo", "destination": "/services/seo", "permanent": true },
-    { "source": "/ppc", "destination": "/services/ppc-services-ahmedabad", "permanent": true },
+    { "source": "/ppc", "destination": "/services/ppc", "permanent": true },
     { "source": "/paid-social-ads", "destination": "/services/paid-social-ads", "permanent": true },
     { "source": "/content-marketing", "destination": "/services/content-marketing", "permanent": true },
     { "source": "/link-building", "destination": "/services/link-building", "permanent": true },

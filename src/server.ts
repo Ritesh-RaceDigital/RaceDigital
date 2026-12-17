@@ -80,8 +80,8 @@ const BLOCKED_PATH = /^\/(mcp|\.mcp|\.well-known\/oauth-protected-resource)(\/|$
 // Legacy / duplicate URLs → the one canonical address (301). Keeps Google from indexing both.
 const LEGACY_REDIRECTS: Record<string, string> = {
   "/seo": "/services/seo",
-  "/ppc": "/services/ppc-services-ahmedabad",
-  "/services/ppc": "/services/ppc-services-ahmedabad",
+  "/ppc": "/services/ppc",
+  "/services/ppc-services-ahmedabad": "/services/ppc",
   "/paid-social-ads": "/services/paid-social-ads",
   "/content-marketing": "/services/content-marketing",
   "/link-building": "/services/link-building",

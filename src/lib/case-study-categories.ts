@@ -46,12 +46,12 @@ export const caseStudyCategories: CaseStudyCategory[] = [
   {
     slug: "google-ads",
     label: "Google Ads",
-    serviceSlug: "ppc-services-ahmedabad",
+    serviceSlug: "ppc",
     title: "Google Ads case studies:",
     accent: "spend that pays for itself.",
     intro:
       "Search, Shopping and remarketing campaigns rebuilt around profitable intent, with tracking that shows exactly what each rupee returned.",
-    matchService: "ppc-services-ahmedabad",
+    matchService: "ppc",
   },
   {
     slug: "meta-ads",
