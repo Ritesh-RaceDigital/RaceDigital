@@ -1,9 +1,9 @@
-import seoImg from "@/assets/blog/seo.jpg";
-import ppcImg from "@/assets/blog/ppc.jpg";
-import landingImg from "@/assets/blog/landing.jpg";
-import contentImg from "@/assets/blog/content.jpg";
-import analyticsImg from "@/assets/blog/analytics.jpg";
-import socialImg from "@/assets/blog/social.jpg";
+import seoImg from "@/assets/blog/seo.webp";
+import ppcImg from "@/assets/blog/ppc.webp";
+import landingImg from "@/assets/blog/landing.webp";
+import contentImg from "@/assets/blog/content.webp";
+import analyticsImg from "@/assets/blog/analytics.webp";
+import socialImg from "@/assets/blog/social.webp";
 
 export interface BlogPost {
   slug: string;

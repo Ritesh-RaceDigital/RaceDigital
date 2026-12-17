@@ -1,36 +1,36 @@
-import naanKabobImg from "@/assets/cases/naan-kabob.png";
-import roofingImg from "@/assets/cases/roofing-featured.jpg";
-import roofingMississaugaImg from "@/assets/cases/roofing-mississauga.jpg";
-import roofingMiltonImg from "@/assets/cases/roofing-milton.jpg";
-import naanTrafficImg from "@/assets/cases/naan-traffic.jpg";
-import naanKeywordsImg from "@/assets/cases/naan-keywords.jpg";
-import londonDoorTrafficImg from "@/assets/cases/london-door-traffic.jpg";
-import airRiderzImg from "@/assets/cases/air-riderz-featured.jpg";
-import airRiderzGa4Img from "@/assets/cases/air-riderz-ga4.jpg";
-import airRiderzAcquisitionImg from "@/assets/cases/air-riderz-acquisition.jpg";
-import beatrouteImg from "@/assets/cases/beatroute-featured.jpg";
-import beatrouteTrafficImg from "@/assets/cases/beatroute-traffic.jpg";
-import beatrouteKeywordsImg from "@/assets/cases/beatroute-keywords.jpg";
-import packagingImg from "@/assets/cases/packaging-featured.jpg";
-import packagingBeforeAfterImg from "@/assets/cases/packaging-before-after.jpg";
-import iceBeanieImg from "@/assets/cases/icebeanie-featured.jpg";
-import iceBeanieBeforeAfterImg from "@/assets/cases/icebeanie-before-after.jpg";
-import iceBeanieOctImg from "@/assets/cases/icebeanie-oct.jpg";
-import iceBeanieDecImg from "@/assets/cases/icebeanie-dec.jpg";
-import warranty67Img from "@/assets/cases/warranty67-featured.jpg";
-import warranty67CreativesImg from "@/assets/cases/warranty67-creatives.jpg";
-import warranty67AdsManagerImg from "@/assets/cases/warranty67-ads-manager.jpg";
-import fitboxingImg from "@/assets/cases/brooklyn-fitboxing.jpg";
-import pureGymImg from "@/assets/cases/puregym.jpg";
-import originImg from "@/assets/cases/origin-property.jpg";
-import gmbImg from "@/assets/cases/local-seo-gmb-featured.jpg";
-import gmbOttawaImg from "@/assets/cases/local-seo-gmb-ottawa.jpg";
-import gmbMississaugaImg from "@/assets/cases/local-seo-gmb-mississauga.jpg";
-import londonDoorImg from "@/assets/cases/london-door-company.jpg";
-import toyotaImg from "@/assets/cases/toyota-dealership.jpg";
-import cupuleImg from "@/assets/cases/the-cupule-wedding-venue.jpg";
-import homeDecorImg from "@/assets/cases/d2c-home-decor.jpg";
-import manufacturingImg from "@/assets/cases/b2b-manufacturing.jpg";
+import naanKabobImg from "@/assets/cases/naan-kabob.webp";
+import roofingImg from "@/assets/cases/roofing-featured.webp";
+import roofingMississaugaImg from "@/assets/cases/roofing-mississauga.webp";
+import roofingMiltonImg from "@/assets/cases/roofing-milton.webp";
+import naanTrafficImg from "@/assets/cases/naan-traffic.webp";
+import naanKeywordsImg from "@/assets/cases/naan-keywords.webp";
+import londonDoorTrafficImg from "@/assets/cases/london-door-traffic.webp";
+import airRiderzImg from "@/assets/cases/air-riderz-featured.webp";
+import airRiderzGa4Img from "@/assets/cases/air-riderz-ga4.webp";
+import airRiderzAcquisitionImg from "@/assets/cases/air-riderz-acquisition.webp";
+import beatrouteImg from "@/assets/cases/beatroute-featured.webp";
+import beatrouteTrafficImg from "@/assets/cases/beatroute-traffic.webp";
+import beatrouteKeywordsImg from "@/assets/cases/beatroute-keywords.webp";
+import packagingImg from "@/assets/cases/packaging-featured.webp";
+import packagingBeforeAfterImg from "@/assets/cases/packaging-before-after.webp";
+import iceBeanieImg from "@/assets/cases/icebeanie-featured.webp";
+import iceBeanieBeforeAfterImg from "@/assets/cases/icebeanie-before-after.webp";
+import iceBeanieOctImg from "@/assets/cases/icebeanie-oct.webp";
+import iceBeanieDecImg from "@/assets/cases/icebeanie-dec.webp";
+import warranty67Img from "@/assets/cases/warranty67-featured.webp";
+import warranty67CreativesImg from "@/assets/cases/warranty67-creatives.webp";
+import warranty67AdsManagerImg from "@/assets/cases/warranty67-ads-manager.webp";
+import fitboxingImg from "@/assets/cases/brooklyn-fitboxing.webp";
+import pureGymImg from "@/assets/cases/puregym.webp";
+import originImg from "@/assets/cases/origin-property.webp";
+import gmbImg from "@/assets/cases/local-seo-gmb-featured.webp";
+import gmbOttawaImg from "@/assets/cases/local-seo-gmb-ottawa.webp";
+import gmbMississaugaImg from "@/assets/cases/local-seo-gmb-mississauga.webp";
+import londonDoorImg from "@/assets/cases/london-door-company.webp";
+import toyotaImg from "@/assets/cases/toyota-dealership.webp";
+import cupuleImg from "@/assets/cases/the-cupule-wedding-venue.webp";
+import homeDecorImg from "@/assets/cases/d2c-home-decor.webp";
+import manufacturingImg from "@/assets/cases/b2b-manufacturing.webp";
 import agfBeforeImg from "@/assets/cases/agf-before.webp";
 import agfAfterImg from "@/assets/cases/agf-after.webp";
 import agfRecoveryImg from "@/assets/cases/agf-recovery.webp";
@@ -38,7 +38,7 @@ import albionshireOverviewImg from "@/assets/cases/albionshire-overview.webp";
 import malwareScanImg from "@/assets/cases/malware-1.webp";
 import malwareSecurityImg from "@/assets/cases/malware-2.webp";
 import malwareManualImg from "@/assets/cases/malware-3.webp";
-import healthcareImg from "@/assets/cases/healthcare-clinic-network.jpg";
+import healthcareImg from "@/assets/cases/healthcare-clinic-network.webp";
 
 export type Comparison = { caption: string; head: string[]; rows: string[][]; note?: string };
 export type MonthlySeries = {
@@ -600,8 +600,8 @@ export const caseStudies: CaseStudy[] = [
     slug: "naan-kabob",
     image: naanKabobImg,
     gallery: [
-      { src: naanTrafficImg, caption: "Organic traffic: from zero to 30,533 visits a month" },
-      { src: naanKeywordsImg, caption: "Organic keywords: 4,627 ranking terms" },
+      { src: naanTrafficImg, caption: "Organic traffic: from zero to 30,533 visits a month", width: 1600, height: 674 },
+      { src: naanKeywordsImg, caption: "Organic keywords: 4,627 ranking terms", width: 1600, height: 624 },
     ],
     imageContain: true,
     client: "NAAN KABOB",
@@ -655,8 +655,8 @@ export const caseStudies: CaseStudy[] = [
     slug: "roofing-contractors",
     image: roofingImg,
     gallery: [
-      { src: roofingMississaugaImg, caption: "Rain Safe Roofing at #1 for \"roofing contractor in Mississauga\"" },
-      { src: roofingMiltonImg, caption: "The Roof Medic at #1 for \"roofing contractor in Milton\"" },
+      { src: roofingMississaugaImg, caption: "Rain Safe Roofing at #1 for \"roofing contractor in Mississauga\"", width: 1600, height: 856 },
+      { src: roofingMiltonImg, caption: "The Roof Medic at #1 for \"roofing contractor in Milton\"", width: 1600, height: 842 },
     ],
     client: "Rain Safe Roofing & The Roof Medic",
     industry: "Roofing contractors",
@@ -710,7 +710,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "london-door-company",
     image: londonDoorImg,
     gallery: [
-      { src: londonDoorTrafficImg, caption: "Organic traffic turning around from August 2024" },
+      { src: londonDoorTrafficImg, caption: "Organic traffic turning around from August 2024", width: 1600, height: 732 },
     ],
     client: "The London Door Company",
     industry: "Home improvement",
@@ -763,8 +763,8 @@ export const caseStudies: CaseStudy[] = [
     slug: "air-riderz",
     image: airRiderzImg,
     gallery: [
-      { src: airRiderzGa4Img, caption: "GA4: Jan–Jul 2024 vs Jan–Jul 2023 by channel" },
-      { src: airRiderzAcquisitionImg, caption: "GA4 traffic acquisition by channel" },
+      { src: airRiderzGa4Img, caption: "GA4: Jan–Jul 2024 vs Jan–Jul 2023 by channel", width: 1600, height: 928 },
+      { src: airRiderzAcquisitionImg, caption: "GA4 traffic acquisition by channel", width: 1600, height: 738 },
     ],
     client: "Air Riderz",
     industry: "Entertainment",
@@ -814,8 +814,8 @@ export const caseStudies: CaseStudy[] = [
     slug: "beatroute",
     image: beatrouteImg,
     gallery: [
-      { src: beatrouteTrafficImg, caption: "Organic traffic: from a two-year plateau to 22,738 visits a month" },
-      { src: beatrouteKeywordsImg, caption: "Organic keywords: 7,952 ranking terms" },
+      { src: beatrouteTrafficImg, caption: "Organic traffic: from a two-year plateau to 22,738 visits a month", width: 1600, height: 722 },
+      { src: beatrouteKeywordsImg, caption: "Organic keywords: 7,952 ranking terms", width: 1600, height: 618 },
     ],
     client: "BeatRoute",
     industry: "B2B software",
@@ -869,7 +869,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "ecommerce-packaging-google-ads",
     image: packagingImg,
     gallery: [
-      { src: packagingBeforeAfterImg, caption: "Google Ads account: Feb–May 2026 vs Jun–Sep 2026" },
+      { src: packagingBeforeAfterImg, caption: "Google Ads account: Feb–May 2026 vs Jun–Sep 2026", width: 1600, height: 318 },
     ],
     client: "Retail e-commerce packaging supplier",
     anonymized: true,
@@ -916,9 +916,9 @@ export const caseStudies: CaseStudy[] = [
     slug: "icebeanie",
     image: iceBeanieImg,
     gallery: [
-      { src: iceBeanieBeforeAfterImg, caption: "Store sessions and sales: October 2024 vs January 2025" },
-      { src: iceBeanieOctImg, caption: "Google Ads, October 2024: 91.32% ROAS" },
-      { src: iceBeanieDecImg, caption: "Google Ads, December 2024: 218.05% ROAS" },
+      { src: iceBeanieBeforeAfterImg, caption: "Store sessions and sales: October 2024 vs January 2025", width: 1600, height: 448 },
+      { src: iceBeanieOctImg, caption: "Google Ads, October 2024: 91.32% ROAS", width: 1600, height: 730 },
+      { src: iceBeanieDecImg, caption: "Google Ads, December 2024: 218.05% ROAS", width: 1600, height: 712 },
     ],
     client: "IceBeanie",
     industry: "E-commerce",
@@ -964,8 +964,8 @@ export const caseStudies: CaseStudy[] = [
     slug: "warranty67",
     image: warranty67Img,
     gallery: [
-      { src: warranty67CreativesImg, caption: "Ad creatives tested: problem–solution, trust and offer-led angles" },
-      { src: warranty67AdsManagerImg, caption: "Meta Ads Manager: 1,354 clicks at a 4.67% CTR and $0.99 CPC" },
+      { src: warranty67CreativesImg, caption: "Ad creatives tested: problem–solution, trust and offer-led angles", width: 1600, height: 512 },
+      { src: warranty67AdsManagerImg, caption: "Meta Ads Manager: 1,354 clicks at a 4.67% CTR and $0.99 CPC", width: 1600, height: 568 },
     ],
     client: "Warranty67",
     industry: "Automotive",
@@ -1144,8 +1144,8 @@ export const caseStudies: CaseStudy[] = [
     slug: "local-seo-gmb",
     image: gmbImg,
     gallery: [
-      { src: gmbOttawaImg, caption: "For God Shakes in the local 3-pack for \"milkshakes Ottawa\"" },
-      { src: gmbMississaugaImg, caption: "Centre of Healing Minds at the top of the pack for \"therapist in Mississauga\"" },
+      { src: gmbOttawaImg, caption: "For God Shakes in the local 3-pack for \"milkshakes Ottawa\"", width: 1600, height: 832 },
+      { src: gmbMississaugaImg, caption: "Centre of Healing Minds at the top of the pack for \"therapist in Mississauga\"", width: 1600, height: 846 },
     ],
     client: "For God Shakes & Centre of Healing Minds",
     industry: "Local services",

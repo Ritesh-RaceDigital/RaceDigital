@@ -64,6 +64,8 @@ function TeamPage() {
               <div className="group relative overflow-hidden rounded-[1.75rem] bg-secondary">
                 <img
                   src={leadership[0].photo}
+                  srcSet={`${leadership[0].photoSm} 320w, ${leadership[0].photo} 640w`}
+                  sizes="(min-width: 1024px) 33vw, 100vw"
                   alt={`${leadership[0].name}, ${leadership[0].role} at Race Digital`}
                   loading="lazy"
                   width={640}
@@ -108,6 +110,8 @@ function TeamPage() {
                   <div className="relative overflow-hidden rounded-[1.75rem] bg-secondary">
                     <img
                       src={m.photo}
+                      srcSet={`${m.photoSm} 320w, ${m.photo} 640w`}
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
                       alt={`${m.name}, ${m.role} at Race Digital`}
                       loading="lazy"
                       width={640}
@@ -149,6 +153,8 @@ function TeamPage() {
                   <div className="relative overflow-hidden rounded-[1.5rem] bg-background">
                     <img
                       src={m.photo}
+                      srcSet={`${m.photoSm} 320w, ${m.photo} 640w`}
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
                       alt={`${m.name}, ${m.role} at Race Digital`}
                       loading="lazy"
                       width={640}

@@ -13,10 +13,10 @@ import {
 import { Reveal } from "./reveal";
 import { Link } from "@tanstack/react-router";
 
-import teamRitesh from "@/assets/team-ritesh.webp";
-import teamMomin from "@/assets/team-momin.webp";
-import teamNafe from "@/assets/team-nafe.webp";
-import teamSalina from "@/assets/team-salina.webp";
+import teamRitesh from "@/assets/team-ritesh-av.webp";
+import teamMomin from "@/assets/team-momin-av.webp";
+import teamNafe from "@/assets/team-nafe-av.webp";
+import teamSalina from "@/assets/team-salina-av.webp";
 
 // Every stat links to the case study it comes from.
 const stats = [
@@ -209,8 +209,8 @@ export function Hero() {
                     src={f.src}
                     alt={f.alt}
                     loading="lazy"
-                    width={36}
-                    height={36}
+                    width={96}
+                    height={96}
                     className="size-9 rounded-full border-2 border-background object-cover"
                   />
                 ))}

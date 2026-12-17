@@ -1,12 +1,21 @@
 import ritesh from "@/assets/team-ritesh.webp";
+import riteshSm from "@/assets/team-ritesh-sm.webp";
 import kishan from "@/assets/team-kishan.webp";
+import kishanSm from "@/assets/team-kishan-sm.webp";
 import salina from "@/assets/team-salina.webp";
+import salinaSm from "@/assets/team-salina-sm.webp";
 import nafe from "@/assets/team-nafe.webp";
+import nafeSm from "@/assets/team-nafe-sm.webp";
 import momin from "@/assets/team-momin.webp";
+import mominSm from "@/assets/team-momin-sm.webp";
 import tanzil from "@/assets/team-tanzil.webp";
+import tanzilSm from "@/assets/team-tanzil-sm.webp";
 import faeza from "@/assets/team-faeza.webp";
+import faezaSm from "@/assets/team-faeza-sm.webp";
 import chetan from "@/assets/team-chetan.webp";
+import chetanSm from "@/assets/team-chetan-sm.webp";
 import zaki from "@/assets/team-zaki.webp";
+import zakiSm from "@/assets/team-zaki-sm.webp";
 
 export interface TeamMember {
   name: string;
@@ -15,6 +24,7 @@ export interface TeamMember {
   note: string;
   initials: string;
   photo: string;
+  photoSm: string;
 }
 
 export const leadership: TeamMember[] = [
@@ -25,6 +35,7 @@ export const leadership: TeamMember[] = [
     note: "Started Race Digital after a decade of running acquisition for retail brands. Still writes the first draft of every growth plan.",
     initials: "RP",
     photo: ritesh,
+    photoSm: riteshSm,
   },
 ];
 
@@ -36,6 +47,7 @@ export const team: TeamMember[] = [
     note: "Owns search across every account — technical audits, on-page fixes and the tracking that shows what actually moved.",
     initials: "KP",
     photo: kishan,
+    photoSm: kishanSm,
   },
   {
     name: "Salina Siddiqui",
@@ -44,6 +56,7 @@ export const team: TeamMember[] = [
     note: "Turns briefs into interfaces people can use without thinking — layouts, flows and the details that make a page easy to act on.",
     initials: "SS",
     photo: salina,
+    photoSm: salinaSm,
   },
   {
     name: "Nafe Kapadiya",
@@ -52,6 +65,7 @@ export const team: TeamMember[] = [
     note: "Handles the day-to-day of search — on-page updates, keyword tracking and the fixes that come out of every audit.",
     initials: "NK",
     photo: nafe,
+    photoSm: nafeSm,
   },
   {
     name: "Momin Gulamhussain",
@@ -60,6 +74,7 @@ export const team: TeamMember[] = [
     note: "Cuts footage into the kind of reels people actually watch to the end, then trims it further.",
     initials: "MG",
     photo: momin,
+    photoSm: mominSm,
   },
   {
     name: "Tanzil Valani",
@@ -68,6 +83,7 @@ export const team: TeamMember[] = [
     note: "Plans the content calendar and writes every draft, from the first idea to what actually gets posted.",
     initials: "TV",
     photo: tanzil,
+    photoSm: tanzilSm,
   },
   {
     name: "Faeza Vora",
@@ -76,6 +92,7 @@ export const team: TeamMember[] = [
     note: "Designs the graphics behind every campaign — social creative, ad visuals and the brand details that make work look finished.",
     initials: "FV",
     photo: faeza,
+    photoSm: faezaSm,
   },
   {
     name: "Chetan Kumar",
@@ -84,6 +101,7 @@ export const team: TeamMember[] = [
     note: "Builds and maintains the sites — from a WordPress rebuild to the small fixes that keep a site running fast.",
     initials: "CK",
     photo: chetan,
+    photoSm: chetanSm,
   },
   {
     name: "Zaki Pathan",
@@ -92,6 +110,7 @@ export const team: TeamMember[] = [
     note: "Usually the first person you'll talk to — he works out what you need and brings in the right people from the team.",
     initials: "ZP",
     photo: zaki,
+    photoSm: zakiSm,
   },
 ];
 
