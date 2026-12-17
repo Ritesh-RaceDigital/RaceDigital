@@ -40,8 +40,8 @@ export function WhyUs() {
             <span className="text-muted-foreground">and stay.</span>
           </h2>
           <p className="mt-8 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            In just two years we&apos;ve helped businesses across industries elevate their online
-            presence and achieve measurable success.
+            We help businesses across industries elevate their online presence and achieve measurable
+            success. The numbers are in our case studies.
           </p>
         </Reveal>
 

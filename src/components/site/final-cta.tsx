@@ -20,7 +20,7 @@ export function FinalCta() {
             </h2>
             <p className="mt-8 max-w-lg leading-relaxed text-muted-foreground">
               Half a day inside your accounts, a one-page plan, and a straight answer on whether you
-              need us at all. Fifteen slots a month — that's genuinely all we can do properly.
+              need us at all.
             </p>
             <div className="mt-11 flex flex-wrap items-center gap-4">
               <Link to="/contact" className="pill group bg-card">
@@ -81,9 +81,9 @@ export function FinalCta() {
               style={{ animationDelay: "0.4s" }}
             >
               <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                Wasted spend
+                Wasted spend (example)
               </p>
-              <p className="mt-1 font-display text-2xl font-medium text-g-red">₹2.4L/mo</p>
+              <p className="mt-1 font-display text-2xl font-medium text-g-red">$2.8K/mo</p>
               <div className="mt-3 flex gap-1">
                 <span className="h-1.5 w-5 rounded-full bg-g-red/30" />
                 <span className="h-1.5 w-8 rounded-full bg-g-red" />
@@ -96,7 +96,7 @@ export function FinalCta() {
               style={{ animationDelay: "1.8s" }}
             >
               <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                Broken events
+                Broken events (example)
               </p>
               <p className="mt-1 font-display text-2xl font-medium">7</p>
               <p className="mt-1 text-xs text-muted-foreground">conversion pixels misfiring</p>
@@ -107,7 +107,7 @@ export function FinalCta() {
               style={{ animationDelay: "3.2s" }}
             >
               <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                Missed keywords
+                Missed keywords (example)
               </p>
               <p className="mt-1 font-display text-2xl font-medium text-g-blue">34</p>
             </div>

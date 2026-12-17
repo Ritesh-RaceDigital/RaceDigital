@@ -158,13 +158,13 @@ export function Method() {
               {/* Floating stat card */}
               <div className="mt-5 rounded-2xl border border-border bg-paper p-5 shadow-sm">
                 <p className="text-xs font-bold uppercase tracking-[0.14em] text-muted-foreground">
-                  Average time to first result
+                  Our standard timeline
                 </p>
                 <p className="mt-1 font-display text-4xl font-semibold text-foreground">
-                  18 days
+                  Launch on day 14
                 </p>
                 <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
-                  From kickoff to the first meaningful signal in your analytics.
+                  From the discovery call to a live shared dashboard, as in the calendar on the left.
                 </p>
               </div>
             </div>

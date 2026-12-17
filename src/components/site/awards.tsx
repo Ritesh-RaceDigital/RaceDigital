@@ -1,8 +1,7 @@
 import { Reveal } from "./reveal";
 
-const recognitions = [
-  { title: "5-star rated web design", note: "Averaged across published client reviews." },
-];
+// No unsourced ratings here. Add an entry only with a verifiable source (review platform URL).
+const recognitions: { title: string; note: string }[] = [];
 
 const certifications = [
   "Digital Marketing Strategist",
@@ -31,6 +30,7 @@ export function Awards() {
           </Reveal>
         </div>
 
+        {recognitions.length > 0 && (
         <div
           className={`mt-14 grid gap-x-10 gap-y-10 ${recognitions.length > 1 ? "sm:grid-cols-2 lg:grid-cols-4" : ""}`}
         >
@@ -43,6 +43,7 @@ export function Awards() {
             </Reveal>
           ))}
         </div>
+        )}
 
         <Reveal delay={120} className="mt-14 border-t border-border pt-6">
           <p className="tag">team certifications</p>

@@ -136,7 +136,7 @@ export function serviceLd({
     description,
     serviceType: name,
     url: `${SITE_URL}${path}`,
-    areaServed: { "@type": "City", name: ORG.city },
+    areaServed: "Worldwide",
     provider: {
       "@type": "Organization",
       name: ORG.name,

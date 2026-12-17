@@ -7,11 +7,12 @@ import {
   Target,
   PenTool,
   Zap,
-  Star,
 } from "lucide-react";
 
 import { Reveal } from "./reveal";
 import { Link } from "@tanstack/react-router";
+
+import { caseStudies } from "@/lib/case-studies-content";
 
 import teamRitesh from "@/assets/team-ritesh-av.webp";
 import teamMomin from "@/assets/team-momin-av.webp";
@@ -216,26 +217,14 @@ export function Hero() {
                 ))}
               </div>
               <p className="text-sm leading-snug">
-                <span className="font-medium text-foreground">50+ growing brands</span>
-                <span className="block text-muted-foreground">scale with Race Digital</span>
+                <span className="font-medium text-foreground">{caseStudies.length} published case studies</span>
+                <span className="block text-muted-foreground">across SEO, Google Ads and paid social</span>
               </p>
             </div>
 
-            <div className="flex items-center gap-2.5">
-              <span className="flex gap-0.5" role="img" aria-label="Rated five stars">
-                {[0, 1, 2, 3, 4].map((s) => (
-                  <Star
-                    key={s}
-                    aria-hidden
-                    className="size-4 fill-g-blue text-g-blue"
-                    strokeWidth={1.5}
-                  />
-                ))}
-              </span>
-              <p className="text-sm text-muted-foreground">
-                Client-rated results, first wins inside 30 days
-              </p>
-            </div>
+            <p className="text-sm text-muted-foreground">
+              Every number on this page links to a case study with its source.
+            </p>
           </Reveal>
         </div>
 

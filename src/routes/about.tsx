@@ -117,7 +117,7 @@ function AboutPage() {
               plan your work are the people who run it.
             </p>
             <p className="max-w-2xl text-[1.05rem] leading-relaxed text-muted-foreground">
-              Over the last two years we've helped restaurants fill tables, dealerships fill
+              We've helped restaurants fill tables, dealerships fill
               service bays and venues fill calendars. Different industries, one method: understand
               the customer, measure honestly, then scale only what proves itself.
             </p>
