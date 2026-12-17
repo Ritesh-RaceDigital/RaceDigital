@@ -20,9 +20,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { WhatsappFab } from "@/components/site/whatsapp-fab";
 import { MobileCtaBar } from "@/components/site/mobile-cta-bar";
 
-const title = "Race Digital — Digital Marketing Agency in Ahmedabad";
+const title = "Race Digital: Google Ads & SEO for US, UK & Canada SMBs";
 const description =
-  "SEO, PPC, paid social, content marketing and web design from Race Digital, Ahmedabad. Tailored strategies built for measurable ROI. Get a free quote.";
+  "Race Digital runs Google Ads, SEO, paid social and web design for SMBs in the US, UK, Canada and Australia. Get a free audit. Based in Ahmedabad, India.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

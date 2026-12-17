@@ -78,11 +78,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Race Digital — Digital Marketing Agency in Ahmedabad" },
+      { title: "Race Digital: Google Ads & SEO for US, UK & Canada SMBs" },
       {
         name: "description",
         content:
-          "SEO, PPC, paid social and web design for businesses in Ahmedabad and beyond. Tailored strategies built for measurable ROI.",
+          "Race Digital runs Google Ads, SEO, paid social and web design for SMBs in the US, UK, Canada and Australia. Get a free audit. Based in Ahmedabad, India.",
       },
       { name: "author", content: "Race Digital" },
       { property: "og:type", content: "website" },
