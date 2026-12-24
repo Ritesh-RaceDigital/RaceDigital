@@ -17,7 +17,6 @@ import { caseStudies } from "@/lib/case-studies-content";
 import teamRitesh from "@/assets/team-ritesh-av.webp";
 import teamMomin from "@/assets/team-momin-av.webp";
 import teamNafe from "@/assets/team-nafe-av.webp";
-import teamSalina from "@/assets/team-salina-av.webp";
 
 // Every stat links to the case study it comes from.
 const stats = [
@@ -31,7 +30,6 @@ const proofFaces = [
   { src: teamRitesh, alt: "Ritesh, Founder at Race Digital" },
   { src: teamMomin, alt: "Momin, video editor at Race Digital" },
   { src: teamNafe, alt: "Nafe, SEO executive at Race Digital" },
-  { src: teamSalina, alt: "Salina, UI/UX designer at Race Digital" },
 ];
 
 function Letters({ text, className = "" }: { text: string; className?: string }) {

@@ -2,8 +2,6 @@ import ritesh from "@/assets/team-ritesh.webp";
 import riteshSm from "@/assets/team-ritesh-sm.webp";
 import kishan from "@/assets/team-kishan.webp";
 import kishanSm from "@/assets/team-kishan-sm.webp";
-import salina from "@/assets/team-salina.webp";
-import salinaSm from "@/assets/team-salina-sm.webp";
 import nafe from "@/assets/team-nafe.webp";
 import nafeSm from "@/assets/team-nafe-sm.webp";
 import momin from "@/assets/team-momin.webp";
@@ -48,15 +46,6 @@ export const team: TeamMember[] = [
     initials: "KP",
     photo: kishan,
     photoSm: kishanSm,
-  },
-  {
-    name: "Salina Siddiqui",
-    role: "UI/UX Designer",
-    focus: "UI/UX, web design",
-    note: "Turns briefs into interfaces people can use without thinking — layouts, flows and the details that make a page easy to act on.",
-    initials: "SS",
-    photo: salina,
-    photoSm: salinaSm,
   },
   {
     name: "Nafe Kapadiya",

@@ -97,7 +97,7 @@ export const posts: BlogPost[] = [
       "Most pages answer questions nobody asked and skip the three that matter. Here's the structure we use when a campaign has to earn its budget back.",
     category: "Web Design",
     date: "2026-06-30",
-    author: "Salina Siddiqui",
+    author: "Race Digital Team",
     metaTitle: "Landing Pages That Convert — Structure We Use | Race Digital",
     metaDescription:
       "The landing page structure Race Digital uses for paid campaigns: one promise, proof early, objections handled and a single obvious next step.",
