@@ -10,8 +10,8 @@ import momin from "@/assets/team-momin.webp";
 import mominSm from "@/assets/team-momin-sm.webp";
 import tanzil from "@/assets/team-tanzil.webp";
 import tanzilSm from "@/assets/team-tanzil-sm.webp";
-import faeza from "@/assets/team-faeza.webp";
-import faezaSm from "@/assets/team-faeza-sm.webp";
+import khushi from "@/assets/team-khushi.webp";
+import khushiSm from "@/assets/team-khushi-sm.webp";
 import chetan from "@/assets/team-chetan.webp";
 import chetanSm from "@/assets/team-chetan-sm.webp";
 import zaki from "@/assets/team-zaki.webp";
@@ -86,13 +86,13 @@ export const team: TeamMember[] = [
     photoSm: tanzilSm,
   },
   {
-    name: "Faeza Vora",
-    role: "Graphics Designer",
-    focus: "Visual design, branding",
-    note: "Designs the graphics behind every campaign — social creative, ad visuals and the brand details that make work look finished.",
-    initials: "FV",
-    photo: faeza,
-    photoSm: faezaSm,
+    name: "Khushi Mewada",
+    role: "UI/UX Designer",
+    focus: "UI/UX, web design",
+    note: "Designs interfaces that are clear and easy to use — layouts, user flows and the details that help visitors take the next step.",
+    initials: "KM",
+    photo: khushi,
+    photoSm: khushiSm,
   },
   {
     name: "Chetan Kumar",
