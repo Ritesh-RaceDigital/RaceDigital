@@ -9,6 +9,7 @@ import { Ticker } from "./ticker";
 import type { ServiceContent } from "@/lib/services-content";
 import { getService, services } from "@/lib/services-content";
 import { approvedPortfolio } from "@/lib/portfolio";
+import { SectionTable } from "@/components/site/section-table";
 import { caseStudies, getCaseStudy, type CaseStudy } from "@/lib/case-studies-content";
 
 export function ServicePage({ service }: { service: ServiceContent }) {
@@ -125,6 +126,14 @@ export function ServicePage({ service }: { service: ServiceContent }) {
               <h2 className="mt-4 max-w-xl text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">
                 {service.proofHeading ?? "Results from real accounts."}
               </h2>
+              <a
+                href="https://clutch.co/profile/race-digital"
+                target="_blank"
+                rel="noreferrer"
+                className="link-draw mt-5 inline-block text-sm font-medium"
+              >
+                Independent reviews: 5.0 on Clutch (2 reviews) →
+              </a>
             </Reveal>
             <div
               className={`mt-12 grid gap-6 ${
@@ -231,9 +240,17 @@ export function ServicePage({ service }: { service: ServiceContent }) {
             <h2 className="mt-4 max-w-2xl text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">
               {d.heading}
             </h2>
+            {d.intro && (
+              <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">{d.intro}</p>
+            )}
           </Reveal>
+          {d.table && (
+            <div className="mt-8 max-w-5xl">
+              <SectionTable table={d.table} label={d.heading} />
+            </div>
+          )}
           <div
-            className={`mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 ${
+            className={`${d.items.length ? "mt-12" : ""} grid gap-x-10 gap-y-10 sm:grid-cols-2 ${
               d.items.length === 3 ? "lg:grid-cols-3" : d.items.length > 3 ? "lg:grid-cols-4" : ""
             }`}
           >

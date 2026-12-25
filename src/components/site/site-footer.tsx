@@ -20,6 +20,10 @@ const columns = [
     links: [
       { label: "Google Ads", href: "/services/ppc" },
       { label: "Google Ads UK", href: "/services/google-ads-uk" },
+      {
+        label: "Outsource to India",
+        href: "/services/outsource-digital-marketing-to-india",
+      },
       { label: "SEO", href: "/services/seo" },
       { label: "Social media", href: "/services/social-media" },
       { label: "Website development", href: "/services/web-design" },

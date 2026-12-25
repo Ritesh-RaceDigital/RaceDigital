@@ -101,7 +101,7 @@ export const caseStudies: CaseStudy[] = [
     headline: "Same revenue, one-fifth of the ad spend: Google Ads ROAS up from 293% to",
     accent: "1,507%.",
     summary:
-      "Albionshire Diagnostics, a Yorkshire retailer of car, motorcycle and truck diagnostic tools, relaunched Google Ads with Race Digital in September 2026. In 3.5 months it matched the £29K of conversion value the previous agency produced over about 17 months of spend, on 81% less budget.",
+      "Albionshire Diagnostics, a Yorkshire retailer of car, motorcycle and truck diagnostic tools, relaunched Google Ads with Race Digital on 1 September 2026. By 15 December 2026, 3.5 months later, it had matched the £29K of conversion value the previous agency produced over about 17 months of spend, on 81% less budget.",
     challenge: [
       "Albionshire Diagnostics (albionshire.co.uk) sells iCarsoft, ANCEL and TOPDON scanners to garages and DIY owners across the UK. From 2023 to early 2025 its Google Ads account was run by another agency, with budget spread across 11 campaigns. A Display campaign and a competitor-conquesting Performance Max campaign together spent £1,467 without a single recorded conversion.",
       "From August 2024 to January 2025 the account spent £3,241 over six months with zero recorded conversions. Ads were then switched off for around a year and a half.",
@@ -273,7 +273,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     results: [
       { value: "1,149", label: "Program actions tracked", range: "1 Sep – 15 Dec 2026" },
-      { value: "US$1.75", was: "US$8.62", label: "Cost per action (80% lower)" },
+      { value: "US$1.75", was: "US$8.62", label: "Cost per action in December, 80% below September" },
       { value: "2", label: "Policy suspensions resolved" },
       { value: "US$0", label: "Media cost to AGF (US$4,831 covered by the grant)" },
     ],
