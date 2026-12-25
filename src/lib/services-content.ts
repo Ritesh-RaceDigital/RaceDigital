@@ -681,6 +681,11 @@ export const services: ServiceContent[] = [
   },
   {
     slug: "google-ad-grants-nonprofits",
+    updated: "2026-12-25",
+    related: [
+      { label: "Google Ad Grants guide for nonprofits", href: "/blog/google-ad-grants-guide" },
+      { label: "Google Ads management", href: "/services/ppc" },
+    ],
     proofSlugs: ["google-ad-grants-american-go-foundation"],
     nav: "Google Ad Grants",
     eyebrow: "google ad grants · nonprofits",
@@ -698,7 +703,7 @@ export const services: ServiceContent[] = [
       heading: "Make the grant work as hard as a paid budget",
       body: [
         "Google Ad Grants gives eligible nonprofits search advertising at no media cost, but the programme has strict account-quality rules, and accounts that slip can be suspended.",
-        "We keep the account compliant and aim it at the actions your organisation cares about. For the American Go Foundation that meant resolving two suspensions and producing 1,149 program actions at US$1.75 each between 1 September and 15 December 2026.",
+        "We keep the account compliant and aim it at the actions your organisation cares about. For the American Go Foundation that meant resolving two suspensions and producing 1,149 program actions between 1 September and 15 December 2026. Cost per action fell from US$8.62 in September to US$1.75 in December.",
       ],
     },
     offeringsHeading: "What we handle for grant accounts",
@@ -749,7 +754,7 @@ export const services: ServiceContent[] = [
     ],
     metaTitle: "Google Ad Grants Management for Nonprofits | Race Digital",
     metaDescription:
-      "Google Ad Grants management for nonprofits: suspension recovery, campaign rebuilds and cost-per-action tracking. 1,149 actions at US$1.75 each for one client.",
+      "Google Ad Grants management for nonprofits: suspension recovery, campaign rebuilds and cost-per-action tracking. Cost per action cut from US$8.62 to US$1.75.",
   },
   {
     slug: "content-marketing",
@@ -1118,6 +1123,7 @@ export const services: ServiceContent[] = [
       { label: "Read the Albionshire case study", href: "/case-studies/google-ads-albionshire" },
       { label: "Google Ads management", href: "/services/ppc" },
       { label: "Google Ads audit checklist", href: "/blog/cut-wasted-google-ads-spend" },
+      { label: "What Google Ads management costs in the UK", href: "/blog/google-ads-management-cost-uk" },
       { label: "SEO results for a London business", href: "/case-studies/london-door-company" },
     ],
     faqNote: "Quick answers for UK businesses.",

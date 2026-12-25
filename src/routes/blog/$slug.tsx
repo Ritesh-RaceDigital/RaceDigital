@@ -107,6 +107,58 @@ function FeaturedImage({ post }: { post: BlogPost }) {
   );
 }
 
+function SectionList({ items, ordered }: { items: string[]; ordered?: boolean }) {
+  const List = ordered ? "ol" : "ul";
+  return (
+    <List
+      className={`mt-5 space-y-3 pl-5 text-[1.02rem] leading-relaxed text-muted-foreground marker:text-g-blue-ink ${
+        ordered ? "list-decimal" : "list-disc"
+      }`}
+    >
+      {items.map((item) => (
+        <li key={item} className="pl-1">
+          {item}
+        </li>
+      ))}
+    </List>
+  );
+}
+
+function SectionTable({ table, label }: { table: { head: string[]; rows: string[][] }; label: string }) {
+  return (
+    <div className="mt-6 overflow-x-auto rounded-2xl border border-border" tabIndex={0} role="region" aria-label={label}>
+      {table.head.length > 2 && (
+        <p className="px-4 pt-3 text-xs text-muted-foreground sm:hidden">Swipe to see the full table →</p>
+      )}
+      <table className={`w-full text-left text-[0.82rem] sm:text-sm ${table.head.length > 2 ? "min-w-[26rem] sm:min-w-0" : ""}`}>
+        <thead className="bg-paper-deep">
+          <tr>
+            {table.head.map((h) => (
+              <th key={h} scope="col" className="px-4 py-3 font-semibold text-foreground">
+                {h}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row) => (
+            <tr key={row[0]} className="border-t border-border align-top">
+              {row.map((cell, i) => (
+                <td
+                  key={`${i}-${cell}`}
+                  className={`px-4 py-3 leading-relaxed ${i === 0 ? "font-medium text-foreground" : "text-muted-foreground"}`}
+                >
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 function BlogPostRoute() {
   const { post } = Route.useLoaderData();
   const more = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
@@ -150,6 +202,13 @@ function BlogPostRoute() {
                     {p}
                   </p>
                 ))}
+                {section.list && <SectionList items={section.list} ordered={section.ordered} />}
+                {section.table && <SectionTable table={section.table} label={section.heading} />}
+                {section.after?.map((p) => (
+                  <p key={p} className="mt-5 text-[1.02rem] leading-relaxed text-muted-foreground">
+                    {p}
+                  </p>
+                ))}
               </section>
             </Reveal>
           ))}
@@ -163,6 +222,20 @@ function BlogPostRoute() {
                 </li>
               ))}
             </ul>
+          )}
+          {post.sources && (
+            <div className="mt-12 text-sm text-muted-foreground">
+              <p className="font-medium text-foreground">Sources</p>
+              <ul className="mt-3 space-y-2">
+                {post.sources.map((s) => (
+                  <li key={s.href}>
+                    <a href={s.href} target="_blank" rel="noreferrer" className="link-draw">
+                      {s.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           )}
         </div>
       </article>

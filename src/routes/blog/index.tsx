@@ -40,7 +40,7 @@ function BlogIndex() {
         title="What we've learned,"
         accent="written down."
         intro="Every post here comes out of real accounts — the audits, the tests that failed, the fixes that moved a number. If it hasn't worked for a client, it doesn't get published."
-        bullets={["Written by the people doing the work", "Specific to Indian SMB budgets", "No gated PDFs"]}
+        bullets={["Written by the people doing the work", "Specific to small business budgets", "No gated PDFs"]}
         aside="Have a question we haven't answered? Ask and we'll write it up."
       />
 

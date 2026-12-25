@@ -20,10 +20,347 @@ export interface BlogPost {
   image?: string;
   /** Internal links shown at the end of the post. */
   related?: { label: string; href: string }[];
-  body: { heading: string; paragraphs: string[] }[];
+  /** External sources, listed at the end of the post. */
+  sources?: { label: string; href: string }[];
+  body: BlogSection[];
+}
+
+export interface BlogSection {
+  heading: string;
+  paragraphs: string[];
+  list?: string[];
+  /** Number the list, for steps. */
+  ordered?: boolean;
+  table?: { head: string[]; rows: string[][] };
+  /** Paragraphs shown after the list or table. */
+  after?: string[];
 }
 
 export const posts: BlogPost[] = [
+  {
+    slug: "google-ads-management-cost-uk",
+    title: "How much does Google Ads management cost in the UK?",
+    excerpt:
+      "What UK agencies and freelancers charge in 2026, what the fee should cover, and how to tell whether you can afford it before you sign anything.",
+    category: "PPC",
+    date: "2026-12-25",
+    author: "Race Digital Team",
+    metaTitle: "Google Ads Management Cost UK (2026) | Race Digital",
+    metaDescription:
+      "Google Ads management costs £300 to £800 a month for a small UK account, or 10% to 20% of ad spend. See pricing models, setup fees and a simple budget test.",
+    related: [
+      { label: "Google Ads management for UK businesses", href: "/services/google-ads-uk" },
+      { label: "Run our 10-step Google Ads audit yourself", href: "/blog/cut-wasted-google-ads-spend" },
+      { label: "How Albionshire cut ad spend by 81%", href: "/case-studies/google-ads-albionshire" },
+      { label: "Get a free audit and a written quote", href: "/contact" },
+    ],
+    sources: [
+      {
+        label: "Sayu: Google Ads costs and management fees, UK",
+        href: "https://www.sayu.co.uk/blog/how-much-does-google-ads-cost-ad-spend-and-management-fees-explained",
+      },
+      {
+        label: "Praxia: PPC management pricing, UK",
+        href: "https://praxia.uk/blog/ppc-management-cost-uk.html",
+      },
+      {
+        label: "TLC Ads: Google Ads agency pricing guide, UK",
+        href: "https://tlcads.co.uk/ppc-agency-advice/how-much-does-a-google-ads-agency-cost-in-the-uk-2026-pricing-guide/",
+      },
+      {
+        label: "WiseGuyXL: Google Ads management cost, UK",
+        href: "https://wiseguyxl.uk/google-ads-management-cost-uk/",
+      },
+    ],
+    body: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "For a small UK account, expect to pay roughly £300 to £800 a month for management, or 10% to 20% of your ad spend. Mid-sized accounts usually cost £800 to £2,000 a month. That's the fee only. The money for clicks goes to Google and is separate.",
+          "There's no official survey of these prices. We compared the guides UK agencies publish, and they broadly agree. Some set their floor higher, at £500 or £750 a month.",
+          "Our own management starts at £200 a month. That's lower than most because our team is in India, and we'd rather tell you that up front.",
+        ],
+      },
+      {
+        heading: "What you're paying for",
+        paragraphs: [
+          "There are up to three costs, and a good quote shows each one separately.",
+        ],
+        table: {
+          head: ["Cost", "Typical UK price", "Paid to"],
+          rows: [
+            ["Clicks (ad spend)", "Your choice, set by a daily budget", "Google"],
+            ["Management, small account", "£300 to £800 a month", "Agency or freelancer"],
+            ["Management, mid-sized account", "£800 to £2,000 a month", "Agency"],
+            ["Account setup or rebuild", "£0 to £1,000, once", "Agency or freelancer"],
+            ["One-off written audit", "£300 to £750, or free from some agencies", "Agency or freelancer"],
+          ],
+        },
+        after: ["Ask whether VAT is included. Many published prices leave it out."],
+      },
+      {
+        heading: "The four ways agencies charge",
+        paragraphs: ["The model matters as much as the number, because it shapes what the agency is rewarded for."],
+        table: {
+          head: ["Model", "Good for", "Watch out for"],
+          rows: [
+            ["Flat monthly fee", "A cost you can plan around", "Check what happens to the fee when your spend grows"],
+            ["Percentage of ad spend", "Larger or seasonal budgets", "The agency earns more when you spend more, even if results don't improve"],
+            ["Base fee plus a percentage", "Accounts that are growing", "Ask exactly when the percentage starts"],
+            ["Day rate or project", "Audits, setups and one-off fixes", "Nobody is watching the account afterwards"],
+          ],
+        },
+        after: [
+          "Percentage deals nearly always have a minimum fee. On a small budget the minimum is what you'll really pay, so ask for it in pounds.",
+        ],
+      },
+      {
+        heading: "What the fee looks like next to your ad spend",
+        paragraphs: [
+          "Here's the same account on two common deals: 15% of spend with a £300 minimum, and a flat £500.",
+        ],
+        table: {
+          head: ["Monthly ad spend", "15%, £300 minimum", "Flat £500"],
+          rows: [
+            ["£500", "£300 (60% of spend)", "£500 (100% of spend)"],
+            ["£1,000", "£300 (30%)", "£500 (50%)"],
+            ["£3,000", "£450 (15%)", "£500 (17%)"],
+            ["£10,000", "£1,500 (15%)", "£500 (5%)"],
+          ],
+        },
+        after: [
+          "Below about £1,000 a month in spend, the fee takes up a large share of the total. If that's you, look for a low flat fee, or pay for a one-off setup and run the account yourself.",
+        ],
+      },
+      {
+        heading: "How much should you spend on the ads?",
+        paragraphs: [
+          "Click prices vary hugely. In November 2026, one UK agency listed Google's figures at £62.39 for \"personal injury solicitor\", £17.34 for \"emergency plumber\", £3.95 for \"roofer near me\" and 57p for \"running shoes\". An average across all of them would tell you nothing.",
+          "So start from your own numbers. Look up your main searches in Google's Keyword Planner, then work through this example:",
+        ],
+        list: [
+          "Ad spend of £1,000 at £4 a click buys 250 clicks.",
+          "If 5% of those visitors enquire, that's about 12 leads.",
+          "Add a £300 management fee and the total is £1,300, or about £108 a lead.",
+          "If you win one lead in four, each new customer costs about £430.",
+        ],
+        after: [
+          "Now compare that last figure with the profit you make from a customer, not the sale price. If a customer is worth £150 to you, this doesn't work at any fee. If they're worth £2,000, it probably does.",
+        ],
+      },
+      {
+        heading: "What a management fee should include",
+        paragraphs: ["Prices only compare fairly when the work is the same. For a monthly fee, we'd expect all of this:"],
+        list: [
+          "Conversion tracking set up and checked, including phone calls",
+          "Search terms reviewed and negative keywords added every week",
+          "Bids, budgets and ads adjusted based on leads or sales",
+          "New ads tested regularly",
+          "A monthly report that says what changed, why, and what happens next",
+          "Your account in your name, with full admin access",
+        ],
+        after: [
+          "Landing pages, creative and extra platforms are often charged separately. That's reasonable, as long as you know before you sign.",
+        ],
+      },
+      {
+        heading: "Is a cheap fee a false economy?",
+        paragraphs: [
+          "It can be. If £150 a month buys one look at the account every few weeks, you'll lose more in wasted clicks than you save on the fee.",
+          "An expensive fee doesn't guarantee good work either. Before Albionshire Diagnostics came to us, its account had spent £9,978 across 11 campaigns at a 293% return, and two of those campaigns never recorded a sale. We rebuilt it around 2 campaigns, and £1,939 of spend brought in £29,218 of conversion value in three and a half months.",
+          "What to ask is simple: how many hours a month will someone spend in my account, and what will they do in the first 30 days? If the answer is vague, the price doesn't matter.",
+        ],
+      },
+      {
+        heading: "Seven questions to ask before you sign",
+        paragraphs: [],
+        list: [
+          "What's the total monthly cost, including any minimum fee and VAT?",
+          "Is there a setup fee, and what does it cover?",
+          "How long is the contract, and how much notice do I give to leave?",
+          "Who owns the account and its data if I leave?",
+          "Who will actually work on it, and how often?",
+          "Do I pay Google directly, or does the money go through you?",
+          "Can I see a case study with spend, dates and results?",
+        ],
+        after: [
+          "Walk away if you can't own the account, or if you can't see what's being spent with Google.",
+        ],
+      },
+      {
+        heading: "Agency, freelancer or do it yourself?",
+        paragraphs: [
+          "Do it yourself if you spend under about £500 a month and have a few hours a week to learn. Start with one campaign, exact and phrase match keywords, and working conversion tracking.",
+          "A freelancer suits a simple account and usually costs less. The risk is cover: ask what happens when they're ill or on holiday.",
+          "An agency makes sense when you also need tracking, landing pages or several campaigns looked after. Whichever you choose, get the account audited first so you know what you're paying someone to fix.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "google-ad-grants-guide",
+    image: "/cases/google-ad-grants-american-go-foundation.svg",
+    title: "Google Ad Grants: a practical guide for nonprofits",
+    excerpt:
+      "Who can get up to $10,000 a month in free Google Search ads, how to apply, the rules that get accounts suspended, and what results to expect.",
+    category: "PPC",
+    date: "2026-12-25",
+    author: "Race Digital Team",
+    metaTitle: "Google Ad Grants Guide for Nonprofits (2026) | Race Digital",
+    metaDescription:
+      "Google Ad Grants gives eligible nonprofits up to $10,000 a month in free search ads. Learn who qualifies, how to apply and how to avoid being suspended.",
+    related: [
+      { label: "Google Ad Grants management", href: "/services/google-ad-grants-nonprofits" },
+      {
+        label: "How we revived a grant that sat unused for over eight years",
+        href: "/case-studies/google-ad-grants-american-go-foundation",
+      },
+      { label: "Ask us to check your grant account", href: "/contact" },
+    ],
+    sources: [
+      {
+        label: "Google: Ad Grants overview",
+        href: "https://support.google.com/nonprofits/answer/18865830?hl=en",
+      },
+      {
+        label: "Google: eligibility guidelines",
+        href: "https://support.google.com/nonprofits/answer/3215869?hl=en",
+      },
+      {
+        label: "Google: policy compliance guide",
+        href: "https://support.google.com/nonprofits/answer/9314402?hl=en",
+      },
+      {
+        label: "Google: account management policy",
+        href: "https://support.google.com/nonprofits/answer/117827?hl=en",
+      },
+      {
+        label: "Google: website policy",
+        href: "https://support.google.com/nonprofits/answer/1657899?hl=en",
+      },
+      {
+        label: "Google: budgets and bidding",
+        href: "https://support.google.com/nonprofits/answer/1332166?hl=en",
+      },
+    ],
+    body: [
+      {
+        heading: "What Google Ad Grants is",
+        paragraphs: [
+          "Google Ad Grants gives eligible nonprofits up to US$10,000 a month of advertising on Google Search at no cost. It works out at about $329 a day. You get a normal Google Ads account with the budget already in it, and you don't add a card to pay for the ads.",
+          "It comes with limits. The ads are text only and appear on Google Search, so there are no image, video or Shopping ads. The budget is a ceiling, not a promise, and most of the work is in using it well.",
+        ],
+      },
+      {
+        heading: "Who can apply",
+        paragraphs: [
+          "Your organisation must be a registered charity or nonprofit in a country where Google for Nonprofits is available. That includes the US, UK, Canada and Australia. Google's partner, Goodstack, checks your status.",
+          "These can't apply:",
+        ],
+        list: [
+          "Government bodies",
+          "Hospitals and healthcare organisations, although their charitable foundations can",
+          "Schools, colleges and universities, which have a separate Google programme",
+        ],
+        after: [
+          "Have your registration number ready. In the US that's your EIN. In the UK it's your Charity Commission, OSCR or CCNI number, depending on the nation.",
+        ],
+      },
+      {
+        heading: "Fix your website before you apply",
+        paragraphs: [
+          "Google reviews your website as part of the application, and a weak site is a common reason for being turned down. The rejection often doesn't say which page is the problem, so check these first:",
+        ],
+        list: [
+          "You own the domain, and the site sits directly on it",
+          "Every page loads over HTTPS",
+          "The homepage says plainly what you do and who you help",
+          "Your legal name, nonprofit status and registration number are easy to find",
+          "No broken links, and pages load quickly on a phone",
+          "No Google AdSense or heavy affiliate links",
+          "There's something useful to do: donate, volunteer, register or get help",
+        ],
+      },
+      {
+        heading: "How to apply, step by step",
+        paragraphs: [],
+        list: [
+          "Request an account at google.com/nonprofits with your registration number.",
+          "Wait for verification. Google says most requests take 2 to 14 working days.",
+          "In your Google for Nonprofits account, activate Google Ad Grants and submit your website.",
+          "Once approved, accept the invitation to your new Ads account.",
+          "Set up conversion tracking before you launch your first campaign.",
+        ],
+        ordered: true,
+      },
+      {
+        heading: "The rules that get accounts suspended",
+        paragraphs: [
+          "Ad Grants accounts have stricter rules than paid ones, and Google can suspend an account without warning. These are the ones to watch:",
+        ],
+        table: {
+          head: ["Rule", "How to stay safe"],
+          rows: [
+            ["5% click-through rate each month", "Pause keywords that get lots of views and few clicks. Two months in a row below 5% can get you suspended."],
+            ["No single-word keywords", "Use phrases. Your own brand name and some medical conditions are allowed."],
+            ["No overly generic keywords", "Avoid terms like \"free videos\" that say nothing about your mission."],
+            ["No Quality Score of 1 or 2", "Set an automated rule to pause them."],
+            ["Conversion-based Smart Bidding", "Required for accounts created since 22 April 2019. Maximise Conversions is the usual choice."],
+            ["Real conversion tracking", "At least one a month, on something that matters. Homepage visits and time on site don't count."],
+            ["Account structure", "At least 2 ad groups in each campaign and at least 2 sitelinks."],
+            ["Sensible locations", "Only show ads where people can use your services or support you."],
+            ["Program survey", "Answer it when Google emails you. Missing it can cost you the account."],
+          ],
+        },
+        after: ["Google updates these rules, so check its policy pages, linked below, before making big changes."],
+      },
+      {
+        heading: "What to advertise first",
+        paragraphs: [
+          "The grant works best on searches where someone wants help or information you already offer. It's weaker on short, popular terms like \"donate to charity\", where you're up against organisations paying for their ads.",
+          "Start with three campaigns:",
+        ],
+        list: [
+          "Your name: people already looking for you, which also lifts your click-through rate",
+          "Your programmes: specific searches, such as \"free chess club for kids in Leeds\" instead of \"chess\"",
+          "Your knowledge: the guides and answers people search for in your field",
+        ],
+        after: [
+          "Send each ad to the page that answers that search. Sending everything to the homepage is the quickest way to waste the grant.",
+        ],
+      },
+      {
+        heading: "What results can you expect?",
+        paragraphs: [
+          "Probably not $10,000 of spend a month. Many nonprofits don't have enough relevant searches to use it all, and chasing the full amount pushes you towards keywords that break the rules.",
+          "Here's a real one. The American Go Foundation's account hadn't shown an ad since early 2018 and had been deactivated. After we rebuilt it, it used US$4,831 of grant money between 1 September and 15 December 2026. That brought 2,204 clicks at a 7.32% click-through rate and 1,149 tracked actions, such as visits to its Learn to Play page.",
+          "It took time. Each action cost US$8.62 in September and US$1.75 by the first half of December, an average of US$4.20 over the whole period. Judge a grant account after three months, not three weeks.",
+        ],
+      },
+      {
+        heading: "What to do if your account is suspended",
+        paragraphs: [],
+        list: [
+          "Read the email from Google and note which policy it names.",
+          "Check the account against every rule above, not only the one named.",
+          "If it's the website policy, check that every ad and sitelink goes to your approved domain and that no page is broken.",
+          "Fix everything, then submit the reinstatement request and list what you changed.",
+          "If the reply is vague, keep the support case open and ask which item is still failing.",
+        ],
+        ordered: true,
+        after: [
+          "The American Go Foundation was suspended twice. The first case took three weeks and six follow-ups. The second was reinstated about five and a half hours after the fix was confirmed.",
+        ],
+      },
+      {
+        heading: "Should you manage it yourself?",
+        paragraphs: [
+          "You can, if someone has a couple of hours a week and will check the click-through rate every month. The rules aren't difficult. They're just easy to forget when everyone has another job.",
+          "Get help if the account is suspended, has sat unused, or spends money without anyone knowing what came back. That's the work we do on grant accounts, and we'll look at yours for free first.",
+        ],
+      },
+    ],
+  },
   {
     slug: "local-seo-checklist",
     image: seoImg,
@@ -83,6 +420,7 @@ export const posts: BlogPost[] = [
       { label: "Google Ads management", href: "/services/ppc" },
       { label: "Google Ads for UK businesses", href: "/services/google-ads-uk" },
       { label: "How Albionshire cut ad spend by 81%", href: "/case-studies/google-ads-albionshire" },
+      { label: "What Google Ads management costs in the UK", href: "/blog/google-ads-management-cost-uk" },
     ],
     body: [
       {
@@ -302,7 +640,13 @@ const WORDS_PER_MINUTE = 200;
 export function getReadTime(post: BlogPost) {
   const wordCount = post.body.reduce((total, section) => {
     const headingWords = section.heading.split(/\s+/).filter(Boolean).length;
-    const bodyWords = section.paragraphs.reduce(
+    const text = [
+      ...section.paragraphs,
+      ...(section.list ?? []),
+      ...(section.table?.rows.flat() ?? []),
+      ...(section.after ?? []),
+    ];
+    const bodyWords = text.reduce(
       (sum, p) => sum + p.split(/\s+/).filter(Boolean).length,
       0,
     );

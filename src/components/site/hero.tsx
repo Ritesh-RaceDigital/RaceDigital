@@ -21,7 +21,7 @@ import teamNafe from "@/assets/team-nafe-av.webp";
 // Every stat links to the case study it comes from.
 const stats = [
   { value: "1,507%", label: "ROAS for a UK retailer, up from 293%", slug: "google-ads-albionshire" },
-  { value: "US$1.75", label: "cost per action on a Google Ad Grant, down from US$8.62", slug: "google-ad-grants-american-go-foundation" },
+  { value: "US$1.75", label: "cost per action on a Google Ad Grant in December, down from US$8.62 in September", slug: "google-ad-grants-american-go-foundation" },
   { value: "0 → 30K", label: "monthly organic visitors for a restaurant", slug: "naan-kabob" },
   { value: "117 → 0", label: "spam pages removed and malware cleared on a hacked WordPress site", slug: "wordpress-malware-recovery" },
 ];
