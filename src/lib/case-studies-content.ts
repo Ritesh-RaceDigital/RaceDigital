@@ -32,6 +32,10 @@ import agfBeforeImg from "@/assets/cases/agf-before.webp";
 import agfAfterImg from "@/assets/cases/agf-after.webp";
 import agfRecoveryImg from "@/assets/cases/agf-recovery.webp";
 import albionshireOverviewImg from "@/assets/cases/albionshire-overview.webp";
+import albionshireSeoTrendImg from "@/assets/cases/albionshire-seo-trend.webp";
+import albionshireSeoComparisonImg from "@/assets/cases/albionshire-seo-comparison.webp";
+import drywallSeoTrendImg from "@/assets/cases/drywall-seo-trend.webp";
+import drywallSeoComparisonImg from "@/assets/cases/drywall-seo-comparison.webp";
 import malwareScanImg from "@/assets/cases/malware-1.webp";
 import malwareSecurityImg from "@/assets/cases/malware-2.webp";
 import malwareManualImg from "@/assets/cases/malware-3.webp";
@@ -363,6 +367,192 @@ export const caseStudies: CaseStudy[] = [
     metaTitle: "Google Ad Grants Revival: 1,149 Actions | Race Digital",
     metaDescription:
       "How Race Digital revived a dormant Google Ad Grant for the American Go Foundation: 1,149 program actions and cost per action cut from US$8.62 to US$1.75.",
+  },
+  {
+    slug: "seo-albionshire",
+    image: "/cases/seo-albionshire.svg",
+    client: "Albionshire Diagnostics",
+    industry: "E-commerce",
+    location: "United Kingdom",
+    duration: "21 Apr – 24 Jul 2026",
+    headline: "How a UK car diagnostics store grew organic clicks by",
+    accent: "41% in 3 months.",
+    summary:
+      "Albionshire's repair guides already appeared often on Google, but few people clicked. We fixed technical errors, rebuilt category pages and rewrote titles and descriptions. Monthly clicks rose from 3,260 to 4,590, from only 12% more impressions.",
+    challenge: [
+      "Albionshire Diagnostics (albionshire.co.uk) sells diagnostic tools for cars, motorcycles and trucks. Its pages were seen about 237,000 times on Google in 30 days, but only 1.4% of those views became a visit.",
+      "There were 32 pairs of duplicate URLs, so the same guides were competing with each other. Key product categories had too little content to help buyers choose, and the site had duplicate titles and headings, broken links and schema errors.",
+    ],
+    approach: [
+      {
+        title: "Technical SEO",
+        note: "We worked through 404 errors, broken links and missing image alt text, and corrected structured data errors across the site.",
+      },
+      {
+        title: "Category and product pages",
+        note: "We redesigned category pages and expanded their content, then added five new pages plus one for Ducati diagnostics.",
+      },
+      {
+        title: "Titles, descriptions and headings",
+        note: "We rewrote page titles and meta descriptions to give searchers a clearer reason to click, and removed duplicate headings.",
+      },
+      {
+        title: "Link building",
+        note: "We built links through guest posts and other outreach, and updated the disavow file to deal with poor-quality links.",
+      },
+    ],
+    results: [
+      { value: "+41%", label: "Monthly organic clicks (3,260 to 4,590)" },
+      { value: "+78%", label: "Clicks to the Volkswagen tools category (121 to 215)" },
+      { value: "+247%", label: "Clicks to the DPF regeneration guide (62 to 215)" },
+    ],
+    outcome: [
+      "Clicks grew more than three times as fast as impressions, because more of the people who saw Albionshire on Google chose to visit. The biggest gains came from a product category and practical repair guides, the pages that reach car owners and garages when they need a tool.",
+      "Average position across all searches slipped from 6.0 to 7.5 over the same period. This phase ended on 24 July 2026 and clicks have eased since. SEO work restarted in autumn 2026.",
+    ],
+    comparison: [
+      {
+        caption: "Before vs after",
+        head: ["Metric", "Before (22 Mar – 20 Apr 2026)", "After (25 Jun – 24 Jul 2026)", "Change"],
+        rows: [
+          ["Organic clicks", "3,260", "4,590", "+41%"],
+          ["Impressions", "237,000", "266,000", "+12%"],
+          ["Click-through rate", "1.4%", "1.7%", "+0.3 points"],
+          ["Average position", "6.0", "7.5", "Down 1.5 places"],
+        ],
+      },
+      {
+        caption: "Pages that grew most",
+        head: ["Page", "Clicks before", "Clicks after", "Change"],
+        rows: [
+          ["Volkswagen diagnostic tools category", "121", "215", "+78%"],
+          ["DPF regeneration tools guide", "62", "215", "+247%"],
+          ["Land Rover AdBlue reset guide", "0", "191", "New traffic"],
+          ["VAG injector coding guide", "167", "242", "+45%"],
+        ],
+      },
+    ],
+    gallery: [
+      {
+        src: albionshireSeoTrendImg,
+        caption: "Google Search Console, 22 March to 24 July 2026. SEO work began on 21 April.",
+        width: 1068,
+        height: 386,
+      },
+      {
+        src: albionshireSeoComparisonImg,
+        caption: "Last 30 days of the campaign (solid lines) against the 30 days before it (dotted lines)",
+        width: 1058,
+        height: 446,
+      },
+    ],
+    source:
+      "Source: Albionshire Google Search Console. 22 March to 20 April 2026 compared with 25 June to 24 July 2026.",
+    snapshot: {
+      start: "21 Apr 2026",
+      duration: "3 months (to 24 Jul 2026)",
+      channels: "SEO, content, link building",
+      source: "Google Search Console",
+    },
+    published: "2026-12-25",
+    modified: "2026-12-25",
+    serviceSlugs: ["seo", "content-marketing", "link-building"],
+    metaTitle: "Ecommerce SEO Case Study: +41% Clicks | Race Digital",
+    metaDescription:
+      "How Race Digital grew organic clicks by 41% in three months for Albionshire Diagnostics, a UK online store, with technical SEO and better category pages.",
+  },
+  {
+    slug: "local-seo-calgary-drywall-contractor",
+    image: "/cases/local-seo-calgary-drywall-contractor.svg",
+    client: "Drywall and insulation contractor (name withheld)",
+    industry: "Home services",
+    location: "Calgary, Canada",
+    duration: "Dec 2025 – Nov 2026",
+    headline: "How a Calgary drywall contractor grew Google visibility by",
+    accent: "9x in 12 months.",
+    summary:
+      "In December 2025 this contractor's website appeared on Google just 408 times. A year of service pages, local content and technical fixes took it to more than 9,000 appearances a month, with four times the clicks.",
+    challenge: [
+      "The client fits drywall and insulation in homes and commercial buildings in Calgary and nearby towns. In the first three months only 14 of its pages appeared on Google, and the homepage took 28 of the 33 clicks.",
+      "Established Calgary contractors already held the main drywall searches. Internal links ran through redirects, older domains needed moving across, and a hosting outage in late October 2026 interrupted progress.",
+    ],
+    approach: [
+      {
+        title: "Service and location pages",
+        note: "We built a page for each service and location so each could rank for its own searches, and strengthened the homepage and key pages such as basement development.",
+      },
+      {
+        title: "Useful articles",
+        note: "We answered what homeowners ask, including asbestos in popcorn ceilings, drywall thickness and basement costs in Calgary, and linked each article to the matching service.",
+      },
+      {
+        title: "Local SEO",
+        note: "We kept the Google Business Profile active with regular posts and photos, and added local structured data.",
+      },
+      {
+        title: "Technical SEO",
+        note: "We fixed 158 internal links that ran through redirects, cleared 404 errors, redirected two older domains and disavowed 173 toxic domains.",
+      },
+    ],
+    results: [
+      { value: "9x", label: "Google impressions (3,140 to 28,700 a quarter)" },
+      { value: "4x", label: "Organic clicks (33 to 131 a quarter)" },
+      { value: "60", was: "14", label: "Pages appearing on Google" },
+    ],
+    outcome: [
+      "The website went from almost no presence to steady daily visibility. It now appears for 275 searches that include \"Calgary\", up from 69.",
+      "Many target searches have moved from deep in the results to pages two and three. The next step is page one, where this visibility can turn into more calls and quote requests.",
+    ],
+    comparison: [
+      {
+        caption: "First three months vs latest three months",
+        head: ["Metric", "Dec 2025 – Feb 2026", "Sep – Nov 2026", "Change"],
+        rows: [
+          ["Impressions", "3,140", "28,700", "9.1x"],
+          ["Organic clicks", "33", "131", "4x"],
+          ["Searches including \"Calgary\"", "69", "275", "4x"],
+          ["Pages appearing on Google", "14", "60", "4.3x"],
+          ["Average position", "31.3", "19.6", "Up 11.7 places"],
+        ],
+      },
+      {
+        caption: "Average position for target searches",
+        head: ["Search", "Before", "After"],
+        rows: [
+          ["ceiling repair calgary", "30.0", "11.5"],
+          ["knockdown ceiling calgary", "80.6", "16.2"],
+          ["drywall contractor calgary", "78.2", "21.2"],
+        ],
+      },
+    ],
+    gallery: [
+      {
+        src: drywallSeoTrendImg,
+        caption: "Google Search Console, 1 December 2025 to 30 November 2026",
+        width: 1068,
+        height: 386,
+      },
+      {
+        src: drywallSeoComparisonImg,
+        caption: "Latest three months (solid lines) against the first three months (dotted lines)",
+        width: 1058,
+        height: 446,
+      },
+    ],
+    source:
+      "Source: client's Google Search Console. December 2025 to February 2026 compared with September to November 2026. Positions are averages.",
+    snapshot: {
+      start: "End of Nov 2025",
+      duration: "12 months",
+      channels: "Local SEO, content, Google Business Profile",
+      source: "Google Search Console",
+    },
+    published: "2026-12-25",
+    modified: "2026-12-25",
+    serviceSlugs: ["seo", "content-marketing"],
+    metaTitle: "Local SEO Case Study: 9x Google Visibility | Race Digital",
+    metaDescription:
+      "How Race Digital took a Calgary drywall contractor from 14 to 60 pages on Google, with 9x the impressions and 4x the clicks in 12 months of local SEO.",
   },
   {
     slug: "wordpress-malware-recovery",

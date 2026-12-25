@@ -32,7 +32,7 @@ export const caseStudyCategories: CaseStudyCategory[] = [
     title: "Local SEO case studies:",
     accent: "owning the map in your city.",
     intro:
-      "Google Business Profile work, reviews, citations and location pages that put local businesses at the top of the Map Pack and brought calls and footfall.",
+      "Google Business Profile work, reviews, citations and location pages that help local businesses get found on Google Search and Maps.",
     caseSlugs: [
       "naan-kabob",
       "roofing-contractors",
@@ -41,6 +41,7 @@ export const caseStudyCategories: CaseStudyCategory[] = [
       "the-cupule-wedding-venue",
       "healthcare-clinic-network",
       "local-seo-gmb",
+      "local-seo-calgary-drywall-contractor",
     ],
   },
   {

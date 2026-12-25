@@ -281,6 +281,8 @@ export const services: ServiceContent[] = [
       },
     ],
     related: [
+      { label: "Local SEO results for a Calgary contractor", href: "/case-studies/local-seo-calgary-drywall-contractor" },
+      { label: "Ecommerce SEO results for a UK store", href: "/case-studies/seo-albionshire" },
       { label: "Outsource SEO to India", href: "/services/outsource-seo-to-india" },
       { label: "Link building", href: "/services/link-building" },
       { label: "Content marketing", href: "/services/content-marketing" },
@@ -1176,7 +1178,7 @@ export const services: ServiceContent[] = [
     slug: "outsource-seo-to-india",
     parent: "seo",
     updated: "2026-12-25",
-    proofSlugs: ["beatroute", "london-door-company", "naan-kabob"],
+    proofSlugs: ["beatroute", "london-door-company", "seo-albionshire"],
     nav: "Outsource SEO to India",
     eyebrow: "outsource seo to india",
     title: "Outsource SEO to India",
