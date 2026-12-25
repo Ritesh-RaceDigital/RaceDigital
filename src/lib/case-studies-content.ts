@@ -32,6 +32,8 @@ import agfBeforeImg from "@/assets/cases/agf-before.webp";
 import agfAfterImg from "@/assets/cases/agf-after.webp";
 import agfRecoveryImg from "@/assets/cases/agf-recovery.webp";
 import albionshireOverviewImg from "@/assets/cases/albionshire-overview.webp";
+import albionshireSeoCoverImg from "@/assets/cases/albionshire-seo-cover.webp";
+import drywallSeoCoverImg from "@/assets/cases/drywall-seo-cover.webp";
 import albionshireSeoTrendImg from "@/assets/cases/albionshire-seo-trend.webp";
 import albionshireSeoComparisonImg from "@/assets/cases/albionshire-seo-comparison.webp";
 import drywallSeoTrendImg from "@/assets/cases/drywall-seo-trend.webp";
@@ -60,6 +62,8 @@ export type CaseStudy = {
   imageContain?: boolean;
   /** CSS object-position for the featured image crop, e.g. "75% center". */
   imageFocus?: string;
+  /** Show `results` on top of the cover photo, in place of the stat cards below it. */
+  statsOnCover?: boolean;
   /** Real screenshots (analytics, ads dashboards, Google results) shown on the detail page. */
   gallery?: { src: string; caption: string; width?: number; height?: number }[];
   client: string;
@@ -370,7 +374,8 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "seo-albionshire",
-    image: "/cases/seo-albionshire.svg",
+    image: albionshireSeoCoverImg,
+    statsOnCover: true,
     client: "Albionshire Diagnostics",
     industry: "E-commerce",
     location: "United Kingdom",
@@ -403,6 +408,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     results: [
       { value: "+41%", label: "Monthly organic clicks (3,260 to 4,590)" },
+      { value: "+12%", label: "Google impressions (237,000 to 266,000)" },
       { value: "+78%", label: "Clicks to the Volkswagen tools category (121 to 215)" },
       { value: "+247%", label: "Clicks to the DPF regeneration guide (62 to 215)" },
     ],
@@ -463,7 +469,8 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "local-seo-calgary-drywall-contractor",
-    image: "/cases/local-seo-calgary-drywall-contractor.svg",
+    image: drywallSeoCoverImg,
+    statsOnCover: true,
     client: "Drywall and insulation contractor (name withheld)",
     industry: "Home services",
     location: "Calgary, Canada",
@@ -497,6 +504,7 @@ export const caseStudies: CaseStudy[] = [
     results: [
       { value: "9x", label: "Google impressions (3,140 to 28,700 a quarter)" },
       { value: "4x", label: "Organic clicks (33 to 131 a quarter)" },
+      { value: "4x", label: "Searches including \"Calgary\" (69 to 275)" },
       { value: "60", was: "14", label: "Pages appearing on Google" },
     ],
     outcome: [

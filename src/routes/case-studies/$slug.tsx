@@ -107,43 +107,76 @@ function CaseStudyRoute() {
         aside="Numbers pulled from the client's own analytics, not ours."
       />
 
-      {/* Featured image */}
-      <div className="mx-auto max-w-[1440px] px-5 pb-4 md:px-8">
-        <img
-          src={study.image}
-          alt={`${study.client} — ${study.industry}`}
-          fetchPriority="high"
-          width={1600}
-          height={800}
-          style={study.imageFocus ? { objectPosition: study.imageFocus } : undefined}
-          className={`aspect-[16/8] w-full rounded-3xl ${study.imageContain ? "bg-black object-contain" : "object-cover"}`}
-        />
-      </div>
-
-      {/* Key stats: centred cards that share the row, whatever the count */}
-      <section className="border-b border-border bg-paper-deep">
-        <div className="mx-auto flex max-w-[1100px] flex-wrap justify-center gap-4 px-5 py-14 md:gap-6 md:px-8 md:py-16">
-          {study.results.map((r, i) => (
-            <Reveal
-              key={r.label}
-              delay={i * 70}
-              className="flex min-w-[15rem] flex-1 basis-[15rem] flex-col items-center rounded-2xl border border-border bg-background px-6 py-9 text-center shadow-[0_18px_40px_-30px_rgba(40,20,10,0.35)]"
-            >
-              <span className="block h-[3px] w-8 bg-g-blue" />
-              <p className="mt-5 font-display text-[2.6rem] font-extrabold leading-none tracking-tight text-g-blue-ink sm:text-[3.2rem]">
-                {r.value}
-              </p>
-              <p className="mt-3 text-sm font-medium text-foreground">{r.label}</p>
-              {r.was && (
-                <p className="mt-2 rounded-full bg-secondary px-3 py-1 text-xs font-medium text-muted-foreground">
-                  was {r.was}
-                </p>
-              )}
-              {r.range && <p className="mt-2 text-xs text-muted-foreground">{r.range}</p>}
-            </Reveal>
-          ))}
+      {study.statsOnCover ? (
+        /* Cover photo with the headline results on top */
+        <div className="mx-auto max-w-[1440px] px-5 pb-4 md:px-8">
+          <div className="relative isolate flex min-h-[32rem] flex-col justify-end overflow-hidden rounded-3xl bg-ink md:min-h-[34rem]">
+            <img
+              src={study.image}
+              alt={`${study.client} — ${study.industry}`}
+              fetchPriority="high"
+              width={1600}
+              height={800}
+              style={study.imageFocus ? { objectPosition: study.imageFocus } : undefined}
+              className="absolute inset-0 -z-20 size-full object-cover"
+            />
+            <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/60 via-45% to-transparent to-85%" />
+            <dl className="grid grid-cols-2 gap-x-5 gap-y-8 p-6 sm:p-8 md:p-12 lg:grid-cols-4 lg:gap-x-8">
+              {study.results.map((r) => (
+                <div key={r.label} className="flex flex-col-reverse justify-end border-t-2 border-g-blue pt-4">
+                  <dt className="mt-2 text-sm leading-snug text-white/90">
+                    {r.label}
+                    {r.was && ` (was ${r.was})`}
+                  </dt>
+                  <dd className="font-display text-[2.6rem] font-extrabold leading-none tracking-tight text-white md:text-[3.6rem]">
+                    {r.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </div>
-      </section>
+      ) : (
+        <>
+          {/* Featured image */}
+          <div className="mx-auto max-w-[1440px] px-5 pb-4 md:px-8">
+            <img
+              src={study.image}
+              alt={`${study.client} — ${study.industry}`}
+              fetchPriority="high"
+              width={1600}
+              height={800}
+              style={study.imageFocus ? { objectPosition: study.imageFocus } : undefined}
+              className={`aspect-[16/8] w-full rounded-3xl ${study.imageContain ? "bg-black object-contain" : "object-cover"}`}
+            />
+          </div>
+
+          {/* Key stats: centred cards that share the row, whatever the count */}
+          <section className="border-b border-border bg-paper-deep">
+            <div className="mx-auto flex max-w-[1100px] flex-wrap justify-center gap-4 px-5 py-14 md:gap-6 md:px-8 md:py-16">
+              {study.results.map((r, i) => (
+                <Reveal
+                  key={r.label}
+                  delay={i * 70}
+                  className="flex min-w-[15rem] flex-1 basis-[15rem] flex-col items-center rounded-2xl border border-border bg-background px-6 py-9 text-center shadow-[0_18px_40px_-30px_rgba(40,20,10,0.35)]"
+                >
+                  <span className="block h-[3px] w-8 bg-g-blue" />
+                  <p className="mt-5 font-display text-[2.6rem] font-extrabold leading-none tracking-tight text-g-blue-ink sm:text-[3.2rem]">
+                    {r.value}
+                  </p>
+                  <p className="mt-3 text-sm font-medium text-foreground">{r.label}</p>
+                  {r.was && (
+                    <p className="mt-2 rounded-full bg-secondary px-3 py-1 text-xs font-medium text-muted-foreground">
+                      was {r.was}
+                    </p>
+                  )}
+                  {r.range && <p className="mt-2 text-xs text-muted-foreground">{r.range}</p>}
+                </Reveal>
+              ))}
+            </div>
+          </section>
+        </>
+      )}
 
       {/* Snapshot */}
       {snapRows.length > 0 && (
