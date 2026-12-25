@@ -50,11 +50,7 @@ export const services: ServiceContent[] = [
     slug: "ppc",
     primary: true,
     updated: "2026-12-25",
-    proofSlugs: [
-      "google-ads-albionshire",
-      "icebeanie",
-      "google-ad-grants-american-go-foundation",
-    ],
+    proofSlugs: ["google-ads-albionshire", "icebeanie", "google-ad-grants-american-go-foundation"],
     nav: "Google Ads",
     eyebrow: "google ads & ppc management",
     title: "Google Ads management that",
@@ -137,7 +133,7 @@ export const services: ServiceContent[] = [
           },
           {
             title: "Our management fee",
-            note: "A monthly fee, separate from your ad spend. We quote it in writing after the free audit, based on the size of the account and the work it needs.",
+            note: "From £200, US$250, C$350 or A$375 a month, separate from your ad spend. We confirm the exact fee in writing after the free audit, based on the size of the account and the work it needs.",
           },
           {
             title: "Your starting budget",
@@ -157,7 +153,7 @@ export const services: ServiceContent[] = [
     faqs: [
       {
         q: "How much does Google Ads management cost?",
-        a: "You pay two things: your ad spend, which goes to Google, and a monthly management fee to us. We quote the fee after a free audit, based on account size and the work involved, so there are no surprise charges.",
+        a: "You pay two things: your ad spend, which goes to Google, and a monthly management fee to us, which starts at £200, US$250, C$350 or A$375 a month. We confirm the fee after a free audit, based on account size and the work involved, so there are no surprise charges.",
       },
       {
         q: "How quickly will I see results from Google Ads?",
@@ -300,7 +296,7 @@ export const services: ServiceContent[] = [
       },
       {
         q: "How much do your SEO services cost?",
-        a: "We quote a monthly fee after a free audit, based on the size of your site, your competition and how much content and outreach it needs.",
+        a: "SEO starts at £200, US$250, C$350 or A$375 a month. We confirm your fee after a free audit, based on the size of your site, your competition and how much content and outreach it needs.",
       },
       {
         q: "Do you guarantee first-page rankings?",
@@ -417,7 +413,10 @@ export const services: ServiceContent[] = [
       },
     ],
     related: [
-      { label: "Outsource social media to India", href: "/services/outsource-social-media-to-india" },
+      {
+        label: "Outsource social media to India",
+        href: "/services/outsource-social-media-to-india",
+      },
       { label: "Facebook & Instagram ads", href: "/services/paid-social-ads" },
       { label: "Content marketing", href: "/services/content-marketing" },
       { label: "How we test Meta creative", href: "/blog/meta-ads-creative-testing" },
@@ -430,7 +429,7 @@ export const services: ServiceContent[] = [
       },
       {
         q: "How much does social media management cost?",
-        a: "It depends on the number of platforms, posts and videos each month. We'll agree the scope with you and quote a fixed monthly fee in writing.",
+        a: "It starts at £200, US$250, C$350 or A$375 a month. The exact fee depends on the number of platforms, posts and videos. We agree the scope with you and confirm it in writing.",
       },
       {
         q: "Do you create the content or do we?",
@@ -552,7 +551,10 @@ export const services: ServiceContent[] = [
     ],
     related: [
       { label: "SEO services", href: "/services/seo" },
-      { label: "Outsource web development to India", href: "/services/outsource-web-development-to-india" },
+      {
+        label: "Outsource web development to India",
+        href: "/services/outsource-web-development-to-india",
+      },
       { label: "Google Ads management", href: "/services/ppc" },
       { label: "Landing pages that convert", href: "/blog/landing-pages-that-convert" },
       { label: "Web case studies", href: "/case-studies/category/web-design" },
@@ -561,7 +563,7 @@ export const services: ServiceContent[] = [
     faqs: [
       {
         q: "How much does a new website cost?",
-        a: "It depends on the number of pages, the design work, and features such as online payments or bookings. We agree the scope with you and quote in writing before any work begins.",
+        a: "A small website of up to five pages starts at £400, US$500, C$700 or A$750. The final price depends on the number of pages, the design work, and features such as online payments or bookings. We agree the scope with you and quote in writing before any work begins.",
       },
       {
         q: "How long does it take to build a website?",
@@ -1133,7 +1135,10 @@ export const services: ServiceContent[] = [
       { label: "Read the Albionshire case study", href: "/case-studies/google-ads-albionshire" },
       { label: "Google Ads management", href: "/services/ppc" },
       { label: "Google Ads audit checklist", href: "/blog/cut-wasted-google-ads-spend" },
-      { label: "What Google Ads management costs in the UK", href: "/blog/google-ads-management-cost-uk" },
+      {
+        label: "What Google Ads management costs in the UK",
+        href: "/blog/google-ads-management-cost-uk",
+      },
       { label: "SEO results for a London business", href: "/case-studies/london-door-company" },
     ],
     faqNote: "Quick answers for UK businesses.",
@@ -1171,20 +1176,17 @@ export const services: ServiceContent[] = [
     slug: "outsource-seo-to-india",
     parent: "seo",
     updated: "2026-12-25",
-    proofSlugs: [
-      "beatroute",
-      "london-door-company",
-      "naan-kabob"
-    ],
+    proofSlugs: ["beatroute", "london-door-company", "naan-kabob"],
     nav: "Outsource SEO to India",
     eyebrow: "outsource seo to india",
     title: "Outsource SEO to India",
     accent: "without the usual risks.",
-    intro: "You've probably had the emails promising page one for $99. This is the other version: a named team, work you can see, links from real sites and reports about enquiries, not just rankings.",
+    intro:
+      "You've probably had the emails promising page one for $99. This is the other version: a named team, work you can see, links from real sites and reports about enquiries, not just rankings.",
     bullets: [
       "You own every account, page and link",
       "No private blog networks or bulk link packages",
-      "A written plan and price before you commit"
+      "A written plan and price before you commit",
     ],
     aside: "If a provider won't show you the links, that's your answer.",
     lead: {
@@ -1192,55 +1194,55 @@ export const services: ServiceContent[] = [
       body: [
         "The common story goes like this. The price is low, the monthly report is long and nobody can say what was done. A year later the site has hundreds of links from pages nobody reads, and the enquiries haven't moved.",
         "The cause isn't where the team sits. It's buying activity instead of outcomes. So we agree the pages, the searches and the enquiries we're aiming for first, then report against those.",
-        "That's how BeatRoute, a B2B software company, grew organic traffic by 266% and demo bookings by 367%, and how The London Door Company reversed a decline and grew organic traffic by 70% in three months."
-      ]
+        "That's how BeatRoute, a B2B software company, grew organic traffic by 266% and demo bookings by 367%, and how The London Door Company reversed a decline and grew organic traffic by 70% in three months.",
+      ],
     },
     offeringsHeading: "What you can hand over",
     offeringsAside: "Give us the work. Keep the decisions.",
     offerings: [
       {
         title: "Technical SEO",
-        note: "Crawling, indexing, speed, redirects and structured data, fixed by us or written up for your developer."
+        note: "Crawling, indexing, speed, redirects and structured data, fixed by us or written up for your developer.",
       },
       {
         title: "Keyword and page planning",
-        note: "One clear target for each page, based on what your customers search for in your country."
+        note: "One clear target for each page, based on what your customers search for in your country.",
       },
       {
         title: "On-page work and content",
-        note: "Service pages, guides and product copy in UK, US, Canadian or Australian English. You approve them before they go live."
+        note: "Service pages, guides and product copy in UK, US, Canadian or Australian English. You approve them before they go live.",
       },
       {
         title: "Link building",
-        note: "Manual outreach to relevant sites. You see every link, every month."
+        note: "Manual outreach to relevant sites. You see every link, every month.",
       },
       {
         title: "Local SEO",
-        note: "Google Business Profile, citations and location pages for the areas you serve."
+        note: "Google Business Profile, citations and location pages for the areas you serve.",
       },
       {
         title: "Reporting",
-        note: "Rankings, traffic, enquiries and the work completed, with next month's plan."
-      }
+        note: "Rankings, traffic, enquiries and the work completed, with next month's plan.",
+      },
     ],
     reasonsHeading: "Why hand it to us",
     reasons: [
       {
         title: "Results with numbers",
-        note: "Our case studies show the starting point, the timescale and the result."
+        note: "Our case studies show the starting point, the timescale and the result.",
       },
       {
         title: "A small team you'll know",
-        note: "You deal with the people doing the work, not a rotating account manager."
+        note: "You deal with the people doing the work, not a rotating account manager.",
       },
       {
         title: "Google's rules, in writing",
-        note: "No bought links, no private networks and no copied content."
+        note: "No bought links, no private networks and no copied content.",
       },
       {
         title: "AI search included",
-        note: "We check whether ChatGPT and Google's AI answers mention you, and work on the gaps."
-      }
+        note: "We check whether ChatGPT and Google's AI answers mention you, and work on the gaps.",
+      },
     ],
     details: [
       {
@@ -1248,44 +1250,24 @@ export const services: ServiceContent[] = [
         heading: "What to outsource, and what to keep",
         items: [],
         table: {
-          head: [
-            "Task",
-            "Who should do it",
-            "Why"
-          ],
+          head: ["Task", "Who should do it", "Why"],
           rows: [
             [
               "Technical fixes and audits",
               "Us",
-              "Specialist work that doesn't need local knowledge"
+              "Specialist work that doesn't need local knowledge",
             ],
-            [
-              "Keyword research",
-              "Us, checked by you",
-              "You know which enquiries are worth having"
-            ],
+            ["Keyword research", "Us, checked by you", "You know which enquiries are worth having"],
             [
               "Writing and page updates",
               "Us, approved by you",
-              "You check the facts, tone and local detail"
+              "You check the facts, tone and local detail",
             ],
-            [
-              "Link outreach",
-              "Us, visible to you",
-              "You should be able to veto any site"
-            ],
-            [
-              "Offers, pricing and brand",
-              "You",
-              "Nobody outside should decide these"
-            ],
-            [
-              "Account and domain ownership",
-              "You",
-              "Always. Add us as users"
-            ]
-          ]
-        }
+            ["Link outreach", "Us, visible to you", "You should be able to veto any site"],
+            ["Offers, pricing and brand", "You", "Nobody outside should decide these"],
+            ["Account and domain ownership", "You", "Always. Add us as users"],
+          ],
+        },
       },
       {
         eyebrow: "Your first 90 days",
@@ -1293,143 +1275,143 @@ export const services: ServiceContent[] = [
         items: [
           {
             title: "Week 1",
-            note: "You add us to Search Console and Analytics as users. We audit the site and agree the target searches."
+            note: "You add us to Search Console and Analytics as users. We audit the site and agree the target searches.",
           },
           {
             title: "Weeks 2 to 4",
-            note: "We fix what blocks Google, and improve pages that already get impressions."
+            note: "We fix what blocks Google, and improve pages that already get impressions.",
           },
           {
             title: "Months 2 and 3",
-            note: "New pages, internal links and the first outreach. You get a report and a plan each month."
-          }
-        ]
+            note: "New pages, internal links and the first outreach. You get a report and a plan each month.",
+          },
+        ],
       },
       {
         eyebrow: "Working hours",
         heading: "How our hours fit yours",
-        intro: "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
+        intro:
+          "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
         table: {
-          head: [
-            "You're in",
-            "Our office hours in your time",
-            "What that means"
-          ],
+          head: ["You're in", "Our office hours in your time", "What that means"],
           rows: [
             [
               "London",
               "4:30am to 1:30pm (5:30am to 2:30pm in summer)",
-              "We're online for your whole morning"
+              "We're online for your whole morning",
             ],
-            [
-              "Perth",
-              "12:30pm to 9:30pm",
-              "We're online for your whole afternoon"
-            ],
+            ["Perth", "12:30pm to 9:30pm", "We're online for your whole afternoon"],
             [
               "Sydney or Melbourne",
               "2:30pm to 11:30pm (3:30pm to 12:30am in summer)",
-              "Calls in your mid to late afternoon"
+              "Calls in your mid to late afternoon",
             ],
             [
               "New York or Toronto",
               "11:30pm to 8:30am (12:30am to 9:30am in summer)",
-              "Work is done overnight. Calls are booked for your morning"
+              "Work is done overnight. Calls are booked for your morning",
             ],
             [
               "Los Angeles or Vancouver",
               "8:30pm to 5:30am (9:30pm to 6:30am in summer)",
-              "Work is done overnight. Calls are booked in advance"
-            ]
-          ]
+              "Work is done overnight. Calls are booked in advance",
+            ],
+          ],
         },
-        items: []
+        items: [],
       },
       {
         eyebrow: "What it costs",
         heading: "SEO outsourcing prices, honestly",
+        table: {
+          head: ["Your country", "SEO starts at"],
+          rows: [
+            ["UK", "£200 a month"],
+            ["US", "US$250 a month"],
+            ["Canada", "C$350 a month"],
+            ["Australia", "A$375 a month"],
+          ],
+        },
         items: [
           {
             title: "What others charge",
-            note: "In December 2026, Indian agencies that publish prices started at about US$250 to US$500 a month for small sites."
+            note: "In December 2026, published starting prices from Indian agencies ran from about US$200 to US$500 a month.",
           },
           {
             title: "What moves the price",
-            note: "How many pages need work, how much content you need, and how strong your competitors are."
+            note: "How many pages need work, how much content you need, and how strong your competitors are.",
           },
           {
             title: "How we quote",
-            note: "A free audit first, then a fixed monthly fee in writing. Links and content are itemised, so you can see what you're paying for."
-          }
-        ]
-      }
+            note: "A free audit first, then a fixed monthly fee in writing. Links and content are itemised, so you can see what you're paying for.",
+          },
+        ],
+      },
     ],
     related: [
       {
         label: "SEO services for small businesses",
-        href: "/services/seo"
+        href: "/services/seo",
       },
       {
         label: "Outsource digital marketing to India: the full guide",
-        href: "/services/outsource-digital-marketing-to-india"
+        href: "/services/outsource-digital-marketing-to-india",
       },
       {
         label: "Outsource Google Ads to India",
-        href: "/services/outsource-google-ads-to-india"
+        href: "/services/outsource-google-ads-to-india",
       },
       {
         label: "SEO case studies",
-        href: "/case-studies/category/seo"
-      }
+        href: "/case-studies/category/seo",
+      },
     ],
     faqNote: "The questions careful buyers ask.",
     faqs: [
       {
         q: "Is it safe to outsource SEO to India?",
-        a: "Yes, if you keep control. Own your domain, website, Search Console and Analytics, and add the agency as a user. Ask to see every link they build. Those two habits prevent most of the horror stories."
+        a: "Yes, if you keep control. Own your domain, website, Search Console and Analytics, and add the agency as a user. Ask to see every link they build. Those two habits prevent most of the horror stories.",
       },
       {
         q: "How much does it cost to outsource SEO to India?",
-        a: "Published prices for small sites started at about US$250 to US$500 a month when we checked in December 2026. Very cheap packages often rely on automated links, which can harm your site. We quote after a free audit."
+        a: "Ours starts at £200, US$250, C$350 or A$375 a month. Other Indian agencies published starting prices of US$200 to US$500 when we checked in December 2026. Be careful with packages that promise hundreds of links, because those can harm your site.",
       },
       {
         q: "How do I check an Indian SEO agency before hiring?",
-        a: "Ask for a case study with dates, a sample report, a list of recent links and the name of the person doing the work. Then read independent reviews on sites such as Clutch."
+        a: "Ask for a case study with dates, a sample report, a list of recent links and the name of the person doing the work. Then read independent reviews on sites such as Clutch.",
       },
       {
         q: "Will you sign an NDA?",
-        a: "Yes. Send us yours, or ask for ours, before you share any access."
+        a: "Yes. Send us yours, or ask for ours, before you share any access.",
       },
       {
         q: "Who writes the content?",
-        a: "Our team writes it, and you approve it before it's published. We follow the spelling and style of your country."
+        a: "Our team writes it, and you approve it before it's published. We follow the spelling and style of your country.",
       },
       {
         q: "Do you guarantee rankings?",
-        a: "No. Google says nobody can guarantee a number one position. We commit to the work, the reporting and a clear plan."
-      }
+        a: "No. Google says nobody can guarantee a number one position. We commit to the work, the reporting and a clear plan.",
+      },
     ],
     metaTitle: "Outsource SEO to India Without the Risks | Race Digital",
-    metaDescription: "Outsource SEO to India with a named team, visible links and accounts you own. See what to keep in-house, how the hours work and what it costs. Free audit."
+    metaDescription:
+      "Outsource SEO to India with a named team, visible links and accounts you own. From £200 or US$250 a month. See the hours, prices and process.",
   },
   {
     slug: "outsource-google-ads-to-india",
     parent: "ppc",
     updated: "2026-12-25",
-    proofSlugs: [
-      "google-ads-albionshire",
-      "icebeanie",
-      "google-ad-grants-american-go-foundation"
-    ],
+    proofSlugs: ["google-ads-albionshire", "icebeanie", "google-ad-grants-american-go-foundation"],
     nav: "Outsource Google Ads to India",
     eyebrow: "outsource google ads & ppc to india",
     title: "Outsource Google Ads",
     accent: "to a team in India.",
-    intro: "Hand over the weekly work on your Google Ads and keep the account, the data and the final say. Management for UK businesses starts at £200 a month, plus your ad spend.",
+    intro:
+      "Hand over the weekly work on your Google Ads and keep the account, the data and the final say. Management starts at £200 or US$250 a month, plus your ad spend.",
     bullets: [
       "You keep admin access and pay Google directly",
       "Search terms and bids reviewed every week",
-      "Free account audit before you commit"
+      "Free account audit before you commit",
     ],
     aside: "The account stays yours. So does the history.",
     lead: {
@@ -1437,55 +1419,55 @@ export const services: ServiceContent[] = [
       body: [
         "Google Ads is a good job to outsource. It needs steady weekly attention, the results are measurable, and everything happens inside an account you own and can check at any time.",
         "It pays off when your offer already sells but nobody has time to run the account properly. The usual signs are campaigns untouched for months, search terms nobody reads and conversions that don't match your sales.",
-        "Albionshire Diagnostics, a UK retailer, came to us like that. Between 1 September and 15 December 2026, £1,939 of spend produced £29,218 of conversion value. Return on ad spend went from 293% to 1,507%."
-      ]
+        "Albionshire Diagnostics, a UK retailer, came to us like that. Between 1 September and 15 December 2026, £1,939 of spend produced £29,218 of conversion value. Return on ad spend went from 293% to 1,507%.",
+      ],
     },
     offeringsHeading: "What you can hand over",
     offeringsAside: "The weekly work most accounts never get.",
     offerings: [
       {
         title: "Account audit and clean-up",
-        note: "Tracking, wasted spend, match types and structure, checked and fixed first."
+        note: "Tracking, wasted spend, match types and structure, checked and fixed first.",
       },
       {
         title: "Search campaigns",
-        note: "Keywords, ads and negatives built around people who are ready to buy or enquire."
+        note: "Keywords, ads and negatives built around people who are ready to buy or enquire.",
       },
       {
         title: "Shopping and Performance Max",
-        note: "Feed fixes and product groups built around your best sellers."
+        note: "Feed fixes and product groups built around your best sellers.",
       },
       {
         title: "Conversion tracking",
-        note: "Calls, forms and sales in GA4 and Google Ads, tested before we scale."
+        note: "Calls, forms and sales in GA4 and Google Ads, tested before we scale.",
       },
       {
         title: "Landing pages",
-        note: "Written and built to match the ad, in your country's English."
+        note: "Written and built to match the ad, in your country's English.",
       },
       {
         title: "Google Ad Grants",
-        note: "For nonprofits: suspension recovery, rebuilds and monthly management."
-      }
+        note: "For nonprofits: suspension recovery, rebuilds and monthly management.",
+      },
     ],
     reasonsHeading: "Why hand it to us",
     reasons: [
       {
         title: "Proof with dates and spend",
-        note: "Read the full numbers behind our Google Ads case studies, including the account screenshots."
+        note: "Read the full numbers behind our Google Ads case studies, including the account screenshots.",
       },
       {
         title: "Small budgets welcome",
-        note: "Albionshire spent £1,939 over three and a half months."
+        note: "Albionshire spent £1,939 over three and a half months.",
       },
       {
         title: "Direct access",
-        note: "You talk to the person in the account."
+        note: "You talk to the person in the account.",
       },
       {
         title: "Easy to check",
-        note: "Google records every change. Open the change history any time to see our work."
-      }
+        note: "Google records every change. Open the change history any time to see our work.",
+      },
     ],
     details: [
       {
@@ -1493,44 +1475,20 @@ export const services: ServiceContent[] = [
         heading: "What you keep, and what we do",
         items: [],
         table: {
-          head: [
-            "",
-            "You",
-            "Us"
-          ],
+          head: ["", "You", "Us"],
           rows: [
-            [
-              "Google Ads account",
-              "Owner and admin",
-              "Access as a manager, removable at any time"
-            ],
-            [
-              "Ad spend",
-              "You pay Google directly",
-              "We never handle it"
-            ],
-            [
-              "Budget",
-              "You set the limit",
-              "We advise, and stay within it"
-            ],
-            [
-              "Ads and landing pages",
-              "You approve the messaging",
-              "We write, build and test"
-            ],
+            ["Google Ads account", "Owner and admin", "Access as a manager, removable at any time"],
+            ["Ad spend", "You pay Google directly", "We never handle it"],
+            ["Budget", "You set the limit", "We advise, and stay within it"],
+            ["Ads and landing pages", "You approve the messaging", "We write, build and test"],
             [
               "Search terms, bids and negatives",
               "See everything in change history",
-              "We do the work every week"
+              "We do the work every week",
             ],
-            [
-              "Reporting",
-              "One clear report a month",
-              "We write it, with the next month's plan"
-            ]
-          ]
-        }
+            ["Reporting", "One clear report a month", "We write it, with the next month's plan"],
+          ],
+        },
       },
       {
         eyebrow: "Your first month",
@@ -1538,145 +1496,147 @@ export const services: ServiceContent[] = [
         items: [
           {
             title: "Days 1 to 5",
-            note: "You grant access. We check tracking and list the biggest leaks."
+            note: "You grant access. We check tracking and list the biggest leaks.",
           },
           {
             title: "Weeks 1 and 2",
-            note: "We fix tracking, pause what isn't earning and rebuild the core campaigns."
+            note: "We fix tracking, pause what isn't earning and rebuild the core campaigns.",
           },
           {
             title: "Weeks 3 and 4",
-            note: "Weekly search term and bid reviews, then your first report and next month's plan."
-          }
-        ]
+            note: "Weekly search term and bid reviews, then your first report and next month's plan.",
+          },
+        ],
       },
       {
         eyebrow: "Working hours",
         heading: "How our hours fit yours",
-        intro: "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
+        intro:
+          "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
         table: {
-          head: [
-            "You're in",
-            "Our office hours in your time",
-            "What that means"
-          ],
+          head: ["You're in", "Our office hours in your time", "What that means"],
           rows: [
             [
               "London",
               "4:30am to 1:30pm (5:30am to 2:30pm in summer)",
-              "We're online for your whole morning"
+              "We're online for your whole morning",
             ],
-            [
-              "Perth",
-              "12:30pm to 9:30pm",
-              "We're online for your whole afternoon"
-            ],
+            ["Perth", "12:30pm to 9:30pm", "We're online for your whole afternoon"],
             [
               "Sydney or Melbourne",
               "2:30pm to 11:30pm (3:30pm to 12:30am in summer)",
-              "Calls in your mid to late afternoon"
+              "Calls in your mid to late afternoon",
             ],
             [
               "New York or Toronto",
               "11:30pm to 8:30am (12:30am to 9:30am in summer)",
-              "Work is done overnight. Calls are booked for your morning"
+              "Work is done overnight. Calls are booked for your morning",
             ],
             [
               "Los Angeles or Vancouver",
               "8:30pm to 5:30am (9:30pm to 6:30am in summer)",
-              "Work is done overnight. Calls are booked in advance"
-            ]
-          ]
+              "Work is done overnight. Calls are booked in advance",
+            ],
+          ],
         },
-        items: []
+        items: [],
       },
       {
         eyebrow: "What it costs",
         heading: "Outsourced PPC pricing",
+        table: {
+          head: ["Your country", "Google Ads management starts at"],
+          rows: [
+            ["UK", "£200 a month"],
+            ["US", "US$250 a month"],
+            ["Canada", "C$350 a month"],
+            ["Australia", "A$375 a month"],
+          ],
+        },
         items: [
           {
             title: "Our fee",
-            note: "From £200 a month for UK businesses. For the US, Canada and Australia we quote in writing after the free audit."
+            note: "The prices above are for small accounts. We confirm your exact fee in writing after the free audit.",
           },
           {
             title: "Your ad spend",
-            note: "Paid straight to Google from your own card. We don't add a mark-up."
+            note: "Paid straight to Google from your own card. We don't add a mark-up.",
           },
           {
             title: "What others charge",
-            note: "In December 2026, the lowest published price we found from an Indian provider was US$249 a month for one platform."
-          }
-        ]
-      }
+            note: "In December 2026, the lowest published price we found from an Indian provider was US$249 a month for one platform.",
+          },
+        ],
+      },
     ],
     related: [
       {
         label: "Google Ads management",
-        href: "/services/ppc"
+        href: "/services/ppc",
       },
       {
         label: "Google Ads for UK businesses",
-        href: "/services/google-ads-uk"
+        href: "/services/google-ads-uk",
       },
       {
         label: "What Google Ads management costs in the UK",
-        href: "/blog/google-ads-management-cost-uk"
+        href: "/blog/google-ads-management-cost-uk",
       },
       {
         label: "Audit your own account in 10 steps",
-        href: "/blog/cut-wasted-google-ads-spend"
+        href: "/blog/cut-wasted-google-ads-spend",
       },
       {
         label: "Outsource digital marketing to India: the full guide",
-        href: "/services/outsource-digital-marketing-to-india"
-      }
+        href: "/services/outsource-digital-marketing-to-india",
+      },
     ],
     faqNote: "The questions careful buyers ask.",
     faqs: [
       {
         q: "Can I outsource Google Ads to India safely?",
-        a: "Yes. Keep the account in your name, stay the admin and pay Google directly. Then an agency can never lock you out or hide what was spent."
+        a: "Yes. Keep the account in your name, stay the admin and pay Google directly. Then an agency can never lock you out or hide what was spent.",
       },
       {
         q: "How much does it cost to outsource Google Ads management to India?",
-        a: "Our management starts at £200 a month for UK businesses, plus ad spend. For other countries we quote after a free audit."
+        a: "Our management starts at £200, US$250, C$350 or A$375 a month, plus ad spend. We confirm the exact fee after a free audit.",
       },
       {
         q: "Will your team understand my market?",
-        a: "We start from your real search terms, not guesses. You approve the ad copy, so local wording is checked by someone who lives there."
+        a: "We start from your real search terms, not guesses. You approve the ad copy, so local wording is checked by someone who lives there.",
       },
       {
         q: "What if I already have an agency?",
-        a: "We can audit the account first and tell you honestly whether it's being run well. If it is, stay where you are."
+        a: "We can audit the account first and tell you honestly whether it's being run well. If it is, stay where you are.",
       },
       {
         q: "Do you do white label PPC for agencies?",
-        a: "Talk to us about it. We can work under your brand and sign your NDA before we see any client accounts."
+        a: "Yes. We work under your brand and sign your NDA before we see any client accounts.",
       },
       {
         q: "How do I stop?",
-        a: "Remove our access to the account. You keep the campaigns, the data and the history."
-      }
+        a: "Remove our access to the account. You keep the campaigns, the data and the history.",
+      },
     ],
     metaTitle: "Outsource Google Ads & PPC to India | Race Digital",
-    metaDescription: "Outsource Google Ads management to India from £200 a month. You keep the account and pay Google directly. See our results, hours and pricing. Free audit."
+    metaDescription:
+      "Outsource Google Ads to India from £200 or US$250 a month. You keep the account and pay Google directly. See our results, hours and prices. Free audit.",
   },
   {
     slug: "outsource-social-media-to-india",
     parent: "social-media",
     updated: "2026-12-25",
-    proofSlugs: [
-      "warranty67"
-    ],
+    proofSlugs: ["warranty67"],
     nav: "Outsource Social Media to India",
     eyebrow: "outsource social media management to india",
     title: "Outsource social media",
     accent: "management to India.",
-    intro: "We plan, design, write, edit and schedule your social media. You approve the calendar and get your evenings back.",
+    intro:
+      "We plan, design, write, edit and schedule your social media. You approve the calendar and get your evenings back.",
     bullets: [
       "You approve every post before it goes live",
       "Designer, writer and video editor in one team",
-      "Your accounts and logins stay yours"
+      "Your accounts and logins stay yours",
     ],
     aside: "Local knowledge from you. The hours from us.",
     lead: {
@@ -1684,55 +1644,55 @@ export const services: ServiceContent[] = [
       body: [
         "Social media goes wrong offshore when the agency has to guess: stock photos, the wrong season and captions no local customer would write. A team thousands of miles away can't take a photo of your shop.",
         "So we split the job. You send raw photos, short clips and what's happening this month. We turn them into a full calendar of posts and reels in your brand style, then schedule them for your time zone.",
-        "It takes you minutes instead of hours, and the content still looks and sounds like your business."
-      ]
+        "It takes you minutes instead of hours, and the content still looks and sounds like your business.",
+      ],
     },
     offeringsHeading: "What you can hand over",
     offeringsAside: "The making, the posting and the watching.",
     offerings: [
       {
         title: "Monthly calendar",
-        note: "Built around your offers, local holidays and the questions customers ask."
+        note: "Built around your offers, local holidays and the questions customers ask.",
       },
       {
         title: "Design",
-        note: "Posts, carousels and stories in your brand colours and style."
+        note: "Posts, carousels and stories in your brand colours and style.",
       },
       {
         title: "Reels and short video",
-        note: "You film on your phone. We cut, caption and finish it."
+        note: "You film on your phone. We cut, caption and finish it.",
       },
       {
         title: "Captions",
-        note: "Written in your country's English and your tone of voice."
+        note: "Written in your country's English and your tone of voice.",
       },
       {
         title: "Scheduling",
-        note: "Published at times that suit your customers, not ours."
+        note: "Published at times that suit your customers, not ours.",
       },
       {
         title: "Comments and messages",
-        note: "Routine replies handled, sales enquiries passed to you."
-      }
+        note: "Routine replies handled, sales enquiries passed to you.",
+      },
     ],
     reasonsHeading: "Why hand it to us",
     reasons: [
       {
         title: "Made by specialists",
-        note: "A writer, a designer and a video editor work on your content together."
+        note: "A writer, a designer and a video editor work on your content together.",
       },
       {
         title: "Nothing goes live unseen",
-        note: "You approve the calendar first, every month."
+        note: "You approve the calendar first, every month.",
       },
       {
         title: "Honest about leads",
-        note: "Organic posts build trust slowly. If you need enquiries now, we'll suggest ads."
+        note: "Organic posts build trust slowly. If you need enquiries now, we'll suggest ads.",
       },
       {
         title: "Ads from the same team",
-        note: "For Warranty67, a US company, our Facebook and Instagram ads brought in 2,090 leads at $2.65 each."
-      }
+        note: "For Warranty67, a US company, our Facebook and Instagram ads brought in 2,090 leads at $2.65 each.",
+      },
     ],
     details: [
       {
@@ -1740,29 +1700,17 @@ export const services: ServiceContent[] = [
         heading: "Who does what each month",
         items: [],
         table: {
-          head: [
-            "You",
-            "Us"
-          ],
+          head: ["You", "Us"],
           rows: [
-            [
-              "Send photos, clips and news from the business",
-              "Plan the calendar around them"
-            ],
-            [
-              "Approve or change the calendar",
-              "Design, write and edit every post"
-            ],
+            ["Send photos, clips and news from the business", "Plan the calendar around them"],
+            ["Approve or change the calendar", "Design, write and edit every post"],
             [
               "Answer questions only you can answer",
-              "Schedule posts and reply to routine comments"
+              "Schedule posts and reply to routine comments",
             ],
-            [
-              "Follow up sales enquiries",
-              "Pass them on and report what worked"
-            ]
-          ]
-        }
+            ["Follow up sales enquiries", "Pass them on and report what worked"],
+          ],
+        },
       },
       {
         eyebrow: "Your first month",
@@ -1770,192 +1718,192 @@ export const services: ServiceContent[] = [
         items: [
           {
             title: "Week 1",
-            note: "A call about your business, customers and style. We agree the platforms and the number of posts."
+            note: "A call about your business, customers and style. We agree the platforms and the number of posts.",
           },
           {
             title: "Week 2",
-            note: "You get the first calendar with finished designs. You comment and we adjust."
+            note: "You get the first calendar with finished designs. You comment and we adjust.",
           },
           {
             title: "Weeks 3 and 4",
-            note: "Posts go live. We track what works and plan the next month."
-          }
-        ]
+            note: "Posts go live. We track what works and plan the next month.",
+          },
+        ],
       },
       {
         eyebrow: "Working hours",
         heading: "How our hours fit yours",
-        intro: "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
+        intro:
+          "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
         table: {
-          head: [
-            "You're in",
-            "Our office hours in your time",
-            "What that means"
-          ],
+          head: ["You're in", "Our office hours in your time", "What that means"],
           rows: [
             [
               "London",
               "4:30am to 1:30pm (5:30am to 2:30pm in summer)",
-              "We're online for your whole morning"
+              "We're online for your whole morning",
             ],
-            [
-              "Perth",
-              "12:30pm to 9:30pm",
-              "We're online for your whole afternoon"
-            ],
+            ["Perth", "12:30pm to 9:30pm", "We're online for your whole afternoon"],
             [
               "Sydney or Melbourne",
               "2:30pm to 11:30pm (3:30pm to 12:30am in summer)",
-              "Calls in your mid to late afternoon"
+              "Calls in your mid to late afternoon",
             ],
             [
               "New York or Toronto",
               "11:30pm to 8:30am (12:30am to 9:30am in summer)",
-              "Work is done overnight. Calls are booked for your morning"
+              "Work is done overnight. Calls are booked for your morning",
             ],
             [
               "Los Angeles or Vancouver",
               "8:30pm to 5:30am (9:30pm to 6:30am in summer)",
-              "Work is done overnight. Calls are booked in advance"
-            ]
-          ]
+              "Work is done overnight. Calls are booked in advance",
+            ],
+          ],
         },
-        items: []
+        items: [],
       },
       {
         eyebrow: "What it costs",
         heading: "Social media outsourcing prices",
+        table: {
+          head: ["Your country", "Social media management starts at"],
+          rows: [
+            ["UK", "£200 a month"],
+            ["US", "US$250 a month"],
+            ["Canada", "C$350 a month"],
+            ["Australia", "A$375 a month"],
+          ],
+        },
         items: [
           {
             title: "What moves the price",
-            note: "The number of platforms, posts and videos each month."
+            note: "The number of platforms, posts and videos each month.",
           },
           {
             title: "How we quote",
-            note: "We agree the scope with you, then give you a fixed monthly fee in writing."
+            note: "We agree the scope with you, then give you a fixed monthly fee in writing.",
           },
           {
             title: "Ad spend is separate",
-            note: "If you run ads as well, you pay Meta or LinkedIn directly."
-          }
-        ]
-      }
+            note: "If you run ads as well, you pay Meta or LinkedIn directly.",
+          },
+        ],
+      },
     ],
     related: [
       {
         label: "Social media management",
-        href: "/services/social-media"
+        href: "/services/social-media",
       },
       {
         label: "Facebook and Instagram ads",
-        href: "/services/paid-social-ads"
+        href: "/services/paid-social-ads",
       },
       {
         label: "Outsource digital marketing to India: the full guide",
-        href: "/services/outsource-digital-marketing-to-india"
-      }
+        href: "/services/outsource-digital-marketing-to-india",
+      },
     ],
     faqNote: "The questions careful buyers ask.",
     faqs: [
       {
         q: "Can an Indian team write for my local audience?",
-        a: "Yes, with your input. We follow your country's spelling and holidays, and you approve every caption, so nothing odd slips through."
+        a: "Yes, with your input. We follow your country's spelling and holidays, and you approve every caption, so nothing odd slips through.",
       },
       {
         q: "Is it safe to give you access to our accounts?",
-        a: "Use Meta Business Suite or LinkedIn page roles to add us as users. You never share a password, and you can remove us at any time."
+        a: "Use Meta Business Suite or LinkedIn page roles to add us as users. You never share a password, and you can remove us at any time.",
       },
       {
         q: "What do you need from us each month?",
-        a: "Photos, short phone videos and a few notes on offers or news. We'll send you a simple list."
+        a: "Photos, short phone videos and a few notes on offers or news. We'll send you a simple list.",
       },
       {
         q: "How much does it cost?",
-        a: "It depends on platforms, posts and video. We quote a fixed monthly fee after a short call."
+        a: "It starts at £200, US$250, C$350 or A$375 a month. The exact fee depends on platforms, posts and video, and we confirm it in writing after a short call.",
       },
       {
         q: "Which platforms do you manage?",
-        a: "Mainly Instagram, Facebook and LinkedIn, plus short video for TikTok and YouTube."
-      }
+        a: "Mainly Instagram, Facebook and LinkedIn, plus short video for TikTok and YouTube.",
+      },
     ],
     metaTitle: "Outsource Social Media Management to India | Race Digital",
-    metaDescription: "Outsource social media management to India. You send photos and approve the calendar. We design, write, edit and schedule. See how it works and get a quote.",
-    proofHeading: "What our paid social team has done."
+    metaDescription:
+      "Outsource social media management to India. You send photos and approve the calendar. We do the rest. From £200 or US$250 a month.",
+    proofHeading: "What our paid social team has done.",
   },
   {
     slug: "outsource-web-development-to-india",
     parent: "web-design",
     updated: "2026-12-25",
-    proofSlugs: [
-      "icebeanie",
-      "wordpress-malware-recovery",
-      "naan-kabob"
-    ],
+    proofSlugs: ["icebeanie", "wordpress-malware-recovery", "naan-kabob"],
     nav: "Outsource Web Development to India",
     eyebrow: "outsource web development to india",
     title: "Outsource web development",
     accent: "to India, with a clear scope.",
-    intro: "Business websites, online stores and landing pages, designed and built by a small team in India. Scope and price agreed in writing, and everything in your name from day one.",
+    intro:
+      "Business websites, online stores and landing pages, designed and built by a small team in India. Scope and price agreed in writing, and everything in your name from day one.",
     bullets: [
       "Fixed scope and price before work begins",
       "See the build on a private link as it happens",
-      "You own the domain, code and content"
+      "You own the domain, code and content",
     ],
     aside: "Most bad builds start with a vague brief, not a bad developer.",
     lead: {
       heading: "Why outsourced websites go wrong",
       body: [
-        "It's rarely the code. The scope was three lines in an email, nobody agreed what \"finished\" meant, and the client first saw the site a week before launch. Then every change became an argument.",
+        'It\'s rarely the code. The scope was three lines in an email, nobody agreed what "finished" meant, and the client first saw the site a week before launch. Then every change became an argument.',
         "We work the other way round. Before we start, you get a written list of pages, features, dates and costs. You see designs before we build, and the working site on a private link as it takes shape.",
-        "We also run SEO and Google Ads, so the site is planned to be found and to turn visitors into enquiries. It isn't an afterthought."
-      ]
+        "We also run SEO and Google Ads, so the site is planned to be found and to turn visitors into enquiries. It isn't an afterthought.",
+      ],
     },
     offeringsHeading: "What you can hand over",
     offeringsAside: "From a landing page to a full online store.",
     offerings: [
       {
         title: "Business websites",
-        note: "A clear page for each service, written to bring in enquiries."
+        note: "A clear page for each service, written to bring in enquiries.",
       },
       {
         title: "WordPress",
-        note: "New builds, rebuilds and fixes on a site your team can edit."
+        note: "New builds, rebuilds and fixes on a site your team can edit.",
       },
       {
         title: "Shopify and ecommerce",
-        note: "Product pages, collections, checkout and tracking for Shopping ads."
+        note: "Product pages, collections, checkout and tracking for Shopping ads.",
       },
       {
         title: "Redesigns",
-        note: "A better site with redirects in place, so you protect the rankings you have."
+        note: "A better site with redirects in place, so you protect the rankings you have.",
       },
       {
         title: "Landing pages",
-        note: "Pages for Google and Meta ads, built to match the campaign."
+        note: "Pages for Google and Meta ads, built to match the campaign.",
       },
       {
         title: "Repairs and security",
-        note: "Hacked, slow or broken sites cleaned up and hardened."
-      }
+        note: "Hacked, slow or broken sites cleaned up and hardened.",
+      },
     ],
     reasonsHeading: "Why hand it to us",
     reasons: [
       {
         title: "Sites you can visit",
-        note: "See websites we've built for businesses in the UK, US and Canada."
+        note: "See websites we've built for businesses in the UK, US and Canada.",
       },
       {
         title: "Designer and developer together",
-        note: "You talk to both of them, not a sales layer."
+        note: "You talk to both of them, not a sales layer.",
       },
       {
         title: "SEO built in",
-        note: "Structure, speed and redirects are planned before the first page is built."
+        note: "Structure, speed and redirects are planned before the first page is built.",
       },
       {
         title: "Here after launch",
-        note: "Fixes, new pages and updates once the site is live."
-      }
+        note: "Fixes, new pages and updates once the site is live.",
+      },
     ],
     details: [
       {
@@ -1964,181 +1912,166 @@ export const services: ServiceContent[] = [
         items: [
           {
             title: "1. Scope",
-            note: "A call, then a written list of pages, features, dates and price."
+            note: "A call, then a written list of pages, features, dates and price.",
           },
           {
             title: "2. Contract and NDA",
-            note: "Signed before we get access. It says you own the finished work."
+            note: "Signed before we get access. It says you own the finished work.",
           },
           {
             title: "3. Design and build",
-            note: "You approve the design, then watch the build on a private link."
+            note: "You approve the design, then watch the build on a private link.",
           },
           {
             title: "4. Launch",
-            note: "We test forms, speed, mobile and tracking, set up redirects and hand over the keys."
-          }
-        ]
+            note: "We test forms, speed, mobile and tracking, set up redirects and hand over the keys.",
+          },
+        ],
       },
       {
         eyebrow: "Protect yourself",
         heading: "Five things to insist on, with any agency",
         items: [],
         table: {
-          head: [
-            "Insist on",
-            "Because"
-          ],
+          head: ["Insist on", "Because"],
           rows: [
-            [
-              "The domain and hosting in your name",
-              "If you fall out, you keep the website"
-            ],
-            [
-              "A written scope",
-              "It settles what's included and what's extra"
-            ],
-            [
-              "Payment by milestone",
-              "You pay for finished stages, not promises"
-            ],
+            ["The domain and hosting in your name", "If you fall out, you keep the website"],
+            ["A written scope", "It settles what's included and what's extra"],
+            ["Payment by milestone", "You pay for finished stages, not promises"],
             [
               "Ownership written into the contract",
-              "Paying for work doesn't always transfer the rights to it"
+              "Paying for work doesn't always transfer the rights to it",
             ],
-            [
-              "Admin access and a full backup at the end",
-              "You can move to anyone, at any time"
-            ]
-          ]
-        }
+            ["Admin access and a full backup at the end", "You can move to anyone, at any time"],
+          ],
+        },
       },
       {
         eyebrow: "Working hours",
         heading: "How our hours fit yours",
-        intro: "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
+        intro:
+          "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
         table: {
-          head: [
-            "You're in",
-            "Our office hours in your time",
-            "What that means"
-          ],
+          head: ["You're in", "Our office hours in your time", "What that means"],
           rows: [
             [
               "London",
               "4:30am to 1:30pm (5:30am to 2:30pm in summer)",
-              "We're online for your whole morning"
+              "We're online for your whole morning",
             ],
-            [
-              "Perth",
-              "12:30pm to 9:30pm",
-              "We're online for your whole afternoon"
-            ],
+            ["Perth", "12:30pm to 9:30pm", "We're online for your whole afternoon"],
             [
               "Sydney or Melbourne",
               "2:30pm to 11:30pm (3:30pm to 12:30am in summer)",
-              "Calls in your mid to late afternoon"
+              "Calls in your mid to late afternoon",
             ],
             [
               "New York or Toronto",
               "11:30pm to 8:30am (12:30am to 9:30am in summer)",
-              "Work is done overnight. Calls are booked for your morning"
+              "Work is done overnight. Calls are booked for your morning",
             ],
             [
               "Los Angeles or Vancouver",
               "8:30pm to 5:30am (9:30pm to 6:30am in summer)",
-              "Work is done overnight. Calls are booked in advance"
-            ]
-          ]
+              "Work is done overnight. Calls are booked in advance",
+            ],
+          ],
         },
-        items: []
+        items: [],
       },
       {
         eyebrow: "What it costs",
         heading: "Website prices, honestly",
+        table: {
+          head: ["Your country", "A small website, up to five pages, starts at"],
+          rows: [
+            ["UK", "£400"],
+            ["US", "US$500"],
+            ["Canada", "C$700"],
+            ["Australia", "A$750"],
+          ],
+        },
         items: [
           {
             title: "What moves the price",
-            note: "The number of pages, custom design, products, bookings, payments and who writes the content."
+            note: "The number of pages, custom design, products, bookings, payments and who writes the content.",
           },
           {
             title: "How we quote",
-            note: "A fixed price in writing after we've agreed the scope. If you add something, you get a new price first."
+            note: "A fixed price in writing after we've agreed the scope. If you add something, you get a new price first.",
           },
           {
             title: "Running costs",
-            note: "Domain, hosting, themes and plugins are paid by you, in your name, so nothing is held back."
-          }
-        ]
-      }
+            note: "Domain, hosting, themes and plugins are paid by you, in your name, so nothing is held back.",
+          },
+        ],
+      },
     ],
     related: [
       {
         label: "Website design and development",
-        href: "/services/web-design"
+        href: "/services/web-design",
       },
       {
         label: "Landing pages that convert",
-        href: "/blog/landing-pages-that-convert"
+        href: "/blog/landing-pages-that-convert",
       },
       {
         label: "Outsource SEO to India",
-        href: "/services/outsource-seo-to-india"
+        href: "/services/outsource-seo-to-india",
       },
       {
         label: "Outsource digital marketing to India: the full guide",
-        href: "/services/outsource-digital-marketing-to-india"
-      }
+        href: "/services/outsource-digital-marketing-to-india",
+      },
     ],
     faqNote: "The questions careful buyers ask.",
     faqs: [
       {
         q: "Is it safe to outsource web development to India?",
-        a: "Yes, if you own the domain and hosting, agree a written scope and pay by milestone. Those three things protect you with any agency, anywhere."
+        a: "Yes, if you own the domain and hosting, agree a written scope and pay by milestone. Those three things protect you with any agency, anywhere.",
       },
       {
         q: "How much does it cost to outsource a website to India?",
-        a: "It depends on pages, design and features. Tell us what you need and we'll give you a fixed price in writing before any work begins."
+        a: "A small site of up to five pages starts at £400, US$500, C$700 or A$750. Online stores and custom features cost more. You get a fixed price in writing before any work begins.",
       },
       {
         q: "Who owns the code and design?",
-        a: "You do. We put it in the contract."
+        a: "You do. We put it in the contract.",
       },
       {
         q: "Will you sign an NDA?",
-        a: "Yes, before you share access or plans."
+        a: "Yes, before you share access or plans.",
       },
       {
         q: "What if I don't like the design?",
-        a: "You see and approve the design before we build. Changing a design is quick. Changing a finished site isn't."
+        a: "You see and approve the design before we build. Changing a design is quick. Changing a finished site isn't.",
       },
       {
         q: "Can you take over a half-finished website?",
-        a: "Often, yes. We review what's there first and tell you whether it's cheaper to finish it or start again."
-      }
+        a: "Often, yes. We review what's there first and tell you whether it's cheaper to finish it or start again.",
+      },
     ],
     metaTitle: "Outsource Web Development to India | Race Digital",
-    metaDescription: "Outsource web development to India with a fixed scope, a written price and full ownership. See sites we've built, how projects run and how to stay protected.",
-    showPortfolio: true
+    metaDescription:
+      "Outsource web development to India from £400 or US$500, with a fixed scope and full ownership. See sites we've built and how to stay protected.",
+    showPortfolio: true,
   },
   {
     slug: "outsource-digital-marketing-to-india",
     parent: "services",
     updated: "2026-12-25",
-    proofSlugs: [
-      "google-ads-albionshire",
-      "beatroute",
-      "warranty67"
-    ],
+    proofSlugs: ["google-ads-albionshire", "beatroute", "warranty67"],
     nav: "Outsource Digital Marketing to India",
     eyebrow: "outsource digital marketing to india",
     title: "Outsource digital marketing to India:",
     accent: "a straight guide for buyers.",
-    intro: "What it costs, what can go wrong and how to choose an agency, written by one. Use it to check us, or anyone else on your list.",
+    intro:
+      "What it costs, what can go wrong and how to choose an agency, written by one. Use it to check us, or anyone else on your list.",
     bullets: [
       "Real prices, collected in December 2026",
       "Ten checks to run before you sign",
-      "How the hours work for your country"
+      "How the hours work for your country",
     ],
     aside: "A good agency won't mind any of these questions.",
     lead: {
@@ -2146,47 +2079,47 @@ export const services: ServiceContent[] = [
       body: [
         "For most small businesses the answer is: for some of the work, yes. Google Ads, SEO, content production and web development all travel well. The work happens online, and you can check it from anywhere.",
         "What doesn't travel is your knowledge of your customers, your offers and your brand. Businesses that hand those over too are usually the ones who end up disappointed.",
-        "The saving is real, but it isn't the best reason. A small budget at home often buys a few hours a month. The same money in India can buy a team that works on your account every week."
-      ]
+        "The saving is real, but it isn't the best reason. A small budget at home often buys a few hours a month. The same money in India can buy a team that works on your account every week.",
+      ],
     },
     offeringsHeading: "What you can outsource",
     offeringsAside: "Four jobs that work well from a distance.",
     offerings: [
       {
         title: "Google Ads and PPC",
-        note: "Measurable, weekly work inside an account you own. Often the safest place to start."
+        note: "Measurable, weekly work inside an account you own. Often the safest place to start.",
       },
       {
         title: "SEO",
-        note: "Technical fixes, content and links. Ask to see every link."
+        note: "Technical fixes, content and links. Ask to see every link.",
       },
       {
         title: "Social media",
-        note: "Design, editing and scheduling. You supply the photos and the local detail."
+        note: "Design, editing and scheduling. You supply the photos and the local detail.",
       },
       {
         title: "Web development",
-        note: "Works well with a written scope, milestones and everything in your name."
-      }
+        note: "Works well with a written scope, milestones and everything in your name.",
+      },
     ],
     reasonsHeading: "What a good agency does without being asked",
     reasons: [
       {
         title: "Leaves you in control",
-        note: "Your accounts, your domain, your data. They're added as users."
+        note: "Your accounts, your domain, your data. They're added as users.",
       },
       {
         title: "Names the person",
-        note: "You know who does the work and can speak to them."
+        note: "You know who does the work and can speak to them.",
       },
       {
         title: "Shows proof with dates",
-        note: "Case studies with a start, an end and real numbers."
+        note: "Case studies with a start, an end and real numbers.",
       },
       {
         title: "Tells you no",
-        note: "They say when a channel won't work for you."
-      }
+        note: "They say when a channel won't work for you.",
+      },
     ],
     details: [
       {
@@ -2194,127 +2127,122 @@ export const services: ServiceContent[] = [
         heading: "Ten checks for any agency in India",
         items: [],
         table: {
-          head: [
-            "Check",
-            "A good sign",
-            "Walk away if"
-          ],
+          head: ["Check", "A good sign", "Walk away if"],
           rows: [
             [
               "Reviews",
               "Independent reviews on Clutch or Google that you can verify",
-              "The only reviews are on their own website"
+              "The only reviews are on their own website",
             ],
             [
               "Case studies",
               "Dates, spend and before-and-after numbers",
-              "Only percentages, with no client or timescale"
+              "Only percentages, with no client or timescale",
             ],
             [
               "Ownership",
               "Everything is in your name",
-              "They set up accounts under their own login"
+              "They set up accounts under their own login",
             ],
-            [
-              "Who does the work",
-              "You meet them before you sign",
-              "They avoid the question"
-            ],
-            [
-              "Links",
-              "A list of every link they build",
-              "They call their method a secret"
-            ],
-            [
-              "Promises",
-              "A plan and a realistic timescale",
-              "Guaranteed number one rankings"
-            ],
+            ["Who does the work", "You meet them before you sign", "They avoid the question"],
+            ["Links", "A list of every link they build", "They call their method a secret"],
+            ["Promises", "A plan and a realistic timescale", "Guaranteed number one rankings"],
             [
               "Price",
               "A written scope behind the number",
-              "A price with no list of what's included"
+              "A price with no list of what's included",
             ],
             [
               "Contract",
               "Clear notice period and ownership terms",
-              "A long lock-in before you've seen any work"
+              "A long lock-in before you've seen any work",
             ],
             [
               "Hours",
               "A fixed call time that suits you",
-              "\"We're available any time\", with no detail"
+              '"We\'re available any time", with no detail',
             ],
             [
               "A small test",
               "They're happy to start with an audit or one project",
-              "Pressure to sign for everything today"
-            ]
-          ]
-        }
+              "Pressure to sign for everything today",
+            ],
+          ],
+        },
       },
       {
         eyebrow: "What it costs",
         heading: "What Indian agencies charge in 2026",
+        table: {
+          head: ["Service", "Prices we found from Indian agencies", "Our starting price"],
+          rows: [
+            ["SEO", "US$200 to US$500 a month", "£200 a month / US$250 / C$350 / A$375"],
+            [
+              "Google Ads management",
+              "US$249 a month at the one provider we found",
+              "£200 a month / US$250 / C$350 / A$375, plus ad spend",
+            ],
+            [
+              "Social media management",
+              "US$249 to US$390 a month",
+              "£200 a month / US$250 / C$350 / A$375",
+            ],
+            [
+              "Small website, up to five pages",
+              "US$100 to US$2,800, mostly US$500 to US$1,500",
+              "£400 / US$500 / C$700 / A$750",
+            ],
+          ],
+        },
         items: [
           {
-            title: "SEO",
-            note: "Published prices start at about US$250 to US$500 a month for a small site."
+            title: "What a starting price means",
+            note: "The smallest scope that's worth doing. Larger sites, tougher markets and bigger ad accounts cost more.",
           },
           {
-            title: "Google Ads",
-            note: "The lowest published fee we found was US$249 a month. Ours start at £200 for UK businesses. Ad spend is extra."
+            title: "What's extra",
+            note: "Ad spend is always separate, and you pay Google or Meta directly.",
           },
           {
-            title: "Social media",
-            note: "Depends on platforms, posts and video. Ask for a price per month with the number of posts written down."
+            title: "How to compare",
+            note: "Give every agency the same written scope. Then compare what's included, not only the price.",
           },
-          {
-            title: "Websites",
-            note: "Priced by project. Get a fixed quote against a written list of pages and features."
-          }
         ],
-        intro: "We checked the websites of nine Indian agencies and freelancers in December 2026. Several don't publish prices at all. These are the starting points we found."
+        intro:
+          "We checked published starting prices for Indian agencies in December 2026. Many don't show any. The lowest price rarely includes much, so always ask what you get for it.",
       },
       {
         eyebrow: "Working hours",
         heading: "How our hours fit yours",
-        intro: "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
+        intro:
+          "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
         table: {
-          head: [
-            "You're in",
-            "Our office hours in your time",
-            "What that means"
-          ],
+          head: ["You're in", "Our office hours in your time", "What that means"],
           rows: [
             [
               "London",
               "4:30am to 1:30pm (5:30am to 2:30pm in summer)",
-              "We're online for your whole morning"
+              "We're online for your whole morning",
             ],
-            [
-              "Perth",
-              "12:30pm to 9:30pm",
-              "We're online for your whole afternoon"
-            ],
+            ["Perth", "12:30pm to 9:30pm", "We're online for your whole afternoon"],
             [
               "Sydney or Melbourne",
               "2:30pm to 11:30pm (3:30pm to 12:30am in summer)",
-              "Calls in your mid to late afternoon"
+              "Calls in your mid to late afternoon",
             ],
             [
               "New York or Toronto",
               "11:30pm to 8:30am (12:30am to 9:30am in summer)",
-              "Work is done overnight. Calls are booked for your morning"
+              "Work is done overnight. Calls are booked for your morning",
             ],
             [
               "Los Angeles or Vancouver",
               "8:30pm to 5:30am (9:30pm to 6:30am in summer)",
-              "Work is done overnight. Calls are booked in advance"
-            ]
-          ]
+              "Work is done overnight. Calls are booked in advance",
+            ],
+          ],
         },
-        items: []
+        items: [],
       },
       {
         eyebrow: "Start small",
@@ -2322,74 +2250,75 @@ export const services: ServiceContent[] = [
         items: [
           {
             title: "1. Ask for an audit",
-            note: "It shows how they think. Ours is free."
+            note: "It shows how they think. Ours is free.",
           },
           {
             title: "2. Give them one job",
-            note: "One campaign, one landing page or one month of SEO."
+            note: "One campaign, one landing page or one month of SEO.",
           },
           {
             title: "3. Judge the working week",
-            note: "Were they on time, clear and honest? That tells you more than the first result."
-          }
-        ]
-      }
+            note: "Were they on time, clear and honest? That tells you more than the first result.",
+          },
+        ],
+      },
     ],
     related: [
       {
         label: "Outsource Google Ads to India",
-        href: "/services/outsource-google-ads-to-india"
+        href: "/services/outsource-google-ads-to-india",
       },
       {
         label: "Outsource SEO to India",
-        href: "/services/outsource-seo-to-india"
+        href: "/services/outsource-seo-to-india",
       },
       {
         label: "Outsource social media to India",
-        href: "/services/outsource-social-media-to-india"
+        href: "/services/outsource-social-media-to-india",
       },
       {
         label: "Outsource web development to India",
-        href: "/services/outsource-web-development-to-india"
+        href: "/services/outsource-web-development-to-india",
       },
       {
         label: "Meet our team",
-        href: "/team"
+        href: "/team",
       },
       {
         label: "Read our case studies",
-        href: "/case-studies"
-      }
+        href: "/case-studies",
+      },
     ],
     faqNote: "Quick answers before you shortlist anyone.",
     faqs: [
       {
         q: "Is it safe to outsource digital marketing to India?",
-        a: "Yes, if you keep ownership of your accounts, domain and data, and add the agency as a user. Most problems come from handing over control, not from the location."
+        a: "Yes, if you keep ownership of your accounts, domain and data, and add the agency as a user. Most problems come from handing over control, not from the location.",
       },
       {
         q: "How much can I save?",
-        a: "It depends on the agencies you compare. Ask each one for the same written scope, then compare the hours and the work, not just the price."
+        a: "It depends on the agencies you compare. Ask each one for the same written scope, then compare the hours and the work, not just the price.",
       },
       {
         q: "How do Indian agencies take payment from overseas?",
-        a: "Usually by bank transfer or a service such as Wise, monthly or by milestone. Never send your ad spend through the agency. Pay Google or Meta directly."
+        a: "Usually by bank transfer or a service such as Wise, monthly or by milestone. Never send your ad spend through the agency. Pay Google or Meta directly.",
       },
       {
         q: "Will there be a language problem?",
-        a: "Speak to the person who'll do the work before you sign. That call tells you more than any certificate."
+        a: "Speak to the person who'll do the work before you sign. That call tells you more than any certificate.",
       },
       {
         q: "Who protects my customers' data?",
-        a: "You're still responsible for it under your own country's privacy law. Share only what's needed, use user-level access and put confidentiality in the contract."
+        a: "You're still responsible for it under your own country's privacy law. Share only what's needed, use user-level access and put confidentiality in the contract.",
       },
       {
         q: "Which service should I outsource first?",
-        a: "Usually Google Ads or a landing page. Both are easy to measure, so you'll know within weeks whether the agency is any good."
-      }
+        a: "Usually Google Ads or a landing page. Both are easy to measure, so you'll know within weeks whether the agency is any good.",
+      },
     ],
     metaTitle: "Outsource Digital Marketing to India: 2026 Guide | Race Digital",
-    metaDescription: "Thinking of outsourcing digital marketing to India? See real 2026 prices, ten checks to run before you sign, how the hours work and which jobs to start with."
+    metaDescription:
+      "Thinking of outsourcing digital marketing to India? See real 2026 prices, ten checks to run before you sign, how the hours work and which jobs to start with.",
   },
 ];
 
