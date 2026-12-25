@@ -973,7 +973,7 @@ export const services: ServiceContent[] = [
       heading: "See where AI and Google disagree about your business",
       body: [
         "A business can be recommended often by AI assistants and still be invisible on Google for the searches that bring new customers. Our audit measures both.",
-        "For a Guatemala enduro motorcycle tour operator we logged 312 checks (120 Google results and 192 AI answers), confirmed 7 root causes and prioritised 30 fixes. The business was named in 135 of 192 AI answers but reached page one for only 6 of 104 non-brand searches.",
+        "For The Whispering Trails, a motorcycle tour operator in Guatemala, we logged 312 checks (120 Google results and 192 AI answers), confirmed 7 root causes and prioritised 30 fixes. The business was named in 135 of 192 AI answers but reached page one for only 6 of 104 non-brand searches.",
       ],
     },
     offeringsHeading: "What the audit covers",

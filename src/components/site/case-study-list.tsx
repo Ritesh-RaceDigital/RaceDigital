@@ -65,7 +65,7 @@ export function CaseStudyList({ studies }: { studies: CaseStudy[] }) {
               </h2>
               <p className="mt-2 text-sm text-muted-foreground">
                 {c.location}{c.duration ? ` · ${c.duration}` : ""}
-                {c.anonymized && " · Client name withheld under NDA"}
+                {c.anonymized && " · Client name withheld"}
               </p>
             </div>
 

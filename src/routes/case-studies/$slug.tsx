@@ -102,7 +102,7 @@ function CaseStudyRoute() {
           `Client: ${study.client}`,
           ...(study.duration ? [`Engagement: ${study.duration}`] : []),
           `Channels: ${related.map((r) => r.nav).join(", ")}`,
-          ...(study.anonymized ? ["Client name withheld under NDA"] : []),
+          ...(study.anonymized ? ["Client name withheld"] : []),
         ]}
         aside="Numbers pulled from the client's own analytics, not ours."
       />
@@ -121,7 +121,9 @@ function CaseStudyRoute() {
               className="absolute inset-0 -z-20 size-full object-cover"
             />
             <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/60 via-45% to-transparent to-85%" />
-            <dl className="grid grid-cols-2 gap-x-5 gap-y-8 p-6 sm:p-8 md:p-12 lg:grid-cols-4 lg:gap-x-8">
+            <dl
+              className={`grid grid-cols-2 gap-x-5 gap-y-8 p-6 sm:p-8 md:p-12 lg:gap-x-8 ${study.results.length > 2 ? "lg:grid-cols-4" : "max-w-3xl"}`}
+            >
               {study.results.map((r) => (
                 <div key={r.label} className="flex min-w-0 flex-col-reverse justify-end border-t-2 border-g-blue pt-4">
                   <dt className="mt-2 text-sm leading-snug text-white/90">

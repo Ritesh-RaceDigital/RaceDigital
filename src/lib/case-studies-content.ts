@@ -477,16 +477,16 @@ export const caseStudies: CaseStudy[] = [
     slug: "local-seo-calgary-drywall-contractor",
     image: drywallSeoCoverImg,
     statsOnCover: true,
-    client: "Drywall and insulation contractor (name withheld)",
+    client: "Correct Constructors",
     industry: "Home services",
     location: "Calgary, Canada",
     duration: "Dec 2025 – Nov 2026",
     headline: "How a Calgary drywall contractor grew Google visibility by",
     accent: "9x in 12 months.",
     summary:
-      "In December 2025 this contractor's website appeared on Google just 408 times. A year of service pages, local content and technical fixes took it to more than 9,000 appearances a month, with four times the clicks.",
+      "In December 2025 the Correct Constructors website appeared on Google just 408 times. A year of service pages, local content and technical fixes took it to more than 9,000 appearances a month, with four times the clicks.",
     challenge: [
-      "The client fits drywall and insulation in homes and commercial buildings in Calgary and nearby towns. In the first three months only 14 of its pages appeared on Google, and the homepage took 28 of the 33 clicks.",
+      "Correct Constructors (calgarydrywall.ca) fits drywall and insulation in homes and commercial buildings in Calgary and nearby towns. In the first three months only 14 of its pages appeared on Google, and the homepage took 28 of the 33 clicks.",
       "Established Calgary contractors already held the main drywall searches. Internal links ran through redirects, older domains needed moving across, and a hosting outage in late October 2026 interrupted progress.",
     ],
     approach: [
@@ -554,7 +554,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     source:
-      "Source: client's Google Search Console. December 2025 to February 2026 compared with September to November 2026. Positions are averages.",
+      "Source: Correct Constructors Google Search Console. December 2025 to February 2026 compared with September to November 2026. Positions are averages.",
     snapshot: {
       start: "End of Nov 2025",
       duration: "12 months",
@@ -572,17 +572,16 @@ export const caseStudies: CaseStudy[] = [
     slug: "wordpress-malware-recovery",
     image: malwareCoverImg,
     statsOnCover: true,
-    client: "US hospitality woodworking maker",
-    anonymized: true,
+    client: "Culinary Wood Designs",
     industry: "Manufacturing",
     location: "United States",
     duration: "Nov 2026",
     headline: "How we recovered a hacked WordPress website and removed",
     accent: "117 casino spam pages.",
     summary:
-      "A US maker of handcrafted wooden products for restaurants, hotels and stadium venues had a hacked WordPress site: casino and betting pages were being published on its domain and the homepage showed broken code. We removed 117 spam pages, found 0 malware across 48,607 files and 14,906 database objects, and cleared every Google security check.",
+      "Culinary Wood Designs, a US maker of handcrafted wooden products for restaurants, hotels and stadium venues, had a hacked WordPress site: casino and betting pages were being published on its domain and the homepage showed broken code. We removed 117 spam pages, found 0 malware across 48,607 files and 14,906 database objects, and cleared every Google security check.",
     challenge: [
-      "The client makes custom serving trays, beverage flights, caddies and hotel room supplies, and wins orders from chefs and hotel managers. Its WordPress site had turned from a sales tool into a liability, and the attack went much deeper than the visible spam.",
+      "Culinary Wood Designs (culinarywooddesigns.com) makes custom serving trays, beverage flights, caddies and hotel room supplies, and wins orders from chefs and hotel managers. Its WordPress site had turned from a sales tool into a liability, and the attack went much deeper than the visible spam.",
       "117 casino and betting spam pages were published under the site's archives, borrowing the brand's domain reputation in Google.",
       "Backdoor files and extra administrator accounts had been left behind, so the attacker could get back in after a normal cleanup.",
       "A casino link was hidden inside the homepage content in the database, invisible to visitors but visible to search engines. A hidden Turkish betting doorway page was stored in a separate folder, outside the normal WordPress content.",
@@ -664,7 +663,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     source:
-      "Source: Imunify360 and Wordfence scans after cleanup, and Google Search Console security issues and manual actions reports. Client details are anonymised.",
+      "Source: Imunify360 and Wordfence scans after cleanup, and Google Search Console security issues and manual actions reports.",
     snapshot: {
       start: "Nov 2026",
       channels: "WordPress malware removal, security hardening, technical SEO, Search Console cleanup, maintenance",
@@ -682,17 +681,16 @@ export const caseStudies: CaseStudy[] = [
     slug: "search-ai-visibility-audit",
     image: visibilityAuditCoverImg,
     statsOnCover: true,
-    client: "Guatemala enduro motorcycle tour operator",
-    anonymized: true,
+    client: "The Whispering Trails",
     industry: "Travel & tourism",
     location: "Guatemala",
     duration: "Nov – Dec 2026",
     headline: "How we found why a tour operator that AI tools recommend was almost invisible on",
     accent: "Google.",
     summary:
-      "A Guatemala operator of guided enduro motorcycle tours for US and Canadian riders was named in 135 of 192 AI answers but reached Google's first page for only 6 of 104 non-brand searches. An independent, evidence-first audit logged 312 checks, confirmed 7 root causes and prioritised 30 fixes.",
+      "The Whispering Trails, a Guatemala operator of guided enduro motorcycle tours for US and Canadian riders, was named in 135 of 192 AI answers but reached Google's first page for only 6 of 104 non-brand searches. An independent, evidence-first audit logged 312 checks, confirmed 7 root causes and prioritised 30 fixes.",
     challenge: [
-      "An earlier report had told the operator that AI tools could not find it. Before paying for fixes, the owner wanted an independent, read-only audit that separated proven problems from opinion, measured how the business really appeared in Google and in AI answers, and checked whether the website told riders the truth about its own booking terms.",
+      "An earlier report had told The Whispering Trails (thewhisperingtrails.com) that AI tools could not find it. Before paying for fixes, the owner wanted an independent, read-only audit that separated proven problems from opinion, measured how the business really appeared in Google and in AI answers, and checked whether the website told riders the truth about its own booking terms.",
       "The real problem was not where the earlier report had looked. AI tools already recommended the operator; Google did not. It was named in 135 of 192 AI answers, but on Google's first page in only 6 of 104 non-brand searches.",
       "There was no page per tour: three trips shared two pages, so nothing could rank for searches like \"5 day motorcycle tour Guatemala\". Itineraries and FAQ answers were hidden from Google inside pop-ups and collapsed sections, with only 1 of 14 FAQ answers readable.",
       "Navigation was built from buttons instead of links, leaving the tours page and the only article with no internal links; the article had never been crawled. 11 statements contradicted the booking terms, including \"free cancellation\" and \"no hidden fees\", which AI tools then repeated to riders.",
@@ -806,7 +804,7 @@ export const caseStudies: CaseStudy[] = [
       { src: naanTrafficImg, caption: "Organic traffic: from zero to 30,533 visits a month", width: 1600, height: 674 },
       { src: naanKeywordsImg, caption: "Organic keywords: 4,627 ranking terms", width: 1600, height: 624 },
     ],
-    imageContain: true,
+    statsOnCover: true,
     client: "NAAN KABOB",
     industry: "Restaurant",
     location: "Greater Toronto Area, Canada",
