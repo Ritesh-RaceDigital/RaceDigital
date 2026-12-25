@@ -8,7 +8,7 @@ import { Reveal } from "@/components/site/reveal";
 import { industries } from "@/lib/industries-content";
 import { caseStudies } from "@/lib/case-studies-content";
 
-const title = "Industries We Serve — Race Digital, Ahmedabad";
+const title = "Industries We Serve | Race Digital";
 const description =
   "Race Digital works across restaurants, automotive, hospitality, e-commerce, healthcare and more. See the case studies behind each industry.";
 

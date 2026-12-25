@@ -20,9 +20,9 @@ import { SiteFooter } from "@/components/site/site-footer";
 import { WhatsappFab } from "@/components/site/whatsapp-fab";
 import { MobileCtaBar } from "@/components/site/mobile-cta-bar";
 
-const title = "Race Digital: Google Ads & SEO for SMBs Worldwide";
+const title = "Google Ads, SEO, Social & Web Development | Race Digital";
 const description =
-  "Race Digital runs Google Ads, SEO, paid social and web design for SMBs worldwide. Get a free audit. Based in Ahmedabad, India.";
+  "Google Ads, SEO, social media and website development for small businesses in the US, UK, Canada and Australia. Real case studies. Get a free audit.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

@@ -4,27 +4,27 @@ import { Reveal } from "./reveal";
 export const faqs = [
   {
     q: "What services does Race Digital offer?",
-    a: "We provide tailored solutions in SEO, PPC, content marketing, social media management, web design, and more to help your business grow online.",
+    a: "Our four main services are Google Ads, SEO, social media management and website development. We also run Facebook and Instagram ads, Google Ad Grants, content marketing and link building.",
   },
   {
-    q: "How can digital marketing help my business?",
-    a: "Digital marketing helps improve your online visibility, engage potential customers, and drive traffic to your website, leading to increased sales and brand growth.",
+    q: "Which countries do you work with?",
+    a: "Mainly the US, UK, Canada and Australia. Our team is in Ahmedabad, India, and works with clients remotely.",
   },
   {
-    q: "Why should I invest in SEO?",
-    a: "SEO enhances your website's visibility on search engines, driving organic traffic, and improving your rankings for better exposure and credibility.",
+    q: "Should I start with Google Ads or SEO?",
+    a: "If you need leads this month, start with Google Ads. If you can wait three to six months and want traffic you don't pay for per click, start with SEO. Many clients begin with ads and build SEO alongside.",
   },
   {
     q: "How long does it take to see results from SEO?",
     a: "SEO is a long-term strategy, and results typically begin to show within 3 to 6 months, depending on competition and the scope of work.",
   },
   {
-    q: "How can I improve my website's performance?",
-    a: "We offer comprehensive web design and optimization services, focusing on user experience, fast loading speeds, and mobile responsiveness to boost performance.",
+    q: "What does the free audit include?",
+    a: "We review your ad accounts, search visibility or website, depending on what you need, and give you a one-page plan with the fixes that matter first. You can use it with or without us.",
   },
   {
     q: "Can you manage my social media accounts?",
-    a: "Yes, we provide full social media management services, including content creation, scheduling, and engagement strategies to enhance your online presence.",
+    a: "Yes. We handle the content calendar, posts, reels, scheduling and engagement, and you approve everything before it goes live.",
   },
 ];
 

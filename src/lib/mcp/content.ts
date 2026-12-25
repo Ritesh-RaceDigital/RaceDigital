@@ -45,7 +45,7 @@ export const caseStudies = [
 export const process = [
   { when: "Day 0", title: "Discovery call", body: "Thirty minutes on what you sell, who buys it, and what you've already tried. No deck, no pitch." },
   { when: "Day 1–3", title: "Research & teardown", body: "Half a week inside your analytics, ad accounts, competitors and the last six months of sales calls." },
-  { when: "Day 4", title: "One page of strategy", body: "What we're betting on, what we're stopping, and what a good month looks like in rupees." },
+  { when: "Day 4", title: "One page of strategy", body: "What we're betting on, what we're stopping, and what a good month looks like in numbers." },
   { when: "Day 5–12", title: "Design & build", body: "Tracking first, then creative, then pages. Nothing ships until we can attribute what it did." },
   { when: "Day 14", title: "Launch", body: "Live, with a shared dashboard you don't need us on a call to interpret." },
   { when: "Every Monday", title: "Optimisation", body: "Reviews with the people actually running the account. You'll hear what changed before you ask." },

@@ -7,11 +7,16 @@ import { FaqList } from "./faq-list";
 import { Reveal } from "./reveal";
 import { Ticker } from "./ticker";
 import type { ServiceContent } from "@/lib/services-content";
-import { services } from "@/lib/services-content";
+import { getService, services } from "@/lib/services-content";
+import { approvedPortfolio } from "@/lib/portfolio";
 import { caseStudies, getCaseStudy, type CaseStudy } from "@/lib/case-studies-content";
 
 export function ServicePage({ service }: { service: ServiceContent }) {
-  const others = services.filter((s) => s.slug !== service.slug);
+  const others = services.filter(
+    (s) => s.slug !== service.slug && !s.parent && s.slug !== service.parent,
+  );
+  const parent = service.parent ? getService(service.parent) : undefined;
+  const exploreLinks = parent ? [parent, ...others] : others;
   const proofs: CaseStudy[] = service.proofSlugs
     ? service.proofSlugs.map((slug) => getCaseStudy(slug)).filter((c): c is CaseStudy => Boolean(c))
     : caseStudies.filter((c) => c.serviceSlugs.includes(service.slug)).slice(0, 1);
@@ -118,7 +123,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
             <Reveal>
               <p className="tag">Proof it works</p>
               <h2 className="mt-4 max-w-xl text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">
-                Results from real accounts.
+                {service.proofHeading ?? "Results from real accounts."}
               </h2>
             </Reveal>
             <div
@@ -191,7 +196,73 @@ export function ServicePage({ service }: { service: ServiceContent }) {
         </section>
       )}
 
+      {/* Portfolio: hidden until a site is approved in src/lib/portfolio.ts */}
+      {service.showPortfolio && approvedPortfolio.length > 0 && (
+        <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
+          <Reveal>
+            <p className="tag">Recent work</p>
+            <h2 className="mt-4 max-w-xl text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">
+              Websites we&apos;ve built.
+            </h2>
+          </Reveal>
+          <ul className="mt-12 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
+            {approvedPortfolio.map((site) => (
+              <li key={site.url} className="border-t border-border py-6">
+                <a
+                  href={site.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="link-draw text-lg font-bold tracking-tight"
+                >
+                  {site.name}
+                </a>
+                {site.note && <p className="mt-2 text-sm text-muted-foreground">{site.note}</p>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* Pricing, process and other detail sections */}
+      {service.details?.map((d) => (
+        <section key={d.heading} className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-24">
+          <Reveal>
+            <p className="tag">{d.eyebrow}</p>
+            <h2 className="mt-4 max-w-2xl text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">
+              {d.heading}
+            </h2>
+          </Reveal>
+          <div
+            className={`mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 ${
+              d.items.length === 3 ? "lg:grid-cols-3" : d.items.length > 3 ? "lg:grid-cols-4" : ""
+            }`}
+          >
+            {d.items.map((item, i) => (
+              <Reveal key={item.title} delay={i * 70} className="border-t border-border pt-6">
+                <h3 className="text-lg font-bold tracking-tight">{item.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.note}</p>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+      ))}
+
       <FaqList items={service.faqs} heading="Questions, answered plainly." note={service.faqNote} />
+
+      {service.related && (
+        <section className="mx-auto max-w-[1440px] px-5 pt-20 md:px-8 md:pt-24">
+          <p className="tag">Useful next</p>
+          <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-4">
+            {service.related.map((l) => (
+              <li key={l.href}>
+                <a href={l.href} className="link-draw text-[1.05rem] font-medium">
+                  {l.label} →
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* Other services */}
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-24">
@@ -199,7 +270,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
           <p className="tag">Keep exploring</p>
         </Reveal>
         <ul className="mt-8 flex flex-wrap items-baseline gap-x-4 gap-y-4 sm:gap-x-6">
-          {others.map((s, i) => (
+          {exploreLinks.map((s, i) => (
             <Reveal as="li" key={s.slug} delay={(i % 4) * 50} className="flex items-baseline gap-4">
               <Link
                 to="/services/$slug"
@@ -208,7 +279,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
               >
                 {s.nav}
               </Link>
-              {i < others.length - 1 && (
+              {i < exploreLinks.length - 1 && (
                 <span className="font-display text-2xl font-light text-border">/</span>
               )}
             </Reveal>

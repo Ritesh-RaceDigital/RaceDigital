@@ -28,7 +28,7 @@ export const Route = createFileRoute("/blog/$slug")({
         meta: [{ title: "Post not found — Race Digital" }, { name: "robots", content: "noindex" }],
       };
     }
-    const { metaTitle, metaDescription, title, date, author } = loaderData.post;
+    const { metaTitle, metaDescription, title, date, updated, author } = loaderData.post;
     const path = `/blog/${params.slug}`;
     return {
       ...pageHead({ title: metaTitle, description: metaDescription, path, type: "article" }),
@@ -41,7 +41,7 @@ export const Route = createFileRoute("/blog/$slug")({
             headline: title,
             description: metaDescription,
             datePublished: date,
-            dateModified: date,
+            dateModified: updated ?? date,
             author: { "@type": "Person", name: author },
             publisher: { "@type": "Organization", name: ORG.name, url: SITE_URL },
             mainEntityOfPage: `${SITE_URL}${path}`,
@@ -132,7 +132,8 @@ function BlogPostRoute() {
               <Link to="/team" className="link-draw font-medium text-foreground">
                 {post.author}
               </Link>{" "}
-              · {formatPostDate(post.date)} · {getReadTime(post)}
+              ·{" "}
+              {post.updated ? `Updated ${formatPostDate(post.updated)}` : formatPostDate(post.date)} · {getReadTime(post)}
             </p>
           </div>
         </header>
@@ -152,6 +153,17 @@ function BlogPostRoute() {
               </section>
             </Reveal>
           ))}
+          {post.related && (
+            <ul className="mt-14 space-y-3 border-t border-border pt-8">
+              {post.related.map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} className="link-draw font-medium">
+                    {l.label} →
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       </article>
 

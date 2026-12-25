@@ -7,11 +7,11 @@ import { PageHero } from "@/components/site/page-hero";
 import { Reveal } from "@/components/site/reveal";
 import { PerksStrip } from "@/components/site/perks-strip";
 import { Method } from "@/components/site/method";
-import { services } from "@/lib/services-content";
+import { primaryServices, specialistServices } from "@/lib/services-content";
 
-const title = "Google Ads, SEO & Web Design Services | Race Digital";
+const title = "Google Ads, SEO, Social & Web Services | Race Digital";
 const description =
-  "Google Ads, SEO, paid social, content, link building and web design from an Ahmedabad agency. Strategies built for measurable ROI. Get a free audit today.";
+  "Google Ads, SEO, social media and website development for small businesses in the US, UK, Canada and Australia. See what each includes and get a free audit.";
 
 export const Route = createFileRoute("/services/")({
   head: () => ({
@@ -36,9 +36,9 @@ function ServicesIndex() {
     <PageShell>
       <PageHero
         eyebrow="what we do"
-        title="Eight disciplines,"
+        title="Four core services,"
         accent="one growth plan."
-        intro="We don't sell channels in isolation. Search, paid media, content and web are planned together, so every rupee you spend makes the next one work harder."
+        intro="We don't sell channels in isolation. Search, paid media, content and web are planned together, so everything you spend makes the next one work harder."
         bullets={[
           "Strategy scoped to your goals and margins",
           "One team across search, social and site",
@@ -48,7 +48,7 @@ function ServicesIndex() {
       />
 
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
-        {services.map((s, i) => (
+        {[...primaryServices, ...specialistServices].map((s, i) => (
           <Reveal key={s.slug} delay={(i % 3) * 60}>
             <Link
               to="/services/$slug"

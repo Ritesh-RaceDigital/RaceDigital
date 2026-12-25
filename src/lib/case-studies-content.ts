@@ -218,7 +218,7 @@ export const caseStudies: CaseStudy[] = [
     pdf: "/case-studies/google-ads-case-study-albionshire-diagnostics.pdf",
     published: "2026-12-15",
     modified: "2026-12-16",
-    serviceSlugs: ["ppc"],
+    serviceSlugs: ["ppc", "google-ads-uk"],
     metaTitle: "Google Ads Case Study: ROAS 293% to 1,507% | Race Digital",
     metaDescription:
       "Albionshire Diagnostics matched £29K in conversion value on 81% less ad spend. See how Race Digital lifted Google Ads ROAS from 293% to 1,507%.",

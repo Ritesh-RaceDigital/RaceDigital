@@ -11,27 +11,36 @@ export interface BlogPost {
   excerpt: string;
   category: string;
   date: string;
+  /** Set when the content has really changed; used for sitemap lastmod and dateModified. */
+  updated?: string;
   author: string;
   metaTitle: string;
   metaDescription: string;
   /** Optional featured image URL. When omitted, a branded cover is shown. */
   image?: string;
+  /** Internal links shown at the end of the post. */
+  related?: { label: string; href: string }[];
   body: { heading: string; paragraphs: string[] }[];
 }
 
 export const posts: BlogPost[] = [
   {
-    slug: "seo-checklist-for-ahmedabad-businesses",
+    slug: "local-seo-checklist",
     image: seoImg,
     title: "The local SEO checklist we run before touching anything else",
     excerpt:
       "Before we chase keywords, we fix the boring things: business listings, service pages and the internal links nobody audits. Here's the exact order we work in.",
     category: "SEO",
     date: "2026-07-28",
+    updated: "2026-12-25",
+    related: [
+      { label: "Our SEO services", href: "/services/seo" },
+      { label: "Local SEO case studies", href: "/case-studies/category/local-seo" },
+    ],
     author: "Kishan Parmar",
-    metaTitle: "Local SEO Checklist for Ahmedabad Businesses — Race Digital",
+    metaTitle: "Local SEO Checklist for Small Businesses | Race Digital",
     metaDescription:
-      "The practical local SEO checklist Race Digital runs for Ahmedabad businesses: listings, service pages, internal links and the tracking that proves it worked.",
+      "The practical local SEO checklist we run for small businesses: listings, service pages, internal links and the tracking that proves it worked.",
     body: [
       {
         heading: "Start with what already ranks",
@@ -43,15 +52,15 @@ export const posts: BlogPost[] = [
       {
         heading: "Fix the listings nobody owns",
         paragraphs: [
-          "Google Business Profile, Justdial, Sulekha, the industry directories — half of them carry an old phone number or a closed address. Every mismatch costs you trust in local packs.",
-          "We build one source of truth for name, address, hours and categories, then push it everywhere before we spend a rupee on content.",
+          "Google Business Profile, Bing Places, Apple Business Connect, Yelp, the industry directories — half of them carry an old phone number or a closed address. Every mismatch costs you trust in local packs.",
+          "We build one source of truth for name, address, hours and categories, then push it everywhere before we spend anything on content.",
         ],
       },
       {
         heading: "One page per service, written like a human",
         paragraphs: [
           "A single 'Services' page trying to rank for six things will rank for none of them. Split them, give each one a real intro, real proof points, and a real next step.",
-          "Then link them to each other from the body copy, not just the footer. Internal links are the most under-used lever in Indian SMB sites.",
+          "Then link them to each other from the body copy, not just the footer. Internal links are the most under-used lever on small business sites.",
         ],
       },
     ],
@@ -59,32 +68,107 @@ export const posts: BlogPost[] = [
   {
     slug: "cut-wasted-google-ads-spend",
     image: ppcImg,
-    title: "Where your Google Ads budget quietly leaks every month",
+    title: "Google Ads audit checklist: 10 checks that find wasted spend",
     excerpt:
-      "Four audits later, the same five leaks show up: broad match without guardrails, no negatives, unsegmented brand, ignored search terms and untracked calls.",
+      "The checks we run on a Google Ads account, in order, and what to do when one fails. You can do most of them yourself in an afternoon.",
     category: "PPC",
     date: "2026-07-12",
+    updated: "2026-12-25",
     author: "Ritesh Priyankar",
-    metaTitle: "Where Google Ads Budget Leaks — PPC Notes | Race Digital",
+    metaTitle: "Google Ads Audit Checklist: 10 Checks | Race Digital",
     metaDescription:
-      "The five recurring leaks we find in Google Ads accounts — broad match, missing negatives, brand blending, ignored search terms and untracked calls.",
+      "A 10-step Google Ads audit checklist: conversion tracking, search terms, brand split, Performance Max, locations and budget, with the fix for each problem.",
+    related: [
+      { label: "Get a free audit of your account", href: "/contact" },
+      { label: "Google Ads management", href: "/services/ppc" },
+      { label: "Google Ads for UK businesses", href: "/services/google-ads-uk" },
+      { label: "How Albionshire cut ad spend by 81%", href: "/case-studies/google-ads-albionshire" },
+    ],
     body: [
       {
-        heading: "Broad match without a leash",
+        heading: "Before you start",
         paragraphs: [
-          "Broad match isn't the villain — broad match with no negative list and no audience signal is. Give the algorithm conversion data worth learning from, or it will spend your budget learning the wrong lesson.",
+          "Set the date range to the last 90 days, or longer if the account is small. Short ranges make normal ups and downs look like problems.",
+          "Work through the checks in order. Tracking comes first, because every other number in the account depends on it.",
         ],
       },
       {
-        heading: "Brand and non-brand in one campaign",
+        heading: "1. Is conversion tracking counting the right things?",
         paragraphs: [
-          "When brand terms sit alongside generic ones, your ROAS looks great and your growth stalls. Split them so you can see what new demand actually costs.",
+          "Open Goals and look at every action marked as primary. These are what Google's bidding works towards. Page views, time on site and button clicks should not be there.",
+          "Then test it. Submit your own form or place a test order and check it is counted once. Double counting makes a losing account look profitable.",
+          "Fix: keep real leads and sales as primary, and set everything else to secondary.",
         ],
       },
       {
-        heading: "Calls you never counted",
+        heading: "2. Are phone calls being counted?",
         paragraphs: [
-          "For most service businesses in Ahmedabad, the conversion is a phone call. If calls aren't tracked as conversions, every optimisation decision is made on a fraction of the truth.",
+          "For many service businesses the phone call is the conversion. If calls aren't tracked, the campaigns that drive them look like waste and get cut.",
+          "Fix: track calls from ads and from the website, and only count calls longer than a sensible minimum, such as 60 seconds.",
+        ],
+      },
+      {
+        heading: "3. What did people actually search for?",
+        paragraphs: [
+          "Open the search terms report and sort by cost. Read the top 50. You're looking for searches you would never choose to pay for: jobs, free, DIY, other companies' names and services you don't offer.",
+          "Fix: add those words as negative keywords, and check again every week. This is often the quickest saving in the account.",
+        ],
+      },
+      {
+        heading: "4. Is broad match running without limits?",
+        paragraphs: [
+          "Broad match can work well when the account has reliable conversion data and a solid negative list. Without them, it spends your budget learning the wrong lesson.",
+          "Fix: if you have few conversions, start with exact and phrase match. Add broad match later as a separate test.",
+        ],
+      },
+      {
+        heading: "5. Is brand mixed with everything else?",
+        paragraphs: [
+          "People who search for your business name were probably going to find you anyway. When brand and non-brand sit in one campaign, the average looks great and hides what a new customer really costs.",
+          "Fix: put brand in its own campaign and judge non-brand on its own numbers.",
+        ],
+      },
+      {
+        heading: "6. Which campaigns have never produced a sale?",
+        paragraphs: [
+          "List every campaign with its spend and conversions. Look for the ones that have spent several times your target cost per sale with nothing to show for it.",
+          "When we looked at Albionshire Diagnostics' account history, two campaigns had spent £1,467 without a single recorded conversion. They were part of a set of 11. We relaunched with 2.",
+          "Fix: pause them and move the budget to the campaigns that already sell.",
+        ],
+      },
+      {
+        heading: "7. Is Performance Max spending where you think it is?",
+        paragraphs: [
+          "Performance Max can lean on your brand searches and on cheap display placements, then report a healthy total. Check the channel and search term insights to see where results come from.",
+          "Fix: exclude your brand terms if you run a separate brand campaign, and split products by margin or best sellers instead of putting the whole catalogue in one place.",
+        ],
+      },
+      {
+        heading: "8. Are your ads showing in the right places?",
+        paragraphs: [
+          "Check the location settings. The default option includes people who have only shown interest in your area, so a local business can end up paying for clicks from another country.",
+          "Fix: switch to people in or regularly in your locations, then check the location report for anything odd.",
+        ],
+      },
+      {
+        heading: "9. Do your landing pages match the search?",
+        paragraphs: [
+          "Click your own top ads on a phone. Does the page repeat what the person searched for? Can you see the price, the proof and the next step without scrolling far? If every ad goes to the homepage, that is your problem.",
+          "Fix: give each main service or product group its own page, starting with the one that spends the most.",
+        ],
+      },
+      {
+        heading: "10. Has anyone been in the account lately?",
+        paragraphs: [
+          "Open the change history. If an agency manages the account and there are only a few changes in the last 90 days, ask what you're paying for. Look for work on search terms, ads and budgets, not only automatic changes.",
+          "Fix: agree on a weekly routine and ask for a monthly report that says what changed and why.",
+        ],
+      },
+      {
+        heading: "What to fix first",
+        paragraphs: [
+          "Fix tracking before anything else. Then add negative keywords, pause what has never sold, and separate brand from non-brand. Those four steps usually show you what the account is really doing.",
+          "After that, give the changes two to four weeks before you judge them. If you'd like a second pair of eyes, we audit accounts for free and you keep the findings.",
         ],
       },
     ],

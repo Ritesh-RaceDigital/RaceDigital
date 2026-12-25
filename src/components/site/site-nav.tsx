@@ -2,11 +2,11 @@ import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 
 import { Logo } from "./logo";
-import { services } from "@/lib/services-content";
+import { primaryServices, specialistServices } from "@/lib/services-content";
 
 const pageLinks = [
-  { label: "About", to: "/about" as const },
   { label: "Services", to: "/services" as const },
+  { label: "About", to: "/about" as const },
   { label: "Industries", to: "/industries" as const },
   { label: "Team", to: "/team" as const },
   { label: "Case studies", to: "/case-studies" as const },
@@ -47,13 +47,6 @@ export function SiteNav() {
         </Link>
 
         <nav className="hidden items-center gap-7 lg:flex">
-          <Link
-            to="/about"
-            className="link-draw text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
-          >
-            About
-          </Link>
-
           <div className="group relative">
             <Link
               to="/services"
@@ -63,12 +56,24 @@ export function SiteNav() {
             </Link>
             <div className="invisible absolute left-1/2 top-full z-50 w-64 -translate-x-1/2 pt-4 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
               <ul className="rounded-2xl border border-border bg-background p-2 shadow-[0_30px_60px_-40px_rgba(0,0,0,0.45)]">
-                {services.map((s) => (
+                {primaryServices.map((s) => (
                   <li key={s.slug}>
                     <Link
                       to="/services/$slug"
                       params={{ slug: s.slug }}
-                      className="block rounded-xl px-4 py-2.5 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+                      className="block rounded-xl px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-secondary"
+                    >
+                      {s.nav}
+                    </Link>
+                  </li>
+                ))}
+                <li aria-hidden="true" className="mx-4 my-2 h-px bg-border" />
+                {specialistServices.map((s) => (
+                  <li key={s.slug}>
+                    <Link
+                      to="/services/$slug"
+                      params={{ slug: s.slug }}
+                      className="block rounded-xl px-4 py-2 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
                     >
                       {s.nav}
                     </Link>
@@ -77,6 +82,13 @@ export function SiteNav() {
               </ul>
             </div>
           </div>
+
+          <Link
+            to="/about"
+            className="link-draw text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+          >
+            About
+          </Link>
 
           <Link
             to="/industries"
@@ -153,12 +165,12 @@ export function SiteNav() {
             </Link>
           ))}
           <ul className="border-b border-border py-3">
-            {services.map((s) => (
+            {[...primaryServices, ...specialistServices].map((s) => (
               <li key={s.slug}>
                 <Link
                   to="/services/$slug"
                   params={{ slug: s.slug }}
-                  className="block py-2 text-sm text-muted-foreground"
+                  className={`block py-2 text-sm ${s.primary ? "font-semibold text-foreground" : "text-muted-foreground"}`}
                 >
                   {s.nav}
                 </Link>

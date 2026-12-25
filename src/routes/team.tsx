@@ -15,12 +15,12 @@ import { leadership, team, teamValues } from "@/lib/team-content";
 const founderStats = [
   { to: 2, suffix: "+", label: "Years in business" },
   { to: 50, suffix: "+", label: "Clients served" },
-  { to: 8, label: "Service lines" },
+  { to: 4, label: "Core services" },
 ];
 
-const title = "Meet the Team — Race Digital, Ahmedabad";
+const title = "Meet the Team | Race Digital";
 const description =
-  "The strategists, marketers, designers and analysts behind Race Digital in Ahmedabad — small pods, senior hands, and work you can trace back to a number.";
+  "The strategists, marketers, designers and analysts behind Race Digital: small pods, senior hands, and work you can trace back to a number.";
 
 export const Route = createFileRoute("/team")({
   head: () => ({
@@ -49,7 +49,7 @@ function TeamPage() {
         accent="answers its own emails."
         intro="No account-manager relay race. The people who plan your growth are the ones building the campaigns, writing the pages and reading the numbers on Monday morning."
         bullets={[
-          "Eight specialists, one room in Makarba",
+          "Eight specialists in one office",
           "Senior hands on every account",
           "You always know who did the work",
         ]}

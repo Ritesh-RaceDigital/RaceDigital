@@ -30,7 +30,7 @@ const sections = [
   {
     heading: "What we collect",
     body: [
-      "When you submit our contact form, we collect the personal data you provide: name, phone or WhatsApp number, email address (if given), the service you're enquiring about, and your message.",
+      "When you submit our contact form, we collect the personal data you provide: name, email address, country, phone or WhatsApp number (if given), monthly budget (if given), the service you're enquiring about, and your message.",
       "We also collect standard technical data through normal website operation — pages visited and general browser/device information — used only to keep the site working and secure.",
     ],
   },

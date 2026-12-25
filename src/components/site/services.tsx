@@ -5,34 +5,39 @@ import { Reveal } from "./reveal";
 
 const groups = [
   {
-    label: "Get found",
-    aside: "Organic visibility that compounds.",
+    label: "Core services",
+    aside: "What most clients hire us for.",
     items: [
+      {
+        title: "Google Ads",
+        slug: "ppc",
+        note: "Search, Shopping and Performance Max campaigns that cut wasted spend and put your budget behind what sells.",
+      },
       {
         title: "SEO",
         slug: "seo",
-        note: "Get found online with expert SEO solutions. Complement it with engaging, user-friendly web designs optimized for all devices.",
+        note: "Technical fixes, content and links that get you found by people who are ready to buy.",
       },
       {
-        title: "AI Search Visibility Audit",
-        slug: "ai-search-visibility-audit",
-        note: "See how often AI assistants name your business and where you rank for non-brand searches, with a prioritised fix list.",
+        title: "Social Media",
+        slug: "social-media",
+        note: "Content calendar, posts, reels, scheduling and engagement, all handled for you.",
       },
       {
-        title: "Link Building",
-        slug: "link-building",
-        note: "Strengthen your online presence with high-quality backlinks. Our tailored link-building strategies improve search rankings, boost traffic, and enhance your website's authority.",
+        title: "Website Development",
+        slug: "web-design",
+        note: "Fast WordPress, Shopify and custom websites, with SEO and tracking built in from day one.",
       },
     ],
   },
   {
-    label: "Get bought",
-    aside: "Paid media, measured in ROI.",
+    label: "Specialist services",
+    aside: "Add these when they fit.",
     items: [
       {
-        title: "PPC Advertising",
-        slug: "ppc",
-        note: "Maximize your ROI with targeted PPC campaigns. We create data-driven strategies to boost visibility, drive traffic, and deliver measurable results for your business.",
+        title: "Facebook & Instagram Ads",
+        slug: "paid-social-ads",
+        note: "Creative testing on a small budget first, then scaling the ads that bring in leads and sales.",
       },
       {
         title: "Google Ad Grants for Nonprofits",
@@ -40,25 +45,19 @@ const groups = [
         note: "Free Google Search ads for eligible nonprofits, revived and managed for volunteers, donors and program actions.",
       },
       {
-        title: "Paid Social Ads",
-        slug: "paid-social-ads",
-        note: "Reach your audience where they spend the most time. We craft targeted, engaging paid social ad campaigns that drive brand awareness, traffic, and measurable results.",
-      },
-    ],
-  },
-  {
-    label: "Build it",
-    aside: "The assets everything else runs on.",
-    items: [
-      {
         title: "Content Marketing",
         slug: "content-marketing",
-        note: "Engage your audience with impactful content marketing strategies. We create, optimize, and distribute high-quality content that builds brand authority, drives traffic, and boosts conversions.",
+        note: "Guides, landing pages and articles planned around what your customers search for.",
       },
       {
-        title: "Web Design",
-        slug: "web-design",
-        note: "Create stunning, user-friendly websites tailored to your brand. Our web design services focus on responsive layouts, seamless navigation, and an exceptional user experience.",
+        title: "Link Building",
+        slug: "link-building",
+        note: "Relevant links from real sites, earned through manual outreach.",
+      },
+      {
+        title: "AI Search Visibility Audit",
+        slug: "ai-search-visibility-audit",
+        note: "See how often AI assistants name your business and where you rank for non-brand searches, with a prioritised fix list.",
       },
     ],
   },
@@ -74,13 +73,13 @@ export function Services() {
           <Reveal>
             <p className="tag">what we do</p>
             <h2 className="display-lg mt-7 max-w-[18ch]">
-              Solutions that drive results.{" "}
-              <span className="text-muted-foreground">Eight disciplines, one team.</span>
+              Four core services.{" "}
+              <span className="text-muted-foreground">One team that runs them together.</span>
             </h2>
           </Reveal>
           <Reveal delay={90}>
             <p className="hand max-w-[250px] text-base">
-              Every project is tailored to deliver exceptional ROI — not a fixed package.
+              Every project is scoped around your goals, not a fixed package.
             </p>
           </Reveal>
         </div>

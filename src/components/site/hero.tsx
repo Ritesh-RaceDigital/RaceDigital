@@ -154,13 +154,13 @@ export function Hero() {
 
       <div className="relative mx-auto max-w-[1440px] px-5 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
         <p className="letter-in tag" style={{ animationDelay: "40ms" }}>
-          Performance marketing for SMBs worldwide · Ahmedabad studio
+          Digital marketing for the US, UK, Canada & Australia
         </p>
 
         <h1 className="display-xl mt-6 max-w-[20ch] -ml-[0.06em] lg:max-w-[calc(100vw-30rem)] lg:text-[clamp(2.75rem,5.6vw,5rem)] xl:max-w-[calc(100vw-44rem)] xl:text-[clamp(3.5rem,4.6vw,5.25rem)]">
-          <Letters text="Google Ads, SEO & web results for" />{" "}
+          <Letters text="Google Ads, SEO, social & websites for" />{" "}
           <span className="text-muted-foreground">
-            <Letters text="SMBs worldwide" />
+            <Letters text="small businesses" />
           </span>
         </h1>
 
@@ -173,8 +173,8 @@ export function Hero() {
             <span className="font-medium text-foreground">
               We turn clicks into customers.
             </span>{" "}
-            Data-led SEO, PPC, paid social and content — built for businesses that want
-            measurable returns, not vanity metrics.
+            One team for your ads, search rankings, social media and website, reporting on leads
+            and sales instead of vanity metrics.
           </p>
 
           <div
@@ -216,13 +216,18 @@ export function Hero() {
               </div>
               <p className="text-sm leading-snug">
                 <span className="font-medium text-foreground">{caseStudies.length} published case studies</span>
-                <span className="block text-muted-foreground">across SEO, Google Ads and paid social</span>
+                <span className="block text-muted-foreground">across Google Ads, SEO and paid social</span>
               </p>
             </div>
 
-            <p className="text-sm text-muted-foreground">
-              Every number on this page links to a case study with its source.
-            </p>
+            <a
+              href="https://clutch.co/profile/race-digital"
+              target="_blank"
+              rel="noreferrer"
+              className="link-draw text-sm font-medium"
+            >
+              Rated 5.0 on Clutch (2 reviews) →
+            </a>
           </Reveal>
         </div>
 

@@ -19,14 +19,15 @@ export const Route = createFileRoute("/services/$slug")({
         ],
       };
     }
-    const { metaTitle, metaDescription, nav } = loaderData.service;
+    const { metaTitle, metaDescription, nav, areaServed } = loaderData.service;
     const path = `/services/${params.slug}`;
     return {
       ...pageHead({ title: metaTitle, description: metaDescription, path }),
       scripts: [
         {
           type: "application/ld+json",
-          children: JSON.stringify(serviceLd({ name: nav, description: metaDescription, path })),
+          children: JSON.stringify(serviceLd({ name: nav, description: metaDescription, path, areaServed }),
+          ),
         },
         {
           type: "application/ld+json",

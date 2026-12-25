@@ -18,13 +18,15 @@ const columns = [
   {
     title: "Services",
     links: [
+      { label: "Google Ads", href: "/services/ppc" },
+      { label: "Google Ads UK", href: "/services/google-ads-uk" },
       { label: "SEO", href: "/services/seo" },
-      { label: "PPC advertising", href: "/services/ppc" },
-      { label: "Paid social ads", href: "/services/paid-social-ads" },
+      { label: "Social media", href: "/services/social-media" },
+      { label: "Website development", href: "/services/web-design" },
+      { label: "Facebook & Instagram ads", href: "/services/paid-social-ads" },
+      { label: "Google Ad Grants", href: "/services/google-ad-grants-nonprofits" },
       { label: "Content marketing", href: "/services/content-marketing" },
       { label: "Link building", href: "/services/link-building" },
-      { label: "Web design", href: "/services/web-design" },
-      { label: "Google Ad Grants", href: "/services/google-ad-grants-nonprofits" },
       { label: "AI search audit", href: "/services/ai-search-visibility-audit" },
     ],
   },
@@ -42,6 +44,7 @@ const socials = [
   { label: "Instagram", href: "https://www.instagram.com/theracedigital/" },
   { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61573025625154" },
   { label: "LinkedIn", href: "https://www.linkedin.com/company/racedigital/" },
+  { label: "Clutch", href: "https://clutch.co/profile/race-digital" },
 ];
 
 export function SiteFooter() {
@@ -52,8 +55,8 @@ export function SiteFooter() {
           <div>
             <Logo className="h-9" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              A digital marketing agency in Makarba, Ahmedabad — SEO, PPC, paid social, content
-              and web design built to deliver measurable ROI.
+              Google Ads, SEO, social media and website development for small businesses in the US,
+              UK, Canada and Australia.
             </p>
           </div>
 

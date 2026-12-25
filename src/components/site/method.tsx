@@ -16,7 +16,7 @@ const steps = [
   {
     day: "Day 4",
     title: "One page of strategy",
-    body: "What we're betting on, what we're stopping, and what a good month looks like in rupees. One page. Always.",
+    body: "What we're betting on, what we're stopping, and what a good month looks like in numbers. One page. Always.",
     dot: "bg-g-yellow",
   },
   {

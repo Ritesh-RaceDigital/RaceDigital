@@ -8,9 +8,9 @@ import { Reveal } from "@/components/site/reveal";
 import { FinalCta } from "@/components/site/final-cta";
 import { posts, formatPostDate, getReadTime } from "@/lib/blog-content";
 
-const title = "Digital Marketing Blog — Race Digital, Ahmedabad";
+const title = "Digital Marketing Blog | Race Digital";
 const description =
-  "Practical notes on SEO, Google Ads, paid social, content and web design from the Race Digital team in Ahmedabad. No fluff, just what we run for clients.";
+  "Practical notes on SEO, Google Ads, paid social, content and web design from the Race Digital team. No fluff, just what we run for clients.";
 
 export const Route = createFileRoute("/blog/")({
   head: () => ({

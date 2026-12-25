@@ -11,9 +11,9 @@ import { Awards } from "@/components/site/awards";
 import { Voices } from "@/components/site/voices";
 import studio from "@/assets/studio.webp";
 
-const title = "About Race Digital | Google Ads & SEO Agency in Ahmedabad";
+const title = "About Race Digital | Google Ads & SEO Agency";
 const description =
-  "Meet the team behind Race Digital's Google Ads, SEO and web design work. Small team, named account lead, transparent reporting. Based in Ahmedabad, India.";
+  "Meet the team behind Race Digital's Google Ads, SEO, social and web work. Small team, named account lead, transparent reporting. Based in Ahmedabad, India.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -36,8 +36,8 @@ export const Route = createFileRoute("/about")({
 const stats = [
   { to: 50, suffix: "+", label: "Satisfied clients" },
   { to: 2, suffix: "+", label: "Years in business" },
-  { to: 8, label: "Core service lines" },
-  { to: 190, suffix: "%", label: "Best traffic lift delivered" },
+  { to: 4, label: "Core services" },
+  { to: 376, suffix: "%", label: "Organic user growth for Air Riderz" },
 ];
 
 const beliefs = [
@@ -75,7 +75,7 @@ function AboutPage() {
         accent="grown in Ahmedabad."
         intro="Race Digital started with a simple frustration: too many businesses were paying for marketing they couldn't measure. We built the agency we wished existed — sharp on strategy, honest with numbers, and genuinely invested in what happens after the click."
         bullets={[
-          "SEO, PPC, paid social, content and web under one roof",
+          "Google Ads, SEO, social media and websites under one roof",
           "Clients across F&B, automotive, hospitality and D2C",
           "Reporting written for owners, not for analysts",
         ]}

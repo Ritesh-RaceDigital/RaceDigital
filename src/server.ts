@@ -91,6 +91,9 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   "/reputation-management": "/services",
   "/about-us": "/about",
   "/portfolio": "/case-studies",
+  "/services/website-development": "/services/web-design",
+  "/services/google-ads": "/services/ppc",
+  "/blog/seo-checklist-for-ahmedabad-businesses": "/blog/local-seo-checklist",
 };
 
 /** Returns a 301 when the path has a trailing slash or is a legacy URL; otherwise null. */

@@ -9,6 +9,9 @@ import { SITE_URL } from "@/lib/seo";
 
 const BASE_URL = SITE_URL;
 
+// Date of the last real content change to the static pages. Update it when you edit them.
+const PAGES_UPDATED = "2026-12-25";
+
 interface SitemapEntry {
   path: string;
   lastmod?: string;
@@ -21,11 +24,12 @@ export const Route = createFileRoute("/sitemap.xml")({
     handlers: {
       GET: async () => {
         const entries: SitemapEntry[] = [
-          { path: "/", changefreq: "weekly", priority: "1.0" },
-          { path: "/about", changefreq: "monthly", priority: "0.8" },
-          { path: "/services", changefreq: "monthly", priority: "0.9" },
+          { path: "/", lastmod: PAGES_UPDATED, changefreq: "weekly", priority: "1.0" },
+          { path: "/about", lastmod: PAGES_UPDATED, changefreq: "monthly", priority: "0.8" },
+          { path: "/services", lastmod: PAGES_UPDATED, changefreq: "monthly", priority: "0.9" },
           ...services.map((s) => ({
             path: `/services/${s.slug}`,
+            lastmod: s.updated,
             changefreq: "monthly" as const,
             priority: "0.8",
           })),
@@ -45,11 +49,11 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/blog", changefreq: "weekly", priority: "0.8" },
           ...posts.map((p) => ({
             path: `/blog/${p.slug}`,
-            lastmod: p.date,
+            lastmod: p.updated ?? p.date,
             changefreq: "yearly" as const,
             priority: "0.6",
           })),
-          { path: "/contact", changefreq: "yearly", priority: "0.7" },
+          { path: "/contact", lastmod: PAGES_UPDATED, changefreq: "yearly", priority: "0.7" },
           { path: "/privacy-policy", changefreq: "yearly", priority: "0.3" },
           { path: "/terms", changefreq: "yearly", priority: "0.3" },
         ];

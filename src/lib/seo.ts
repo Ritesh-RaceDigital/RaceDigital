@@ -23,6 +23,10 @@ type PageSeo = {
   image?: string;
 };
 
+/** Main markets, as ISO country codes. */
+const MARKETS = ["US", "GB", "CA", "AU"];
+const countries = (codes: string[]) => codes.map((name) => ({ "@type": "Country", name }));
+
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 /** Builds the meta + canonical link pair for a leaf route. */
@@ -101,21 +105,24 @@ export function organizationLd() {
         closes: "19:00",
       },
     ],
-    // Add the Clutch, Google Business Profile and Upwork profile URLs here once confirmed.
+    // Add the Google Business Profile and Upwork profile URLs here once confirmed.
     sameAs: [
+      "https://clutch.co/profile/race-digital",
       "https://www.linkedin.com/company/racedigital/",
       "https://www.instagram.com/theracedigital/",
       "https://www.facebook.com/profile.php?id=61573025625154",
     ],
-    // Serves clients worldwide (not limited to specific countries).
-    areaServed: "Worldwide",
+    areaServed: countries(MARKETS),
     knowsAbout: [
-      "Search engine optimisation",
+      "Google Ads",
       "Pay per click advertising",
+      "Search engine optimisation",
+      "Social media management",
       "Paid social advertising",
+      "Website design",
+      "Website development",
       "Content marketing",
       "Link building",
-      "Web design",
     ],
   };
 }
@@ -124,10 +131,12 @@ export function serviceLd({
   name,
   description,
   path,
+  areaServed,
 }: {
   name: string;
   description: string;
   path: string;
+  areaServed?: string;
 }) {
   return {
     "@context": "https://schema.org",
@@ -136,9 +145,10 @@ export function serviceLd({
     description,
     serviceType: name,
     url: `${SITE_URL}${path}`,
-    areaServed: "Worldwide",
+    areaServed: countries(areaServed ? [areaServed] : MARKETS),
     provider: {
       "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
       name: ORG.name,
       url: SITE_URL,
       telephone: ORG.phone,

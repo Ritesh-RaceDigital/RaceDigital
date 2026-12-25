@@ -50,7 +50,7 @@ export const caseStudyCategories: CaseStudyCategory[] = [
     title: "Google Ads case studies:",
     accent: "spend that pays for itself.",
     intro:
-      "Search, Shopping and remarketing campaigns rebuilt around profitable intent, with tracking that shows exactly what each rupee returned.",
+      "Search, Shopping and remarketing campaigns rebuilt around profitable intent, with tracking that shows exactly what the spend returned.",
     matchService: "ppc",
   },
   {

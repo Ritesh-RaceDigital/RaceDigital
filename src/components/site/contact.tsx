@@ -11,11 +11,19 @@ import { Reveal } from "./reveal";
 const WEB3FORMS_ACCESS_KEY = "aaab441b-dfac-4bf3-862d-cb05cf433d79";
 
 const interests = [
+  "Google Ads",
   "SEO",
-  "PPC advertising",
-  "Paid social ads",
-  "Content marketing",
-  "Web design",
+  "Social media",
+  "Website development",
+  "Something else",
+  "Not sure yet",
+];
+
+const budgets = [
+  "Under $1,000",
+  "$1,000 – $3,000",
+  "$3,000 – $10,000",
+  "Over $10,000",
   "Not sure yet",
 ];
 
@@ -81,7 +89,7 @@ export function Contact() {
         {/* meta strip */}
         <Reveal className="hairline flex flex-wrap items-baseline justify-between gap-4 pt-6">
           <p className="tag">contact us</p>
-          <p className="tag">ahmedabad · ist (utc+5:30)</p>
+          <p className="tag">reply within one working day</p>
         </Reveal>
 
         <div className="mt-14 grid gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
@@ -185,25 +193,54 @@ export function Contact() {
                 <div className="mt-10 grid gap-9 sm:grid-cols-2">
                   <label className="block">
                     <span className="tag">01 / name</span>
-                    <input required name="name" placeholder="Rahul Mehta" className={field} />
+                    <input required name="name" autoComplete="name" placeholder="Jane Smith" className={field} />
                   </label>
                   <label className="block">
-                    <span className="tag">02 / phone or whatsapp</span>
-                    <input required name="phone" placeholder="+91" className={field} />
-                  </label>
-                  <label className="block sm:col-span-2">
-                    <span className="tag">03 / email (optional)</span>
+                    <span className="tag">02 / email</span>
                     <input
+                      required
                       type="email"
                       name="email"
+                      autoComplete="email"
                       placeholder="you@company.com"
                       className={field}
                     />
                   </label>
+                  <label className="block">
+                    <span className="tag">03 / country</span>
+                    <input
+                      required
+                      name="country"
+                      autoComplete="country-name"
+                      placeholder="United Kingdom"
+                      className={field}
+                    />
+                  </label>
+                  <label className="block">
+                    <span className="tag">04 / phone or whatsapp (optional)</span>
+                    <input
+                      type="tel"
+                      name="phone"
+                      autoComplete="tel"
+                      placeholder="+44"
+                      className={field}
+                    />
+                  </label>
+                  <label className="block sm:col-span-2">
+                    <span className="tag">05 / monthly budget in us$ (optional)</span>
+                    <select name="budget" defaultValue="" className={field}>
+                      <option value="">Choose a range</option>
+                      {budgets.map((b) => (
+                        <option key={b} value={b}>
+                          {b}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
                 </div>
 
                 <fieldset className="mt-11">
-                  <legend className="tag">04 / service you&apos;re interested in</legend>
+                  <legend className="tag">06 / service you&apos;re interested in</legend>
                   <div className="mt-5 flex flex-wrap gap-2.5">
                     {interests.map((t) => (
                       <button
@@ -223,7 +260,7 @@ export function Contact() {
                 </fieldset>
 
                 <label className="mt-11 block">
-                  <span className="tag">05 / explain your project</span>
+                  <span className="tag">07 / explain your project</span>
                   <textarea
                     required
                     name="message"

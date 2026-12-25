@@ -6,9 +6,9 @@ import { PageHero } from "@/components/site/page-hero";
 import { Contact } from "@/components/site/contact";
 import { Reveal } from "@/components/site/reveal";
 
-const title = "Get a Free Marketing Audit | Contact Race Digital, Ahmedabad";
+const title = "Get a Free Marketing Audit | Contact Race Digital";
 const description =
-  "Get a free audit of your Google Ads, SEO or website. Email info@racedigital.in or call +91 63536 63006. We reply in 1 working day. Studio in Makarba, Ahmedabad.";
+  "Get a free audit of your Google Ads, SEO or website. Email info@racedigital.in or call +91 63536 63006. We reply within 1 working day.";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -53,7 +53,7 @@ function ContactPage() {
   return (
     <PageShell>
       <PageHero
-        eyebrow="say hello · ahmedabad"
+        eyebrow="say hello"
         title="Let's talk about"
         accent="what growth should cost you."
         intro="Tell us where you are and where you want to be. We'll come back with an honest read on what's achievable, in what timeframe, and what it takes to get there."
