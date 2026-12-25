@@ -101,7 +101,7 @@ export const caseStudyCategories: CaseStudyCategory[] = [
     title: "AI search visibility case studies:",
     accent: "be the answer, not just a link.",
     intro:
-      "Audits of how AI assistants and Google treat a business, with every check evidenced and every fix prioritised.",
+      "Visits and sales from ChatGPT, and audits of how AI assistants and Google treat a business, with the evidence shown.",
     matchService: "ai-search-visibility-audit",
   },
 ];

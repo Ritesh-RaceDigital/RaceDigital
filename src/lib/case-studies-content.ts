@@ -49,6 +49,8 @@ import classicCarHireCoverImg from "@/assets/cases/classic-car-hire-cover.webp";
 import classicCarHireManagerImg from "@/assets/cases/classic-car-hire-ads-manager.webp";
 import classicCarHireVisitsImg from "@/assets/cases/classic-car-hire-daily-visits.webp";
 import classicCarHireAdsImg from "@/assets/cases/classic-car-hire-ads.webp";
+import albionshireChatgptVisitsImg from "@/assets/cases/albionshire-chatgpt-visits.webp";
+import albionshireChatgptSalesImg from "@/assets/cases/albionshire-chatgpt-sales.webp";
 import healthcareImg from "@/assets/cases/healthcare-clinic-network.webp";
 
 export type Comparison = { caption: string; head: string[]; rows: string[][]; note?: string };
@@ -749,6 +751,80 @@ export const caseStudies: CaseStudy[] = [
     metaTitle: "WordPress Malware Removal: 117 Spam Pages | Race Digital",
     metaDescription:
       "How Race Digital recovered a hacked WordPress site: 117 casino spam pages removed with 410 Gone, 0 malware after two scans and 0 Search Console issues.",
+  },
+  {
+    slug: "chatgpt-traffic-albionshire",
+    image: albionshireAdsCoverImg,
+    statsOnCover: true,
+    client: "Albionshire Diagnostics",
+    industry: "E-commerce",
+    location: "United Kingdom",
+    duration: "9 May – 24 Dec 2026",
+    headline: "How a UK online store's visits from ChatGPT grew",
+    accent: "3.5x in 2026.",
+    summary:
+      "Albionshire sells car diagnostic tools online. Its visits from ChatGPT rose from 240 to 842 between two equal 115-day periods. Those visitors stayed twice as long, and the later period brought £2,302 in sales.",
+    challenge: [
+      "Choosing a car diagnostic tool is confusing. Buyers need to know which one works with their make, model and fault, which is just the kind of question people now ask ChatGPT.",
+      "Albionshire (albionshire.co.uk) already had useful repair guides, but duplicate pages, thin category content and technical errors were holding the site back.",
+    ],
+    approach: [
+      {
+        title: "Fixed what search tools read",
+        note: "We worked through duplicate addresses, broken links, page errors and faulty structured data.",
+      },
+      {
+        title: "Built fuller category pages",
+        note: "We expanded product categories, so each page says clearly which vehicles and jobs the tools are for.",
+      },
+      {
+        title: "Kept improving the guides",
+        note: "We rewrote titles, descriptions and headings on the repair guides that answer specific faults.",
+      },
+      {
+        title: "Tracked ChatGPT separately",
+        note: "We measure ChatGPT as its own source in Google Analytics, from the visit through to the order.",
+      },
+    ],
+    results: [
+      { value: "3.5x", label: "Visits from ChatGPT (240 to 842)" },
+      { value: "£2,302", label: "Sales from ChatGPT visits, 1 Sep – 24 Dec 2026" },
+      { value: "2x", label: "Average time on site (32 to 64 seconds)" },
+      { value: "59.5%", label: "Engaged visits, up from 43.8%" },
+    ],
+    outcome: [
+      "ChatGPT is still a small channel for Albionshire, at 3% of visits. But it now sends steady buyers, and its visits led to a tracked key action more often than visits from Google search: 6.8% against 4.4%.",
+      "More people are using ChatGPT to shop, so we don't claim all of this growth. What we can show is the work, the timing and the sales.",
+    ],
+    comparison: {
+      caption: "Visits from ChatGPT, two equal 115-day periods",
+      head: ["Measure", "9 May – 31 Aug 2026", "1 Sep – 24 Dec 2026"],
+      rows: [
+        ["Visits", "240", "842"],
+        ["Engaged visits", "105", "501"],
+        ["Engagement rate", "43.8%", "59.5%"],
+        ["Average time on site", "32 seconds", "1 minute 4 seconds"],
+      ],
+      note: "Sales can't be compared, because sales were not being recorded in Analytics before September 2026.",
+    },
+    gallery: [
+      { src: albionshireChatgptVisitsImg, caption: "Google Analytics: daily visits from ChatGPT, 9 May to 24 December 2026", width: 1399, height: 860 },
+      { src: albionshireChatgptSalesImg, caption: "Google Analytics: key events and sales from ChatGPT visits, 1 September to 24 December 2026", width: 1568, height: 386 },
+    ],
+    source:
+      "Source: Albionshire Google Analytics 4, session source chatgpt.com. Visits are sessions. The first part of the SEO work ran from 21 April to 24 July 2026 and restarted in autumn.",
+    snapshot: {
+      start: "9 May 2026",
+      duration: "Two 115-day periods",
+      channels: "SEO, content, AI search",
+      source: "Google Analytics 4",
+    },
+    published: "2026-12-26",
+    modified: "2026-12-26",
+    serviceSlugs: ["ai-search-visibility-audit", "seo"],
+    metaTitle: "ChatGPT Traffic Case Study: 3.5x Visits | Race Digital",
+    metaDescription:
+      "How visits from ChatGPT to UK store Albionshire grew from 240 to 842 in 2026 and brought £2,302 in sales, with Google Analytics screenshots.",
   },
   {
     slug: "search-ai-visibility-audit",

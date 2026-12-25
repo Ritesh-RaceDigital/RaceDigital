@@ -956,7 +956,13 @@ export const services: ServiceContent[] = [
   },
   {
     slug: "ai-search-visibility-audit",
-    proofSlugs: ["search-ai-visibility-audit"],
+    updated: "2026-12-26",
+    proofSlugs: ["chatgpt-traffic-albionshire", "search-ai-visibility-audit"],
+    related: [
+      { label: "Outsource AEO to India: prices and process", href: "/services/outsource-aeo-services-to-india" },
+      { label: "SEO services for small businesses", href: "/services/seo" },
+      { label: "AEO and GEO case studies", href: "/case-studies/category/ai-visibility" },
+    ],
     nav: "AI Search Visibility Audit",
     eyebrow: "aeo · geo · ai search",
     title: "AI search visibility audit:",
@@ -1019,7 +1025,7 @@ export const services: ServiceContent[] = [
       },
       {
         q: "Can you also implement the fixes?",
-        a: "Yes. We can hand the list to your team or work through it with you.",
+        a: "Yes. We can hand the list to your team or do the work for you each month, from US$250, £200, C$350 or A$375.",
       },
     ],
     metaTitle: "AI Search Visibility (AEO/GEO) Audit | Race Digital",
@@ -1173,6 +1179,211 @@ export const services: ServiceContent[] = [
     metaTitle: "Google Ads Agency for UK Businesses | Race Digital",
     metaDescription:
       "Google Ads and PPC management for UK businesses. From £200 a month. One retailer went from 293% to 1,507% ROAS. Get a free audit.",
+  },
+  {
+    slug: "outsource-aeo-services-to-india",
+    parent: "ai-search-visibility-audit",
+    updated: "2026-12-26",
+    proofSlugs: ["chatgpt-traffic-albionshire", "search-ai-visibility-audit"],
+    proofHeading: "What AI search has done for real clients.",
+    nav: "Outsource AEO to India",
+    eyebrow: "outsource aeo and ai seo to india",
+    title: "Outsource AEO to India",
+    accent: "and get found in ChatGPT.",
+    intro:
+      "Your customers now ask ChatGPT and Google's AI who to buy from. We help you show up in those answers, from India, at a price a small business can manage. You see every check, every change and every visit it brings.",
+    bullets: [
+      "Tested on ChatGPT, Gemini, Perplexity and Copilot",
+      "Reported in visits and sales, not just mentions",
+      "You own every account and approve every page",
+    ],
+    aside: "Nobody can promise you the top spot in ChatGPT. We won't either.",
+    lead: {
+      heading: "AEO, GEO, AI SEO: what you're actually buying",
+      body: [
+        "Answer engine optimisation (AEO), generative engine optimisation (GEO) and AI SEO are names for the same job: getting your business named when someone asks an AI tool for a recommendation.",
+        "Most of that job is good SEO. AI tools lean on pages they can read, facts that agree everywhere, and mentions on sites they trust. So be careful with anyone selling AEO as a secret file or a one-off trick.",
+        "For Albionshire, a UK online store, visits from ChatGPT grew from 240 to 842 between two equal 115-day periods in 2026. The later visits brought £2,302 in sales.",
+      ],
+    },
+    offeringsHeading: "What you can hand over",
+    offeringsAside: "Give us the work. Keep the decisions.",
+    offerings: [
+      {
+        title: "AI visibility check",
+        note: "We ask AI tools the questions your buyers ask, in your country, and record who gets named. You get a screenshot of every answer.",
+      },
+      {
+        title: "Pages that answer buyers",
+        note: "Clear service, product, price and comparison pages in UK, US, Canadian or Australian English. You approve them before they go live.",
+      },
+      {
+        title: "Technical fixes",
+        note: "We make sure search engines and AI tools can open, read and understand your pages.",
+      },
+      {
+        title: "Facts that match everywhere",
+        note: "We correct your name, address, services and prices wherever they disagree, because AI tools repeat what they find.",
+      },
+      {
+        title: "Mentions on other sites",
+        note: "Directories, review sites and relevant articles. You see every one.",
+      },
+      {
+        title: "Monthly report",
+        note: "The same questions asked again, plus visits, enquiries and sales from AI tools in your own Analytics.",
+      },
+    ],
+    reasonsHeading: "Why hand it to us",
+    reasons: [
+      {
+        title: "Measured in sales",
+        note: "We track what AI visitors do on your site, down to orders and enquiries where your tracking allows it.",
+      },
+      {
+        title: "Evidence for every claim",
+        note: "For one tour operator we logged 192 AI answers and 120 Google results, each with a screenshot.",
+      },
+      {
+        title: "SEO and AEO together",
+        note: "The same fixes often help both, so you don't pay two teams to change the same page.",
+      },
+      {
+        title: "A small team you'll know",
+        note: "You deal with the people doing the work, not a rotating account manager.",
+      },
+    ],
+    details: [
+      {
+        eyebrow: "What it costs",
+        heading: "AEO outsourcing prices, honestly",
+        table: {
+          head: ["Your country", "AEO starts at"],
+          rows: [
+            ["US", "US$250 a month"],
+            ["UK", "£200 a month"],
+            ["Canada", "C$350 a month"],
+            ["Australia", "A$375 a month"],
+          ],
+        },
+        items: [
+          {
+            title: "What others charge",
+            note: "In December 2026, the smallest AEO plans we found from Indian agencies ran from about US$199 to US$350 a month. Guides to US agency prices put small business plans at US$1,500 or more.",
+          },
+          {
+            title: "What moves the price",
+            note: "How many buyer questions we track, how many pages need work, and how many countries you sell in.",
+          },
+          {
+            title: "How we quote",
+            note: "A free audit first, then a fixed monthly fee in writing. If basic SEO should come first, we'll tell you.",
+          },
+        ],
+      },
+      {
+        eyebrow: "Your first 90 days",
+        heading: "What happens after you say yes",
+        items: [
+          {
+            title: "Weeks 1 and 2",
+            note: "We agree the questions your buyers ask, record today's AI answers and Google results, and set up tracking for AI visits.",
+          },
+          {
+            title: "Weeks 3 to 6",
+            note: "We fix pages AI tools can't read, correct facts that disagree, and improve your most important pages.",
+          },
+          {
+            title: "Weeks 7 to 12",
+            note: "We add missing answers and work on outside mentions, then ask the same questions again so you can compare.",
+          },
+        ],
+      },
+      {
+        eyebrow: "Before you hire anyone",
+        heading: "Five checks for any AEO agency",
+        items: [],
+        table: {
+          head: ["Ask them", "Good answer", "Warning sign"],
+          rows: [
+            ["Can you guarantee ChatGPT will recommend us?", "No, and here's why", "Yes, number one in 30 days"],
+            ["How will you measure it?", "The same questions every month, plus visits and sales", "A score you can't check"],
+            ["What will you change on our site?", "A list of pages, with reasons", "An llms.txt file and little else"],
+            ["Who writes the content?", "People, and you approve it", "Hundreds of AI pages a month"],
+            ["Who owns the accounts?", "You do", "They do, until you leave"],
+          ],
+        },
+      },
+      {
+        eyebrow: "Working hours",
+        heading: "How our hours fit yours",
+        intro:
+          "Our office hours are 10am to 7pm India time, Monday to Friday. Sales enquiries are open 24/7.",
+        table: {
+          head: ["You're in", "Our office hours in your time", "What that means"],
+          rows: [
+            [
+              "London",
+              "4:30am to 1:30pm (5:30am to 2:30pm in summer)",
+              "We're online for your whole morning",
+            ],
+            ["Perth", "12:30pm to 9:30pm", "We're online for your whole afternoon"],
+            [
+              "Sydney or Melbourne",
+              "2:30pm to 11:30pm (3:30pm to 12:30am in summer)",
+              "Calls in your mid to late afternoon",
+            ],
+            [
+              "New York or Toronto",
+              "11:30pm to 8:30am (12:30am to 9:30am in summer)",
+              "Work is done overnight. Calls are booked for your morning",
+            ],
+            [
+              "Los Angeles or Vancouver",
+              "8:30pm to 5:30am (9:30pm to 6:30am in summer)",
+              "Work is done overnight. Calls are booked in advance",
+            ],
+          ],
+        },
+        items: [],
+      },
+    ],
+    related: [
+      { label: "AI search visibility audit", href: "/services/ai-search-visibility-audit" },
+      { label: "Outsource SEO to India", href: "/services/outsource-seo-to-india" },
+      { label: "Outsource digital marketing to India: the full guide", href: "/services/outsource-digital-marketing-to-india" },
+      { label: "AEO and GEO case studies", href: "/case-studies/category/ai-visibility" },
+    ],
+    faqNote: "The questions careful buyers ask.",
+    faqs: [
+      {
+        q: "How do I get my business recommended by ChatGPT?",
+        a: "Make it easy to find and easy to trust. Publish pages that answer real buyer questions, keep your facts the same everywhere, collect genuine reviews and get mentioned on sites people in your industry use. If ChatGPT business profiles are available to you, claim yours too.",
+      },
+      {
+        q: "How much does it cost to outsource AEO to India?",
+        a: "Ours starts at US$250, £200, C$350 or A$375 a month. The smallest plans we found from other Indian agencies in December 2026 ran from about US$199 to US$350 a month.",
+      },
+      {
+        q: "Is it safe to outsource AEO to India?",
+        a: "Yes, if you keep control. Own your website, domain and Analytics, and add the agency as a user. Approve content before it's published, and ask to see every outside mention they build.",
+      },
+      {
+        q: "What's the difference between AEO, GEO and SEO?",
+        a: "SEO gets your pages found on Google. AEO and GEO get your business named in AI answers. They overlap a lot, and Google treats AEO and GEO for its own AI results as part of SEO.",
+      },
+      {
+        q: "How long does AEO take to work?",
+        a: "Usually months, not weeks. Some fixes show sooner, but AI answers change from day to day, so we compare the same questions over time instead of trusting one good result.",
+      },
+      {
+        q: "Can you guarantee we'll appear in ChatGPT?",
+        a: "No. Nobody controls what an AI tool says. We commit to the work, the evidence and a clear monthly report.",
+      },
+    ],
+    metaTitle: "Outsource AEO Services to India | Race Digital",
+    metaDescription:
+      "Outsource AEO and AI SEO to an Indian agency that reports visits and sales from ChatGPT. From US$250, £200, C$350 or A$375 a month.",
   },
   {
     slug: "outsource-seo-to-india",
@@ -1351,6 +1562,7 @@ export const services: ServiceContent[] = [
       },
     ],
     related: [
+      { label: "Outsource AEO to India", href: "/services/outsource-aeo-services-to-india" },
       {
         label: "SEO services for small businesses",
         href: "/services/seo",
@@ -2266,6 +2478,7 @@ export const services: ServiceContent[] = [
       },
     ],
     related: [
+      { label: "Outsource AEO to India", href: "/services/outsource-aeo-services-to-india" },
       {
         label: "Outsource Google Ads to India",
         href: "/services/outsource-google-ads-to-india",
