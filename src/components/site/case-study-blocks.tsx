@@ -3,7 +3,7 @@ import type { Comparison, MonthlySeries } from "@/lib/case-studies-content";
 /** Real HTML table (indexable, readable on mobile) for before/after comparisons. */
 export function ComparisonTable({ data }: { data: Comparison }) {
   return (
-    <figure>
+    <figure className="min-w-0">
       <div className="overflow-x-auto rounded-2xl border border-border bg-card">
         <table className="w-full text-left text-sm" style={{ minWidth: `${Math.max(32, data.head.length * 8)}rem` }}>
           <caption className="border-b border-border px-5 py-4 text-left font-display text-lg font-extrabold tracking-tight">
@@ -62,7 +62,7 @@ export function MonthlyChart({ data }: { data: MonthlySeries }) {
   const summary = data.points.map((p) => `${p.label}: ${fmt(p.value)}`).join(", ");
 
   return (
-    <figure>
+    <figure className="min-w-0">
       <h3 className="font-display text-lg font-extrabold tracking-tight">{data.title}</h3>
       {data.legend && (
         <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-xs text-muted-foreground">

@@ -32,6 +32,10 @@ import agfBeforeImg from "@/assets/cases/agf-before.webp";
 import agfAfterImg from "@/assets/cases/agf-after.webp";
 import agfRecoveryImg from "@/assets/cases/agf-recovery.webp";
 import albionshireOverviewImg from "@/assets/cases/albionshire-overview.webp";
+import albionshireAdsCoverImg from "@/assets/cases/albionshire-ads-cover.webp";
+import agfCoverImg from "@/assets/cases/agf-cover.webp";
+import malwareCoverImg from "@/assets/cases/malware-cover.webp";
+import visibilityAuditCoverImg from "@/assets/cases/visibility-audit-cover.webp";
 import albionshireSeoCoverImg from "@/assets/cases/albionshire-seo-cover.webp";
 import drywallSeoCoverImg from "@/assets/cases/drywall-seo-cover.webp";
 import albionshireSeoTrendImg from "@/assets/cases/albionshire-seo-trend.webp";
@@ -101,7 +105,8 @@ export type CaseStudy = {
 export const caseStudies: CaseStudy[] = [
   {
     slug: "google-ads-albionshire",
-    image: "/cases/google-ads-albionshire.svg",
+    image: albionshireAdsCoverImg,
+    statsOnCover: true,
     client: "Albionshire Diagnostics",
     industry: "E-commerce",
     location: "United Kingdom",
@@ -230,7 +235,8 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "google-ad-grants-american-go-foundation",
-    image: "/cases/google-ad-grants-american-go-foundation.svg",
+    image: agfCoverImg,
+    statsOnCover: true,
     client: "American Go Foundation",
     industry: "Nonprofit",
     location: "United States",
@@ -564,7 +570,8 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "wordpress-malware-recovery",
-    image: "/cases/wordpress-malware-recovery.svg",
+    image: malwareCoverImg,
+    statsOnCover: true,
     client: "US hospitality woodworking maker",
     anonymized: true,
     industry: "Manufacturing",
@@ -673,7 +680,8 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "search-ai-visibility-audit",
-    image: "/cases/search-ai-visibility-audit.svg",
+    image: visibilityAuditCoverImg,
+    statsOnCover: true,
     client: "Guatemala enduro motorcycle tour operator",
     anonymized: true,
     industry: "Travel & tourism",

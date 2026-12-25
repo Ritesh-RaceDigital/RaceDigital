@@ -123,12 +123,13 @@ function CaseStudyRoute() {
             <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/60 via-45% to-transparent to-85%" />
             <dl className="grid grid-cols-2 gap-x-5 gap-y-8 p-6 sm:p-8 md:p-12 lg:grid-cols-4 lg:gap-x-8">
               {study.results.map((r) => (
-                <div key={r.label} className="flex flex-col-reverse justify-end border-t-2 border-g-blue pt-4">
+                <div key={r.label} className="flex min-w-0 flex-col-reverse justify-end border-t-2 border-g-blue pt-4">
                   <dt className="mt-2 text-sm leading-snug text-white/90">
                     {r.label}
                     {r.was && ` (was ${r.was})`}
+                    {r.range && `, ${r.range}`}
                   </dt>
-                  <dd className="font-display text-[2.6rem] font-extrabold leading-none tracking-tight text-white md:text-[3.6rem]">
+                  <dd className="font-display text-[2.1rem] sm:text-[2.6rem] font-extrabold leading-none tracking-tight text-white md:text-[3.6rem]">
                     {r.value}
                   </dd>
                 </div>

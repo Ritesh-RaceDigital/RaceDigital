@@ -1,3 +1,4 @@
+import agfCoverImg from "@/assets/cases/agf-cover.webp";
 import seoImg from "@/assets/blog/seo.webp";
 import ppcImg from "@/assets/blog/ppc.webp";
 import landingImg from "@/assets/blog/landing.webp";
@@ -199,7 +200,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "google-ad-grants-guide",
-    image: "/cases/google-ad-grants-american-go-foundation.svg",
+    image: agfCoverImg,
     title: "Google Ad Grants: a practical guide for nonprofits",
     excerpt:
       "Who can get up to $10,000 a month in free Google Search ads, how to apply, the rules that get accounts suspended, and what results to expect.",
