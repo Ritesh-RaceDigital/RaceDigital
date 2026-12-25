@@ -959,6 +959,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-26",
     proofSlugs: ["chatgpt-traffic-albionshire", "search-ai-visibility-audit"],
     related: [
+      { label: "How to get your business on ChatGPT: 9 steps", href: "/blog/how-to-get-my-business-on-chatgpt" },
       { label: "Outsource AEO to India: prices and process", href: "/services/outsource-aeo-services-to-india" },
       { label: "SEO services for small businesses", href: "/services/seo" },
       { label: "AEO and GEO case studies", href: "/case-studies/category/ai-visibility" },
@@ -1349,6 +1350,7 @@ export const services: ServiceContent[] = [
       },
     ],
     related: [
+      { label: "How to get your business on ChatGPT: 9 steps", href: "/blog/how-to-get-my-business-on-chatgpt" },
       { label: "AI search visibility audit", href: "/services/ai-search-visibility-audit" },
       { label: "Outsource SEO to India", href: "/services/outsource-seo-to-india" },
       { label: "Outsource digital marketing to India: the full guide", href: "/services/outsource-digital-marketing-to-india" },

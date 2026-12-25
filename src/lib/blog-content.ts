@@ -1,4 +1,6 @@
 import agfCoverImg from "@/assets/cases/agf-cover.webp";
+import albionshireChatgptVisitsImg from "@/assets/cases/albionshire-chatgpt-visits.webp";
+import chatgptGuideImg from "@/assets/blog/chatgpt-guide.webp";
 import seoImg from "@/assets/blog/seo.webp";
 import ppcImg from "@/assets/blog/ppc.webp";
 import landingImg from "@/assets/blog/landing.webp";
@@ -33,11 +35,272 @@ export interface BlogSection {
   /** Number the list, for steps. */
   ordered?: boolean;
   table?: { head: string[]; rows: string[][] };
+  /** Interactive block shown before `after`. */
+  widget?: "answer-test";
+  figure?: { src: string; alt: string; caption: string; width: number; height: number };
+  /** The result a reader can check once the step is finished. */
+  outcome?: string;
   /** Paragraphs shown after the list or table. */
   after?: string[];
 }
 
 export const posts: BlogPost[] = [
+  {
+    slug: "how-to-get-my-business-on-chatgpt",
+    image: chatgptGuideImg,
+    title: "How to get your business on ChatGPT: 9 steps you can measure",
+    excerpt:
+      "Most guides give you a list of tips and no way to tell if they worked. Here each step ends with a result you can check, using OpenAI's own rules, published studies and real client numbers.",
+    category: "SEO",
+    date: "2026-12-26",
+    author: "Race Digital Team",
+    metaTitle: "How to Get Your Business on ChatGPT (2026) | Race Digital",
+    metaDescription:
+      "Nine steps to get your business on ChatGPT, each with a result you can check. Includes a 20-answer test, a 90-day scorecard and real client numbers.",
+    related: [
+      { label: "How a UK store's ChatGPT visits grew 3.5x", href: "/case-studies/chatgpt-traffic-albionshire" },
+      { label: "Get an AI search visibility audit", href: "/services/ai-search-visibility-audit" },
+      { label: "Outsource AEO to India: prices and 90-day plan", href: "/services/outsource-aeo-services-to-india" },
+      { label: "Ask us for a free ChatGPT check", href: "/contact" },
+    ],
+    sources: [
+      { label: "OpenAI: setting up your business on ChatGPT", href: "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt" },
+      { label: "OpenAI: overview of its crawlers", href: "https://developers.openai.com/api/docs/bots" },
+      { label: "OpenAI: ChatGPT search", href: "https://help.openai.com/en/articles/9237897-chatgpt-search" },
+      { label: "Rankry: 6,107 AI answers about local businesses, December 2026", href: "https://rankry.ai/blog/what-ai-cites-for-local-businesses/" },
+      { label: "Verlua: 240 AI answers, November 2026", href: "https://www.verlua.com/blog/ai-recommendations-local-business-study" },
+      { label: "Link Tech Solutions: 20 ChatGPT searches, September 2026", href: "https://linktechsolutions.io/insights/how-chatgpt-picks-local-businesses" },
+      { label: "Aloi Digital: 352 ChatGPT questions in Sicily, 2026", href: "https://aloidigital.com/en/blog/guides/how-to-rank-in-chatgpt" },
+      { label: "Search Engine Land: 12 prompts run 100 times each", href: "https://searchengineland.com/repeated-chatgpt-runs-brand-visibility-468552" },
+      { label: "Search Engine Journal: Ahrefs research on AI search myths", href: "https://www.searchenginejournal.com/ai-search-myths-debunked-ahrefs-spa/" },
+      { label: "Search Engine Journal: llms.txt study of 300,000 domains", href: "https://www.searchenginejournal.com/llms-txt-shows-no-clear-effect-on-ai-citations-based-on-300k-domains/561542/" },
+      { label: "Ahrefs: does schema increase AI citations?", href: "https://ahrefs.com/blog/schema-ai-citations/" },
+      { label: "Search Engine Land: ChatGPT sales across 94 online stores", href: "https://searchengineland.com/chatgpt-vs-non-branded-organic-search-conversions-470321" },
+      { label: "Search Engine Land: ChatGPT sales across 973 online stores", href: "https://searchengineland.com/llms-google-referral-conversion-study-463747" },
+    ],
+    body: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "To get your business on ChatGPT, let its search crawler read your website, claim your business profile where it's available, give each service its own clear page, and get listed on the sites ChatGPT already uses for your trade. Then measure it, because one good answer proves nothing.",
+          "You can't buy your way into its recommendations. OpenAI says there is no way to guarantee a top spot, and that advertising doesn't change ChatGPT's independent answers. Anyone selling you a guaranteed place is selling something that doesn't exist.",
+        ],
+      },
+      {
+        heading: "Why most advice on this disagrees",
+        paragraphs: [
+          "Ask where ChatGPT gets its local recommendations and you'll be told \"directories\" or \"your own website\", with a study to prove it. We read four from 2026, and they don't agree.",
+        ],
+        table: {
+          head: ["Study", "ChatGPT answers", "Business websites", "Directories"],
+          rows: [
+            ["Link Tech, Southern California", "20", "4% of sources", "85% of sources"],
+            ["Verlua, Sacramento area", "80", "67% of sources", "21% of sources"],
+            ["Rankry, Pennsylvania", "2,287", "Own site linked in 61% of answers that named the business", "In 43% of answers"],
+            ["Aloi Digital, Sicily", "352", "In 39% of answers", "In 56% of answers"],
+          ],
+        },
+        after: [
+          "They asked different questions, in different places, and counted differently. All four companies also sell this kind of work, and so do we.",
+          "So don't pick a side. You need a website ChatGPT can read and a presence on the sites it checks. Your own test, in step 1, will show which matters more for your business.",
+        ],
+      },
+      {
+        heading: "Step 1: Run the 20-answer test",
+        paragraphs: [
+          "Do this before you change anything. ChatGPT gives different answers to the same question. In one test, 12 questions were asked 100 times each. A single answer named about 10 companies, but around 44 came up in total, and only about 5 of them appeared in most answers.",
+          "So don't check once. Pick five questions a buyer would ask and ask each one four times, in a new temporary chat each time. That gives you 20 answers.",
+        ],
+        table: {
+          head: ["Question type", "Copy this and fill in the gaps"],
+          rows: [
+            ["Best in area", "Who are the best [service] companies in [town]?"],
+            ["Problem", "I have [problem]. Who can fix it near [town]?"],
+            ["Budget", "Can you recommend an affordable [service] for a [type of customer]?"],
+            ["Comparison", "What are good alternatives to [your biggest competitor]?"],
+            ["Specific need", "Which [service] companies offer [your speciality]?"],
+          ],
+        },
+        after: [
+          "Leave your own name out of the questions. For each answer, write down whether you were named, who else was, and which websites it linked to.",
+        ],
+        outcome: "You have a sheet with 20 answers, a score out of 20, your top three rivals, and the five websites ChatGPT linked to most.",
+      },
+      {
+        heading: "Step 2: Let ChatGPT read your website",
+        paragraphs: [
+          "OpenAI uses separate crawlers for separate jobs, and people often block the wrong one. The one that matters here is OAI-SearchBot. If your site blocks it, you won't be shown in ChatGPT's search answers, apart from a plain link at most.",
+        ],
+        table: {
+          head: ["Crawler", "What it's for", "What to do"],
+          rows: [
+            ["OAI-SearchBot", "Showing sites in ChatGPT search", "Allow it"],
+            ["GPTBot", "Training future AI models", "Your choice. It's separate from search"],
+            ["ChatGPT-User", "Opening a page when a user's question needs it", "Don't block it in your firewall"],
+          ],
+        },
+        after: [
+          "Open yourwebsite.com/robots.txt and look for \"Disallow\" under OAI-SearchBot or under the star (*). Then ask whoever runs your hosting or security if AI bots are being blocked there too, because that won't show in robots.txt.",
+          "Last, right-click your main service page, choose \"View page source\" and search for a sentence from the page. If it isn't there, the text only loads later through code, and some crawlers may miss it.",
+        ],
+        outcome: "OAI-SearchBot is allowed, and the main text of your top five pages shows in the page source. OpenAI says robots.txt changes take about 24 hours to be picked up.",
+      },
+      {
+        heading: "Step 3: Claim your business in ChatGPT",
+        paragraphs: [
+          "ChatGPT now has a Business Hub where you can claim your listing. You don't need to run ads.",
+        ],
+        list: [
+          "Open Business Hub from the ChatGPT sidebar and search for your business.",
+          "Choose your listing, or add your business if that's offered.",
+          "Prove it's yours by phone, business email, a DNS record on your domain, or your Shopify store.",
+          "Complete the identity check. You need it before you can publish changes or see your numbers.",
+          "Fill in your website, description, category and logo. Online stores can also add a product feed.",
+        ],
+        ordered: true,
+        after: [
+          "It isn't open to everyone. It depends on your country and type of business, and at the time of writing local shops and restaurants can only claim US listings. If you're in the UK, Canada or Australia, check whether yours appears, and move on if it doesn't.",
+          "Claiming doesn't make ChatGPT recommend you more. OpenAI says so. It does let you correct your details, and see your mentions and website clicks for the last 28 days.",
+        ],
+        outcome: "Your profile is approved and you've noted your first 28-day mentions and clicks, or you've confirmed it isn't available to you yet.",
+      },
+      {
+        heading: "Step 4: Get your Google profile and reviews in order",
+        paragraphs: [
+          "This helps ChatGPT too. In the Sicily study, businesses rated 4.8 or higher had about three times the odds of being named. Having a website linked from the Google profile went with 2.6 times the odds.",
+          "Reviews aren't everything. In the Southern California test, the most-reviewed business came first in only 2 of 19 lists. Being in the town the customer asked about mattered more. These studies show what goes together, not what causes it.",
+          "Ask every happy customer for a review and make it easy with a direct link. Never buy reviews or offer something in return.",
+        ],
+        outcome: "Your Google profile links to your website, shows the right services and areas, and every finished job triggers a review request. Track your rating and new reviews each month.",
+      },
+      {
+        heading: "Step 5: Give every service its own page",
+        paragraphs: [
+          "When ChatGPT linked to a local business's website in the Pennsylvania study, 54% of links went to the homepage and 33% to service pages. None went to blog posts. If you run a local business, fix those pages before you write another article.",
+          "Name your main services on the homepage as well. In Sicily, businesses that mentioned a service on their homepage had almost four times the odds of being suggested for it.",
+          "Each service page should answer these in plain text near the top:",
+        ],
+        list: [
+          "What you do, in one sentence a customer would use",
+          "Who it's for, and who it isn't for",
+          "The towns or countries you cover",
+          "What it costs, or a starting price",
+          "How long it takes and what happens next",
+          "Proof: a real result, a review or a photo of the work",
+        ],
+        after: [
+          "If you sell online, do the same on category and product pages: which models it fits, what's in the box, and what to choose instead if it's not right.",
+        ],
+        outcome: "Every service you want to be found for has its own page, linked from your homepage, that answers all six points.",
+      },
+      {
+        heading: "Step 6: Make your facts agree everywhere",
+        paragraphs: [
+          "AI tools repeat what they find, including your mistakes. We audited The Whispering Trails, a motorcycle tour company in Guatemala, and found 11 statements on its website that contradicted its own booking terms, including \"free cancellation\". AI tools were passing them on to riders.",
+          "The same audit showed why ChatGPT needs its own check. The company was named in 135 of 192 answers across four AI tools, yet reached Google's first page in only 6 of 104 searches that didn't include its name. Doing well in one tells you little about the other.",
+          "Write down ten facts: name, address, phone, hours, services, areas, prices, payment terms, cancellation policy and year started. Then check them on your website, Google, social profiles and main directories. Finish by asking ChatGPT about your business by name.",
+        ],
+        outcome: "All ten facts match in every place you checked, and ChatGPT gets them right when you ask about you.",
+      },
+      {
+        heading: "Step 7: Get listed where ChatGPT looks",
+        paragraphs: [
+          "Don't pay for 200 directory listings. Go back to the websites ChatGPT linked to in your 20 answers and start there. They change a lot by trade, as these US figures from the Pennsylvania study show:",
+        ],
+        table: {
+          head: ["Trade", "Sites ChatGPT linked to most (share of answers)"],
+          rows: [
+            ["Injury lawyers", "Avvo 42%, Super Lawyers 32%"],
+            ["Chiropractors", "Healthgrades 36%, WebMD 14%"],
+            ["Remodelling", "Angi 33%, HomeAdvisor 31%"],
+            ["Plumbers", "Angi 32%"],
+            ["Heating and cooling", "Best Pros in Town 30%, Angi 24%"],
+            ["Vets, orthodontists, physical therapy", "No directory reached 10%"],
+          ],
+        },
+        after: [
+          "Selling software, products or agency services? Look for \"best of\" articles instead. Ahrefs found that lists like these made up about 44% of the pages ChatGPT cited for those searches. Ask the authors to consider you, and give them a reason: a demo, real data or a customer they can speak to.",
+        ],
+        outcome: "You have a full, accurate listing on each of the five sites from your test that accepts businesses like yours, and you've contacted the authors of the articles.",
+      },
+      {
+        heading: "Step 8: Track visits, enquiries and sales",
+        paragraphs: [
+          "Being named is nice. Being paid is better. In Google Analytics, open Reports, then Acquisition, then Traffic acquisition. Change the first column to \"Session source\" and search for \"chatgpt\".",
+          "Here's what that looks like for Albionshire, a UK online store we work with. Visits from ChatGPT went from 240 to 842 between two equal 115-day periods, and the later visits brought £2,302 in sales.",
+        ],
+        figure: {
+          src: albionshireChatgptVisitsImg,
+          alt: "Google Analytics chart of daily visits from chatgpt.com to Albionshire, rising from October 2026",
+          caption: "Albionshire's real Google Analytics: daily visits from chatgpt.com, 9 May to 24 December 2026.",
+          width: 1399,
+          height: 860,
+        },
+        after: [
+          "We don't claim all of that growth, because more people are using ChatGPT to shop. The work was mostly careful SEO: technical fixes, fuller category pages and better repair guides.",
+          "Analytics misses people who see your name in ChatGPT and then search for you on Google. So add one question to your enquiry form: \"How did you hear about us?\"",
+        ],
+        outcome: "ChatGPT shows as its own source in your Analytics, form enquiries, calls and orders are counted, and your form asks how people found you.",
+      },
+      {
+        heading: "Step 9: Test again, and don't fool yourself",
+        paragraphs: [
+          "Run the same 20-answer test every month, with the same questions. Then check the change is big enough to mean something. If you were named in 4 answers and now it's 7, that feels like progress, but it could easily be luck.",
+        ],
+        widget: "answer-test",
+        after: [
+          "This uses a standard statistical check (Fisher's exact test, at the usual 5% level). Treat it as a guide, since repeated questions aren't fully independent. If someone shows you one screenshot as proof, ask them for the other 19.",
+        ],
+        outcome: "You have two or more tests with the same questions, and you know whether the change is likely to be real.",
+      },
+      {
+        heading: "What to skip",
+        paragraphs: ["These get sold a lot. The evidence for them is weak."],
+        table: {
+          head: ["What's sold", "What the evidence says"],
+          rows: [
+            ["An llms.txt file", "A study of 300,000 domains found no clear link with being cited by AI. Harmless, but not worth paying for."],
+            ["Schema markup as an AI trick", "Ahrefs tracked 1,885 pages that added it. ChatGPT citations barely moved. It's still useful for Google's rich results."],
+            ["More social media followers", "Of the 70 businesses named most often in the Sicily study, 30 had under 1,000 followers."],
+            ["Guaranteed ChatGPT rankings", "OpenAI says top placement can't be guaranteed."],
+          ],
+        },
+      },
+      {
+        heading: "Your 90-day scorecard",
+        paragraphs: ["Copy this into a spreadsheet. The targets are ours, set to be realistic for a small business. They aren't promises."],
+        table: {
+          head: ["Measure", "Day 1", "Day 30", "Day 90"],
+          rows: [
+            ["Answers that name you", "Your score out of 20", "Test again", "Enough of a rise to pass the check in step 9"],
+            ["ChatGPT can read your main pages", "Check five", "5 of 5", "5 of 5"],
+            ["Facts that match everywhere", "Count out of 10", "10 of 10", "10 of 10"],
+            ["Services with their own full page", "Count them", "Your top three", "All of them"],
+            ["Listings on sites ChatGPT uses", "Count out of 5", "3 of 5", "Every one that accepts you"],
+            ["Visits from ChatGPT", "Last 90 days", "Watch only", "More than the 90 days before"],
+            ["Enquiries or sales from ChatGPT", "Set up tracking", "Being counted", "First ones recorded"],
+          ],
+        },
+        after: [
+          "If the first five rows are done and your score hasn't moved by day 90, look at who ChatGPT names instead of you. Compare their reviews, their pages and where they're listed. That's your next list of jobs.",
+        ],
+      },
+      {
+        heading: "Is it worth your time?",
+        paragraphs: [
+          "Yes, if you keep it in proportion. Across 973 online stores, ChatGPT sent about 0.2% of visits in the year to July 2025. For Albionshire it's now 3%. Google still sends far more.",
+          "Whether those visitors buy more is unsettled. One study of 94 stores found ChatGPT visitors bought more often than people from non-brand Google searches, 1.81% against 1.39%. The study of 973 stores found they bought less often than Google visitors.",
+          "The good news is that most of these steps also help you on Google, so the work isn't wasted either way. Fix your pages, facts and reviews first, and treat ChatGPT as a bonus you measure.",
+        ],
+      },
+      {
+        heading: "Want us to run the first test?",
+        paragraphs: [
+          "Send us your website and the main thing you sell. We'll check whether ChatGPT names you, who it names instead, and what we'd fix first. It's free, and you can do the work yourself afterwards. If you'd like us to do it, monthly plans start at US$250, £200, C$350 or A$375.",
+        ],
+      },
+    ],
+  },
   {
     slug: "google-ads-management-cost-uk",
     title: "How much does Google Ads management cost in the UK?",
@@ -646,6 +909,7 @@ export function getReadTime(post: BlogPost) {
       ...(section.list ?? []),
       ...(section.table?.rows.flat() ?? []),
       ...(section.after ?? []),
+      ...(section.outcome ? [section.outcome] : []),
     ];
     const bodyWords = text.reduce(
       (sum, p) => sum + p.split(/\s+/).filter(Boolean).length,

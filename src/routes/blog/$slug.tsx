@@ -1,3 +1,4 @@
+import { AnswerTest } from "@/components/site/answer-test";
 import { SectionTable } from "@/components/site/section-table";
 import { pageHead, breadcrumbLd, ORG, SITE_URL } from "@/lib/seo";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
@@ -170,11 +171,31 @@ function BlogPostRoute() {
                 ))}
                 {section.list && <SectionList items={section.list} ordered={section.ordered} />}
                 {section.table && <SectionTable table={section.table} label={section.heading} />}
+                {section.figure && (
+                  <figure className="mt-6">
+                    <img
+                      src={section.figure.src}
+                      alt={section.figure.alt}
+                      width={section.figure.width}
+                      height={section.figure.height}
+                      loading="lazy"
+                      className="h-auto w-full rounded-2xl border border-border"
+                    />
+                    <figcaption className="mt-3 text-sm text-muted-foreground">{section.figure.caption}</figcaption>
+                  </figure>
+                )}
+                {section.widget === "answer-test" && <AnswerTest />}
                 {section.after?.map((p) => (
                   <p key={p} className="mt-5 text-[1.02rem] leading-relaxed text-muted-foreground">
                     {p}
                   </p>
                 ))}
+                {section.outcome && (
+                  <p className="mt-6 rounded-2xl border border-g-blue/25 bg-g-blue-soft px-5 py-4 leading-relaxed text-foreground">
+                    <strong className="font-display font-extrabold text-g-blue-ink">Done when: </strong>
+                    {section.outcome}
+                  </p>
+                )}
               </section>
             </Reveal>
           ))}
