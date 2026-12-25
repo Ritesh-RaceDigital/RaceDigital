@@ -81,7 +81,7 @@ export const contact = {
   email: "info@racedigital.in",
   phone: "+91 63536 63006",
   whatsapp: "https://wa.me/916353663006",
-  hours: "Mon–Sat, 10am to 7pm IST",
+  hours: "Mon–Fri, 10am to 7pm IST. Sales enquiries 24/7",
   responseTime: "Within one working day",
   social: [
     { label: "Instagram", url: "https://www.instagram.com/theracedigital/" },

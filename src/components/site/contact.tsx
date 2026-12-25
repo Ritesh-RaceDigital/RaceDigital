@@ -31,7 +31,8 @@ const lines = [
   { k: "Office", v: "B-810, WTT Tower, Makarba, Ahmedabad, Gujarat 380051" },
   { k: "Write", v: "info@racedigital.in", href: "mailto:info@racedigital.in" },
   { k: "Call", v: "+91 63536 63006", href: "tel:+916353663006" },
-  { k: "Hours", v: "Mon–Sat, 10am to 7pm IST" },
+  { k: "Hours", v: "Mon–Fri, 10am to 7pm IST" },
+  { k: "Sales", v: "Enquiries open 24/7" },
 ];
 
 export function Contact() {

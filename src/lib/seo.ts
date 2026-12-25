@@ -96,11 +96,11 @@ export function organizationLd() {
     // TODO(owner): add exact coordinates of the Makarba office (latitude/longitude from Google Maps).
     // Not guessed on purpose: wrong geo data is worse than none. Set GEO below and it is emitted automatically.
     ...(GEO ? { geo: { "@type": "GeoCoordinates", latitude: GEO.latitude, longitude: GEO.longitude } } : {}),
-    // Source: contact page ("Mon–Sat, 10am to 7pm IST").
+    // Source: contact page ("Mon–Fri, 10am to 7pm IST").
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
         opens: "10:00",
         closes: "19:00",
       },

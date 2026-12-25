@@ -581,7 +581,7 @@ export const services: ServiceContent[] = [
   {
     slug: "paid-social-ads",
     updated: "2026-12-25",
-    proofSlugs: ["warranty67", "brooklyn-fitboxing", "origin-property"],
+    proofSlugs: ["warranty67"],
     nav: "Facebook & Instagram Ads",
     eyebrow: "paid social advertising",
     title: "Facebook and Instagram ads",
@@ -1020,7 +1020,7 @@ export const services: ServiceContent[] = [
     intro:
       "We took one Yorkshire retailer from 293% to 1,507% return on ad spend, using 81% less budget. If your Google Ads cost more than they bring back, we'll show you where the money is going.",
     bullets: [
-      "Free audit of your Google Ads account",
+      "Management from £200 a month, plus ad spend",
       "Available on UK weekday mornings",
       "You keep ownership of your account",
     ],
@@ -1069,7 +1069,7 @@ export const services: ServiceContent[] = [
       },
       {
         title: "Hours that overlap yours",
-        note: "We're online until 1:30pm UK time in winter and 2:30pm in summer, Monday to Friday.",
+        note: "We're online until 1:30pm UK time in winter and 2:30pm in summer, Monday to Friday. Sales enquiries are open 24/7.",
       },
       {
         title: "No mark-up on ad spend",
@@ -1109,7 +1109,7 @@ export const services: ServiceContent[] = [
           },
           {
             title: "Management fee",
-            note: "A monthly fee based on the size of the account and the work involved, quoted in writing after the audit.",
+            note: "From £200 a month. The exact fee depends on the size of the account and the work involved, and we quote it in writing after the free audit.",
           },
         ],
       },
@@ -1128,7 +1128,7 @@ export const services: ServiceContent[] = [
       },
       {
         q: "How much does Google Ads management cost in the UK?",
-        a: "There are two costs: your ad spend, paid directly to Google, and our monthly management fee. We quote the fee after a free audit, based on the size of your account and the work it needs.",
+        a: "There are two costs: your ad spend, paid directly to Google, and our management fee, which starts at £200 a month. We confirm the exact fee after a free audit, based on the size of your account and the work it needs.",
       },
       {
         q: "What's a sensible starting budget?",
@@ -1149,7 +1149,7 @@ export const services: ServiceContent[] = [
     ],
     metaTitle: "Google Ads Agency for UK Businesses | Race Digital",
     metaDescription:
-      "Google Ads and PPC management for UK businesses. We took a Yorkshire retailer from 293% to 1,507% ROAS on 81% less spend. Get a free account audit.",
+      "Google Ads and PPC management for UK businesses. From £200 a month. One retailer went from 293% to 1,507% ROAS. Get a free audit.",
   },
 ];
 

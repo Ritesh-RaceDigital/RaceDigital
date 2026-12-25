@@ -26,7 +26,7 @@ function ThankYou() {
           <p className="tag text-g-blue-ink">received</p>
           <h1 className="display-lg mt-6">Thank you. Your free audit request is in.</h1>
           <p className="mt-6 max-w-xl leading-relaxed text-muted-foreground">
-            A strategist will reply within one working day (Mon–Sat, 10am to 7pm IST). In a hurry,
+            A strategist will reply within one working day (Mon–Fri, 10am to 7pm IST). In a hurry,
             pick one of these.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">

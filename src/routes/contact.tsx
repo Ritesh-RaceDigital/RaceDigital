@@ -33,7 +33,7 @@ const details = [
     label: "Call",
     value: "+91 63536 63006",
     href: "tel:+916353663006",
-    note: "Mon–Sat, 10am to 7pm IST",
+    note: "Sales enquiries 24/7 · Office Mon–Fri, 10am to 7pm IST",
   },
   {
     label: "Email",

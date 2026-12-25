@@ -8,8 +8,6 @@ const clients = [
   "BeatRoute",
   "IceBeanie",
   "Air Riderz",
-  "PureGym",
-  "Brooklyn Fitboxing International",
 ];
 
 export function Ticker() {
