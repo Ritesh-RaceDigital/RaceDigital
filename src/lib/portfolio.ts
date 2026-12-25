@@ -12,17 +12,48 @@ export interface PortfolioSite {
 }
 
 export const portfolio: PortfolioSite[] = [
-  { name: "Outshine Energy", url: "https://outshineenergy.com.au", note: "Australia", approved: false },
-  { name: "Albionshire", url: "https://albionshire.co.uk", note: "United Kingdom", approved: false },
-  { name: "Zaynah", url: "https://zaynah.co.uk", note: "United Kingdom", approved: false },
-  { name: "Warranty67", url: "https://warranty67.com", note: "United States", approved: false },
-  { name: "Zumanely", url: "https://zumanely.ai", note: "", approved: false },
-  { name: "My Medicine Mart", url: "https://mymedicinemart.com", note: "", approved: false },
-  { name: "JS Project Services", url: "https://jsprojectservices.com", note: "", approved: false },
-  { name: "7 Senses PRC", url: "https://7sensesprc.com", note: "", approved: false },
-  { name: "Titan Apex Group", url: "https://titanapexgroup.com", note: "", approved: false },
-  { name: "Ever Health Institute", url: "https://everhealthinstitute.com", note: "", approved: false },
-  { name: "Solace Wellness IV", url: "https://solacewellnessiv.com", note: "", approved: false },
+  {
+    name: "Albionshire",
+    url: "https://albionshire.co.uk",
+    note: "Car diagnostic tools store, UK",
+    approved: true,
+  },
+  {
+    name: "Zaynah",
+    url: "https://zaynah.co.uk",
+    note: "Modest fashion store, UK",
+    approved: true,
+  },
+  {
+    name: "Warranty67",
+    url: "https://warranty67.com",
+    note: "Vehicle protection plans, US",
+    approved: true,
+  },
+  {
+    name: "EverHealth Institute",
+    url: "https://everhealthinstitute.com",
+    note: "Longevity medicine practice, US",
+    approved: true,
+  },
+  {
+    name: "Solace Wellness IV",
+    url: "https://solacewellnessiv.com",
+    note: "IV therapy in Las Vegas, US",
+    approved: true,
+  },
+  {
+    name: "Titan Apex Group",
+    url: "https://titanapexgroup.com",
+    note: "Renovation and landscaping, Canada",
+    approved: true,
+  },
+  {
+    name: "7 Senses",
+    url: "https://7sensesprc.com",
+    note: "Paediatric therapy centre, India",
+    approved: true,
+  },
 ];
 
 export const approvedPortfolio = portfolio.filter((s) => s.approved);
