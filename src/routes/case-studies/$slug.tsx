@@ -341,11 +341,6 @@ function CaseStudyRoute() {
                   <ChevronRight className="size-4" strokeWidth={2.4} />
                 </span>
               </Link>
-              {study.pdf && (
-                <a href={study.pdf} className="link-draw text-sm font-medium" download>
-                  Download the PDF version
-                </a>
-              )}
             </div>
           </Reveal>
 

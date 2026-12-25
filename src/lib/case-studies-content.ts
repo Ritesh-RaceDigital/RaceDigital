@@ -98,8 +98,6 @@ export type CaseStudy = {
   monthly?: MonthlySeries | MonthlySeries[];
   /** "Source:" line: account, date range and metric definitions. */
   source?: string;
-  /** Descriptive-named PDF in /public/case-studies, if one exists. */
-  pdf?: string;
   quote?: { text: string; who: string };
   serviceSlugs: string[];
   metaTitle: string;
@@ -229,7 +227,6 @@ export const caseStudies: CaseStudy[] = [
       channels: "Google Ads, Performance Max",
       source: "Albionshire Google Ads account",
     },
-    pdf: "/case-studies/google-ads-case-study-albionshire-diagnostics.pdf",
     published: "2026-12-15",
     modified: "2026-12-16",
     serviceSlugs: ["ppc", "google-ads-uk"],
@@ -374,7 +371,6 @@ export const caseStudies: CaseStudy[] = [
       channels: "Google Ad Grants, GA4 tracking, website policy fixes",
       source: "AGF Google Ads account",
     },
-    pdf: "/case-studies/google-ad-grants-case-study-american-go-foundation.pdf",
     published: "2026-12-15",
     modified: "2026-12-16",
     serviceSlugs: ["google-ad-grants-nonprofits", "ppc"],
@@ -581,7 +577,6 @@ export const caseStudies: CaseStudy[] = [
       { src: classicCarHireVisitsImg, caption: "Daily website visits from the joy ride gift campaign, 2 to 23 December 2026", width: 1568, height: 707 },
       { src: classicCarHireAdsImg, caption: "The actual ads: day hire vouchers (left pair) and Sydney joy ride gifts (right pair)", width: 1674, height: 738 },
     ],
-    pdf: "/case-studies/meta-ads-case-study-vintage-classic-car-hire.pdf",
     client: "Vintage & Classic Car Hire",
     industry: "Classic car hire",
     location: "Australia",
@@ -748,7 +743,6 @@ export const caseStudies: CaseStudy[] = [
       channels: "WordPress malware removal, security hardening, technical SEO, Search Console cleanup, maintenance",
       source: "Wordfence, Imunify360 and Google Search Console",
     },
-    pdf: "/case-studies/wordpress-malware-recovery-case-study-hospitality-woodworking.pdf",
     published: "2026-12-15",
     modified: "2026-12-16",
     serviceSlugs: ["web-design"],
@@ -868,7 +862,6 @@ export const caseStudies: CaseStudy[] = [
       channels: "Technical SEO audit, AEO/GEO audit, Search Console and GA4, structured data, competitor analysis",
       source: "Search Console, GA4, Google results and AI answers",
     },
-    pdf: "/case-studies/search-and-ai-visibility-audit-case-study-adventure-tour-operator.pdf",
     published: "2026-12-15",
     modified: "2026-12-16",
     serviceSlugs: ["seo", "ai-search-visibility-audit"],

@@ -40,6 +40,11 @@
     { "source": "/case-studies/origin-property", "destination": "/case-studies/category/meta-ads", "permanent": true },
     { "source": "/services/website-development", "destination": "/services/web-design", "permanent": true },
     { "source": "/services/google-ads", "destination": "/services/ppc", "permanent": true },
-    { "source": "/blog/seo-checklist-for-ahmedabad-businesses", "destination": "/blog/local-seo-checklist", "permanent": true }
+    { "source": "/blog/seo-checklist-for-ahmedabad-businesses", "destination": "/blog/local-seo-checklist", "permanent": true },
+    { "source": "/case-studies/google-ads-case-study-albionshire-diagnostics.pdf", "destination": "/case-studies/google-ads-albionshire", "permanent": true },
+    { "source": "/case-studies/google-ad-grants-case-study-american-go-foundation.pdf", "destination": "/case-studies/google-ad-grants-american-go-foundation", "permanent": true },
+    { "source": "/case-studies/meta-ads-case-study-vintage-classic-car-hire.pdf", "destination": "/case-studies/meta-ads-vintage-classic-car-hire", "permanent": true },
+    { "source": "/case-studies/wordpress-malware-recovery-case-study-hospitality-woodworking.pdf", "destination": "/case-studies/wordpress-malware-recovery", "permanent": true },
+    { "source": "/case-studies/search-and-ai-visibility-audit-case-study-adventure-tour-operator.pdf", "destination": "/case-studies/search-ai-visibility-audit", "permanent": true }
   ]
 }

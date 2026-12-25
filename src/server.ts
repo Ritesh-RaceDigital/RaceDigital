@@ -97,6 +97,17 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   "/services/website-development": "/services/web-design",
   "/services/google-ads": "/services/ppc",
   "/blog/seo-checklist-for-ahmedabad-businesses": "/blog/local-seo-checklist",
+  // Case study PDFs were removed from the site; old links go to the web version.
+  "/case-studies/google-ads-case-study-albionshire-diagnostics.pdf":
+    "/case-studies/google-ads-albionshire",
+  "/case-studies/google-ad-grants-case-study-american-go-foundation.pdf":
+    "/case-studies/google-ad-grants-american-go-foundation",
+  "/case-studies/meta-ads-case-study-vintage-classic-car-hire.pdf":
+    "/case-studies/meta-ads-vintage-classic-car-hire",
+  "/case-studies/wordpress-malware-recovery-case-study-hospitality-woodworking.pdf":
+    "/case-studies/wordpress-malware-recovery",
+  "/case-studies/search-and-ai-visibility-audit-case-study-adventure-tour-operator.pdf":
+    "/case-studies/search-ai-visibility-audit",
 };
 
 /** Returns a 301 when the path has a trailing slash or is a legacy URL; otherwise null. */
