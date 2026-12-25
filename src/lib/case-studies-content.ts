@@ -46,6 +46,9 @@ import malwareScanImg from "@/assets/cases/malware-1.webp";
 import malwareSecurityImg from "@/assets/cases/malware-2.webp";
 import malwareManualImg from "@/assets/cases/malware-3.webp";
 import classicCarHireCoverImg from "@/assets/cases/classic-car-hire-cover.webp";
+import classicCarHireManagerImg from "@/assets/cases/classic-car-hire-ads-manager.webp";
+import classicCarHireVisitsImg from "@/assets/cases/classic-car-hire-daily-visits.webp";
+import classicCarHireAdsImg from "@/assets/cases/classic-car-hire-ads.webp";
 import healthcareImg from "@/assets/cases/healthcare-clinic-network.webp";
 
 export type Comparison = { caption: string; head: string[]; rows: string[][]; note?: string };
@@ -573,45 +576,51 @@ export const caseStudies: CaseStudy[] = [
     slug: "meta-ads-vintage-classic-car-hire",
     image: classicCarHireCoverImg,
     statsOnCover: true,
+    gallery: [
+      { src: classicCarHireManagerImg, caption: "Meta Ads Manager: both car hire voucher campaigns, 1 November to 25 December 2026", width: 1568, height: 319 },
+      { src: classicCarHireVisitsImg, caption: "Daily website visits from the joy ride gift campaign, 2 to 23 December 2026", width: 1568, height: 707 },
+      { src: classicCarHireAdsImg, caption: "The actual ads: day hire vouchers (left pair) and Sydney joy ride gifts (right pair)", width: 1674, height: 738 },
+    ],
+    pdf: "/case-studies/meta-ads-case-study-vintage-classic-car-hire.pdf",
     client: "Vintage & Classic Car Hire",
     industry: "Classic car hire",
     location: "Australia",
     duration: "Nov – Dec 2026",
-    headline: "How A$707 of Christmas ads sold",
+    headline: "How A$407 of Christmas ads sold",
     accent: "10 classic car gift vouchers.",
     summary:
-      "Vintage & Classic Car Hire lets people drive, or be driven in, classic Mustangs, MGs and Jaguars. A small run of Facebook and Instagram ads before Christmas sold 10 gift vouchers and returned at least 5.5 times what it cost.",
+      "Vintage & Classic Car Hire lets people drive, or be driven in, classic Mustangs, MGs and Jaguars. A small run of Facebook and Instagram ads before Christmas sold 10 gift vouchers and returned at least 9.5 times what it cost.",
     challenge: [
       "Vintage & Classic Car Hire has a fleet of privately owned classics across Australia, for self-drive day hire and chauffeured joy rides in Sydney. A day in a classic car makes a memorable gift, but few people go looking for one. They need to see it first.",
       "Christmas is the natural time to sell gift vouchers, but the window is short. The goal was to turn a small budget into voucher sales before 25 December.",
     ],
     approach: [
       {
-        title: "Sold the gift, not the car",
-        note: "The ads presented the voucher as a Christmas present, so they spoke to the person buying the gift as well as to car enthusiasts.",
+        title: "Gift-led message",
+        note: "The ads opened with the present, not the car: \"Some gifts don't fit under the tree\" and \"Give a Memory This Christmas\".",
       },
       {
-        title: "Three small campaigns",
-        note: "One for car hire vouchers, one for Sydney joy rides and one for the wider Vintage & Classic Car Hub brand, each with its own small budget.",
+        title: "Two clear offers",
+        note: "A whole day behind the wheel, with vouchers from $390 shown up front, or a chauffeured joy ride over Sydney's six bridges.",
       },
       {
-        title: "Two videos, same budget",
-        note: "Two Hub videos ran on A$150 each. The better one brought 688 website visits against 401, at A$0.22 a visit instead of A$0.37.",
+        title: "Short video ads",
+        note: "Videos of 20 and 27 seconds showed the real cars, with text on screen, in formats for the Facebook feed and full-screen vertical placements.",
       },
       {
-        title: "Optimised for real visits",
-        note: "We measured landing page views, which count only people who waited for the page to load, rather than every tap on the ad.",
+        title: "Budget timed for Christmas",
+        note: "We spent A$107 on day hire vouchers in November, then A$300 on joy ride gifts from 2 to 23 December.",
       },
     ],
     results: [
       { value: "10", label: "Gift vouchers sold" },
       { value: "A$3.9K+", label: "Voucher sales, at A$390 each or more" },
-      { value: "5.5x+", label: "Return on ad spend" },
-      { value: "A$71", label: "Ad spend per voucher sold" },
+      { value: "9.5x+", label: "Return on ad spend" },
+      { value: "A$41", label: "Ad spend per voucher sold" },
     ],
     outcome: [
       "The client reported 10 car hire gift vouchers sold from the ads, three of them booked in a single day and all three for full-day hire.",
-      "Even if every voucher was the cheapest at A$390, that is A$3,900 in sales from A$707 of ads. Full-day vouchers for cars such as the Mustang Coupe cost A$590, so the real return may be higher.",
+      "Even if every voucher was the cheapest at A$390, that is A$3,900 in sales from A$407 of ads. Full-day vouchers for cars such as the Mustang Coupe cost A$590, so the real return may be higher.",
     ],
     comparison: {
       caption: "Christmas voucher campaigns, Nov – Dec 2026",
@@ -619,13 +628,12 @@ export const caseStudies: CaseStudy[] = [
       rows: [
         ["Car hire gift vouchers", "A$107.23", "671", "A$0.16"],
         ["Sydney joy ride gifts", "A$299.84", "1,817", "A$0.17"],
-        ["Classic Car Hub vouchers (two videos)", "A$299.84", "1,089", "A$0.28"],
-        ["Total", "A$706.91", "3,577", "A$0.20"],
+        ["Total", "A$407.07", "2,488", "A$0.16"],
       ],
       note: "Website visits are landing page views recorded by Meta.",
     },
     source:
-      "Source: Meta Ads Manager for ad spend and website visits; voucher sales as reported by the client. Sales value is a minimum: 10 vouchers × A$390, the lowest-priced voucher available during the campaign. Return on ad spend = A$3,900 ÷ A$706.91.",
+      "Source: Meta Ads Manager for ad spend and website visits; voucher sales as reported by the client. Sales value is a minimum: 10 vouchers × A$390, the lowest price advertised. Return on ad spend = A$3,900 ÷ A$407.07.",
     snapshot: {
       start: "Nov 2026",
       duration: "Nov – Dec 2026",
@@ -635,9 +643,9 @@ export const caseStudies: CaseStudy[] = [
     published: "2026-12-25",
     modified: "2026-12-25",
     serviceSlugs: ["paid-social-ads", "social-media"],
-    metaTitle: "Meta Ads Case Study: 5.5x Return on Vouchers | Race Digital",
+    metaTitle: "Meta Ads Case Study: 9.5x Return on Vouchers | Race Digital",
     metaDescription:
-      "How Race Digital used A$707 of Facebook and Instagram ads to sell 10 classic car gift vouchers before Christmas, a return of at least 5.5x.",
+      "How Race Digital used A$407 of Facebook and Instagram ads to sell 10 classic car gift vouchers before Christmas, a return of at least 9.5x.",
   },
   {
     slug: "wordpress-malware-recovery",
