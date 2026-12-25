@@ -97,6 +97,10 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   "/services/website-development": "/services/web-design",
   "/services/google-ads": "/services/ppc",
   "/blog/seo-checklist-for-ahmedabad-businesses": "/blog/local-seo-checklist",
+  "/home-2": "/",
+  "/category/seo": "/blog",
+  "/case-studies/$slug": "/case-studies",
+  "/case-studies/category/$category": "/case-studies",
   // Case study PDFs were removed from the site; old links go to the web version.
   "/case-studies/google-ads-case-study-albionshire-diagnostics.pdf":
     "/case-studies/google-ads-albionshire",
@@ -109,6 +113,11 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   "/case-studies/search-and-ai-visibility-audit-case-study-adventure-tour-operator.pdf":
     "/case-studies/search-ai-visibility-audit",
 };
+
+// Leftovers of the old WordPress install, plus spam URLs that never belonged to this site. 410 tells
+// Google they are gone for good, so it stops re-checking them. Do not redirect these to the homepage.
+const GONE_PATH =
+  /^\/(wp-(admin|json|content|includes)(\/|$)|wp-[^/]*\.php$|item\/|page\/top_new_sellers$|category\/(blogging|wordpress)(\/|$)|sign_up\/?$|search\/?$|samle\/?$|\*$)/;
 
 /** Returns a 301 when the path has a trailing slash or is a legacy URL; otherwise null. */
 function canonicalRedirect(request: Request): Response | null {
@@ -130,6 +139,12 @@ function canonicalRedirect(request: Request): Response | null {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      if (GONE_PATH.test(new URL(request.url).pathname)) {
+        return new Response("This page no longer exists. Visit https://racedigital.in/", {
+          status: 410,
+          headers: { "content-type": "text/plain; charset=utf-8", "x-robots-tag": "noindex" },
+        });
+      }
       const redirect = canonicalRedirect(request);
       if (redirect) return redirect;
       if (import.meta.env.PROD && BLOCKED_PATH.test(new URL(request.url).pathname)) {
