@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 
+import { AuditLink } from "./audit-link";
 import { Logo } from "./logo";
 import { primaryServices, specialistServices } from "@/lib/services-content";
 
@@ -129,13 +130,12 @@ export function SiteNav() {
           ))}
 
 
-          <Link
-            to="/contact"
+          <AuditLink
             className="group inline-flex items-center gap-2.5 rounded-full bg-g-blue-ink px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_30px_-16px_var(--g-blue)]"
           >
             Get your free audit
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </Link>
+          </AuditLink>
         </nav>
 
         <button
@@ -187,12 +187,12 @@ export function SiteNav() {
               {l.label}
             </a>
           ))}
-          <Link
-            to="/contact"
+          <AuditLink
+            onClick={() => setOpen(false)}
             className="mt-5 block rounded-full bg-g-blue-ink py-3.5 text-center text-sm font-semibold text-white"
           >
             Get your free audit
-          </Link>
+          </AuditLink>
         </div>
       )}
     </header>

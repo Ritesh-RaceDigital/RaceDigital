@@ -1,6 +1,6 @@
 import { ChevronRight } from "lucide-react";
-import { Link } from "@tanstack/react-router";
 
+import { AuditLink } from "./audit-link";
 import { Reveal } from "./reveal";
 
 export function PageHero({
@@ -39,12 +39,12 @@ export function PageHero({
             </h1>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
-              <Link to="/contact" className="pill group">
+              <AuditLink className="pill group">
                 Get your free audit
                 <span className="pill-chip group-hover:translate-x-0.5">
                   <ChevronRight className="size-4" strokeWidth={2.4} />
                 </span>
-              </Link>
+              </AuditLink>
               <a href="tel:+916353663006" className="pill group border-transparent bg-secondary">
                 Call +91 63536 63006
                 <span className="pill-chip bg-foreground text-background group-hover:translate-x-0.5">

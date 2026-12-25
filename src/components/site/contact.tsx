@@ -4,6 +4,7 @@ import { Link, useNavigate } from "@tanstack/react-router";
 
 import { track } from "@/lib/analytics";
 
+import { AUDIT_FORM_ID } from "./audit-link";
 import { Reveal } from "./reveal";
 
 // Public submission key from web3forms.com — safe to expose client-side,
@@ -168,7 +169,7 @@ export function Contact() {
           {/* right — form as a numbered brief */}
           <Reveal delay={60}>
             {sent ? (
-              <div className="flex min-h-[420px] flex-col justify-center border-t-2 border-g-blue bg-card px-8 py-14 sm:px-12">
+              <div id={AUDIT_FORM_ID} className="scroll-mt-28 flex min-h-[420px] flex-col justify-center border-t-2 border-g-blue bg-card px-8 py-14 sm:px-12">
                 <p className="tag text-g-blue-ink">received</p>
                 <h3 className="display-lg mt-6 max-w-[16ch]">Got it. Give us a day.</h3>
                 <p className="mt-6 max-w-sm leading-relaxed text-muted-foreground">
@@ -178,8 +179,9 @@ export function Contact() {
               </div>
             ) : (
               <form
+                id={AUDIT_FORM_ID}
                 onSubmit={onSubmit}
-                className="border-t-2 border-g-blue bg-card px-7 py-10 sm:px-12 sm:py-14"
+                className="scroll-mt-28 border-t-2 border-g-blue bg-card px-7 py-10 sm:px-12 sm:py-14"
               >
                 <input
                   type="checkbox"
