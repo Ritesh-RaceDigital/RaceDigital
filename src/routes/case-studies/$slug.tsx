@@ -208,7 +208,8 @@ function CaseStudyRoute() {
               Straight from the dashboards.
             </h2>
           </Reveal>
-          <div className={`mt-10 grid gap-8 ${study.gallery.length > 1 ? "lg:grid-cols-2" : ""}`}>
+          {/* A lone screenshot is capped so it is never shown larger than its real size on sharp screens. */}
+          <div className={`mt-10 grid gap-8 ${study.gallery.length > 1 ? "lg:grid-cols-2" : "max-w-5xl"}`}>
             {study.gallery.map((g, i) => (
               <Reveal
                 key={g.caption}
@@ -216,7 +217,13 @@ function CaseStudyRoute() {
                 className={i === 0 && study.gallery!.length % 2 === 1 && study.gallery!.length > 1 ? "lg:col-span-2" : undefined}
               >
                 <figure>
-                  <div className="overflow-hidden rounded-2xl border border-border bg-white p-2 shadow-[0_24px_60px_-36px_rgba(40,20,10,0.35)] sm:p-3">
+                  <a
+                    href={g.src}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Open full size: ${g.caption}`}
+                    className="block cursor-zoom-in overflow-hidden rounded-2xl border border-border bg-white p-2 shadow-[0_24px_60px_-36px_rgba(40,20,10,0.35)] sm:p-3"
+                  >
                     <img
                       src={g.src}
                       alt={g.caption}
@@ -225,8 +232,10 @@ function CaseStudyRoute() {
                       height={g.height}
                       className="h-auto w-full rounded-xl"
                     />
-                  </div>
-                  <figcaption className="mt-3 text-sm text-muted-foreground">{g.caption}</figcaption>
+                  </a>
+                  <figcaption className="mt-3 text-sm text-muted-foreground">
+                    {g.caption} <span className="whitespace-nowrap lg:hidden">Tap to enlarge.</span>
+                  </figcaption>
                 </figure>
               </Reveal>
             ))}

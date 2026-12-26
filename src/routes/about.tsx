@@ -38,7 +38,7 @@ const stats = [
   { to: 50, suffix: "+", label: "Satisfied clients" },
   { to: 2, suffix: "+", label: "Years in business" },
   { to: 4, label: "Core services" },
-  { to: 376, suffix: "%", label: "Organic user growth for Air Riderz" },
+  { to: 392, suffix: "%", label: "Organic user growth for Air Riderz" },
 ];
 
 const beliefs = [

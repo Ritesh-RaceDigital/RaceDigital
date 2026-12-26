@@ -217,8 +217,8 @@ export const caseStudies: CaseStudy[] = [
         src: albionshireOverviewImg,
         caption:
           "Google Ads overview, Feb 2023 – Dec 2026. The red line is ROAS; the spike on the right is Race Digital's relaunch.",
-        width: 2822,
-        height: 1438,
+        width: 2200,
+        height: 1121,
       },
     ],
     source:
@@ -949,7 +949,7 @@ export const caseStudies: CaseStudy[] = [
     slug: "naan-kabob",
     image: naanKabobImg,
     gallery: [
-      { src: naanTrafficImg, caption: "Organic traffic: from zero to 30,533 visits a month", width: 1600, height: 674 },
+      { src: naanTrafficImg, caption: "Organic traffic: from zero to 30,533 visits a month", width: 1600, height: 611 },
       { src: naanKeywordsImg, caption: "Organic keywords: 4,627 ranking terms", width: 1600, height: 624 },
     ],
     statsOnCover: true,
@@ -1004,8 +1004,8 @@ export const caseStudies: CaseStudy[] = [
     slug: "roofing-contractors",
     image: roofingImg,
     gallery: [
-      { src: roofingMississaugaImg, caption: "Rain Safe Roofing at #1 for \"roofing contractor in Mississauga\"", width: 1600, height: 856 },
-      { src: roofingMiltonImg, caption: "The Roof Medic at #1 for \"roofing contractor in Milton\"", width: 1600, height: 842 },
+      { src: roofingMississaugaImg, caption: "Rain Safe Roofing at #1 for \"roofing contractor in Mississauga\"", width: 1600, height: 855 },
+      { src: roofingMiltonImg, caption: "The Roof Medic at #1 for \"roofing contractor in Milton\"", width: 1600, height: 841 },
     ],
     client: "Rain Safe Roofing & The Roof Medic",
     industry: "Roofing contractors",
@@ -1112,14 +1112,14 @@ export const caseStudies: CaseStudy[] = [
     slug: "air-riderz",
     image: airRiderzImg,
     gallery: [
-      { src: airRiderzGa4Img, caption: "GA4: Jan–Jul 2024 vs Jan–Jul 2023 by channel", width: 1600, height: 928 },
-      { src: airRiderzAcquisitionImg, caption: "GA4 traffic acquisition by channel", width: 1600, height: 738 },
+      { src: airRiderzGa4Img, caption: "GA4: Jan–Jul 2024 vs Jan–Jul 2023 by channel", width: 1600, height: 927 },
+      { src: airRiderzAcquisitionImg, caption: "GA4 traffic acquisition by channel", width: 1600, height: 737 },
     ],
     client: "Air Riderz",
     industry: "Entertainment",
     location: "Ontario, Canada",
     duration: "7 months",
-    headline: "How a four-location trampoline park grew organic users by 376% and ticket purchases by",
+    headline: "How a four-location trampoline park grew organic users by 392% and ticket purchases by",
     accent: "3,029%.",
     summary:
       "Four venues sharing one undifferentiated website. A location-by-location site structure, local content and targeted paid search drove traffic and ticket sales up across the board.",
@@ -1146,7 +1146,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     results: [
-      { value: "+376%", label: "Organic users" },
+      { value: "+392%", label: "Organic users" },
       { value: "+3,029%", label: "Ticket purchases (key events)" },
       { value: "+248%", label: "New users" },
     ],
@@ -1155,15 +1155,15 @@ export const caseStudies: CaseStudy[] = [
       "The case shows how a tailored SEO and paid search strategy, built around each location, can drive footfall for a multi-location business.",
     ],
     serviceSlugs: ["seo", "content-marketing", "link-building", "ppc", "web-design"],
-    metaTitle: "Multi-Location SEO: +376% Organic Users | Race Digital",
+    metaTitle: "Multi-Location SEO: +392% Organic Users | Race Digital",
     metaDescription:
-      "How Race Digital grew organic users 376% and ticket purchases 3,029% in seven months for a four-location trampoline park with local SEO and paid search.",
+      "How Race Digital grew organic users 392% and ticket purchases 3,029% in seven months for a four-location trampoline park with local SEO and paid search.",
   },
   {
     slug: "beatroute",
     image: beatrouteImg,
     gallery: [
-      { src: beatrouteTrafficImg, caption: "Organic traffic: from a two-year plateau to 22,738 visits a month", width: 1600, height: 722 },
+      { src: beatrouteTrafficImg, caption: "Organic traffic: from a two-year plateau to 22,738 visits a month", width: 1600, height: 721 },
       { src: beatrouteKeywordsImg, caption: "Organic keywords: 7,952 ranking terms", width: 1600, height: 618 },
     ],
     client: "BeatRoute",
@@ -1267,7 +1267,7 @@ export const caseStudies: CaseStudy[] = [
     gallery: [
       { src: iceBeanieBeforeAfterImg, caption: "Store sessions and sales: October 2024 vs January 2025", width: 1600, height: 448 },
       { src: iceBeanieOctImg, caption: "Google Ads, October 2024: 91.32% ROAS", width: 1600, height: 730 },
-      { src: iceBeanieDecImg, caption: "Google Ads, December 2024: 218.05% ROAS", width: 1600, height: 712 },
+      { src: iceBeanieDecImg, caption: "Google Ads, December 2024: 218.05% ROAS", width: 1600, height: 711 },
     ],
     client: "IceBeanie",
     industry: "E-commerce",
