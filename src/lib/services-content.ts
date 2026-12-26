@@ -198,7 +198,7 @@ export const services: ServiceContent[] = [
   {
     slug: "seo",
     primary: true,
-    updated: "2026-12-25",
+    updated: "2026-12-26",
     proofSlugs: ["naan-kabob", "beatroute", "london-door-company"],
     nav: "SEO",
     eyebrow: "SEO services",
@@ -272,6 +272,24 @@ export const services: ServiceContent[] = [
       },
     ],
     details: [
+      {
+        // Site crawls of one client on 21 August and 1 September 2025, 770 pages each time.
+        eyebrow: "Technical SEO, before and after",
+        heading: "Cleaning up a store that was competing with itself",
+        intro:
+          "A Shopify linen store had hundreds of near-duplicate pages chasing the same searches. We blocked about 450 of them from being crawled, and site errors fell from 2,748 to 2 in 11 days. Part of that drop comes from blocking those pages, which was the point of the work. Client name withheld.",
+        items: [],
+        table: {
+          head: ["Issue", "21 Aug 2025", "1 Sep 2025"],
+          rows: [
+            ["Site errors", "2,748", "2"],
+            ["Duplicate page titles", "457", "2"],
+            ["Duplicate descriptions", "506", "0"],
+            ["Pages more than 3 clicks deep", "319", "0"],
+            ["Pages blocked from crawling", "3", "454"],
+          ],
+        },
+      },
       {
         eyebrow: "What to expect",
         heading: "The first six months of SEO",
