@@ -789,6 +789,11 @@ export const posts: BlogPost[] = [
     metaTitle: "Landing Pages That Convert — Structure We Use | Race Digital",
     metaDescription:
       "The landing page structure Race Digital uses for paid campaigns: one promise, proof early, objections handled and a single obvious next step.",
+    related: [
+      { label: "Website design and development", href: "/services/web-design" },
+      { label: "Outsource web development to India: prices and process", href: "/services/outsource-web-development-to-india" },
+      { label: "Google Ads audit checklist: 10 checks", href: "/blog/cut-wasted-google-ads-spend" },
+    ],
     body: [
       {
         heading: "One promise, above the fold",
@@ -822,6 +827,11 @@ export const posts: BlogPost[] = [
     metaTitle: "Content That Earns Links — Link Building | Race Digital",
     metaDescription:
       "Why link building campaigns fail, and the kinds of assets — original data, useful tools, honest guides — that editors actually cite.",
+    related: [
+      { label: "Our link building service", href: "/services/link-building" },
+      { label: "Content marketing services", href: "/services/content-marketing" },
+      { label: "Outsource SEO to India: prices and process", href: "/services/outsource-seo-to-india" },
+    ],
     body: [
       {
         heading: "Editors link to information, not opinions",
@@ -849,6 +859,11 @@ export const posts: BlogPost[] = [
     metaTitle: "GA4 Reporting Leadership Reads — Race Digital",
     metaDescription:
       "How to build a one-page marketing report from GA4: spend, return, what changed and next month's plan — without the dashboard clutter.",
+    related: [
+      { label: "Google Ads management, with one clear monthly report", href: "/services/ppc" },
+      { label: "Outsource Google Ads to India: prices and process", href: "/services/outsource-google-ads-to-india" },
+      { label: "How Albionshire cut ad spend by 81%", href: "/case-studies/google-ads-albionshire" },
+    ],
     body: [
       {
         heading: "Four questions, one page",
@@ -876,6 +891,11 @@ export const posts: BlogPost[] = [
     metaTitle: "Meta Ads Creative Testing Framework — Race Digital",
     metaDescription:
       "A repeatable Meta ads creative testing loop: three hooks, one offer, clear thresholds and weekly iteration that keeps CPA under control.",
+    related: [
+      { label: "Facebook and Instagram ads management", href: "/services/paid-social-ads" },
+      { label: "Outsource social media to India: prices and process", href: "/services/outsource-social-media-to-india" },
+      { label: "How A$407 of Christmas ads sold 10 gift vouchers", href: "/case-studies/meta-ads-vintage-classic-car-hire" },
+    ],
     body: [
       {
         heading: "Test hooks, not colours",
