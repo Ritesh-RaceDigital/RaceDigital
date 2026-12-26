@@ -1316,6 +1316,7 @@ export const caseStudies: CaseStudy[] = [
       "Since starting on 23 October 2024, ROAS climbed every month: 91.32% in October, 152.81% in November and 218.05% in December, while cost per conversion fell from $58.18 to $27.75.",
       "Monthly store sales grew from $3,336 in October 2024 to $7,138 in January 2025, orders rose from 46 to 117 and the conversion rate nearly doubled from 1.08% to 2.08%, with growth coming from both Google Ads and organic search.",
     ],
+    modified: "2026-12-26",
     serviceSlugs: ["ppc", "seo", "web-design"],
     metaTitle: "IceBeanie Google Ads: 91% to 218% ROAS | Race Digital",
     metaDescription:
