@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
+import { MotionToggle } from "./motion-toggle";
 import { Reveal } from "./reveal";
 import { industries as allIndustries, type Industry } from "@/lib/industries-content";
 
@@ -72,6 +73,7 @@ export function Industries() {
       <Reveal className="mt-14 flex flex-col gap-4 sm:gap-5">
         <IndustryRow items={industries} />
         <IndustryRow items={industriesRow2} reverse />
+        <MotionToggle className="self-end text-muted-foreground" />
       </Reveal>
 
       <Reveal delay={60} className="mt-16 border-t border-border pt-8">

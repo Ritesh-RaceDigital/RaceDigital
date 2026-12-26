@@ -1,5 +1,7 @@
 import { Link } from "@tanstack/react-router";
 
+import { MotionToggle } from "./motion-toggle";
+
 import airRiderz from "@/assets/clients/air-riderz.webp";
 import albionshire from "@/assets/clients/albionshire.webp";
 import americanGo from "@/assets/clients/american-go-foundation.webp";
@@ -33,7 +35,7 @@ export function Ticker() {
   return (
     <section
       aria-label="Businesses we have worked with"
-      className="mx-auto grid max-w-[1440px] items-center gap-x-12 gap-y-5 px-5 py-7 md:px-8 lg:grid-cols-[auto_minmax(0,1fr)]"
+      className="mx-auto grid max-w-[1440px] items-center gap-x-12 gap-y-5 px-5 py-7 md:px-8 lg:grid-cols-[auto_minmax(0,1fr)_auto]"
     >
       <p className="text-center font-display text-lg font-extrabold leading-snug tracking-tight lg:max-w-[9.5rem] lg:text-left">
         Businesses we have worked with
@@ -69,6 +71,7 @@ export function Ticker() {
           ))}
         </div>
       </div>
+      <MotionToggle className="justify-self-center text-muted-foreground" />
     </section>
   );
 }

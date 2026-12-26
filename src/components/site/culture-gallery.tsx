@@ -1,3 +1,4 @@
+import { MotionToggle } from "./motion-toggle";
 import { Reveal } from "./reveal";
 
 import culture1 from "@/assets/culture-1.webp";
@@ -67,6 +68,7 @@ export function CultureGallery() {
       <Reveal delay={60} className="mt-12 flex flex-col gap-4 sm:gap-5">
         <GalleryRow items={rowA} />
         <GalleryRow items={rowB} reverse />
+        <MotionToggle className="self-end text-muted-foreground" />
       </Reveal>
     </section>
   );

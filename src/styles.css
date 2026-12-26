@@ -263,7 +263,14 @@
 /* Plain descendant selector so specificity reliably beats the animation
    shorthand above, regardless of utility generation order. */
 .marquee-row:hover .marquee-track,
-.marquee-row:hover .marquee-track-reverse {
+.marquee-row:hover .marquee-track-reverse,
+.marquee-row:focus-within .marquee-track,
+.marquee-row:focus-within .marquee-track-reverse {
+  animation-play-state: paused;
+}
+
+/* Set by <MotionToggle />: stops every looping animation on the page. */
+[data-motion="paused"] :is(.marquee-track, .marquee-track-reverse, .floaty, .animate-ping) {
   animation-play-state: paused;
 }
 

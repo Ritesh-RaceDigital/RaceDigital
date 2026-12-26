@@ -37,7 +37,7 @@ const lines = [
 ];
 
 export function Contact() {
-  const [interest, setInterest] = useState(interests[0]);
+  const [interest, setInterest] = useState("");
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(false);
@@ -49,10 +49,12 @@ export function Contact() {
     const data = new FormData(form);
     const get = (k: string) => String(data.get(k) ?? "").trim();
     const name = get("name");
+    // Nothing is preselected, so a skipped question is never logged as a Google Ads lead.
+    const service = interest || "Not specified";
 
     data.append("access_key", WEB3FORMS_ACCESS_KEY);
-    data.set("interest", interest);
-    data.set("subject", `Free audit request — ${name || "New enquiry"} (${interest})`);
+    data.set("interest", service);
+    data.set("subject", `Free audit request — ${name || "New enquiry"} (${service})`);
     data.set("from_name", "Race Digital website");
 
     setSending(true);
@@ -66,10 +68,10 @@ export function Contact() {
       });
       const result = await res.json();
       if (result.success) {
-        track("form_submit", { form_name: "contact", interest });
+        track("form_submit", { form_name: "contact", interest: service });
         setSent(true);
         form.reset();
-        setInterest(interests[0]);
+        setInterest("");
         // Dedicated confirmation URL so GTM/GA4 can use a page-view conversion as a backup signal.
         void navigate({ to: "/thank-you" });
       } else {
@@ -83,7 +85,8 @@ export function Contact() {
   };
 
   const field =
-    "w-full border-0 border-b border-border bg-transparent pb-3 pt-2 text-[1.05rem] outline-none transition-colors placeholder:text-muted-foreground/60 focus:border-g-blue";
+    "w-full border-0 border-b border-muted-foreground bg-transparent pb-3 pt-2 text-[1.05rem] outline-none transition-colors placeholder:text-muted-foreground focus:border-g-blue-ink focus:shadow-[inset_0_-1px_0_var(--g-blue-ink)]";
+  const fieldLabel = "block text-sm font-medium text-foreground";
 
   return (
     <section id="talk" className="bg-paper-deep">
@@ -195,11 +198,11 @@ export function Contact() {
 
                 <div className="mt-10 grid gap-9 sm:grid-cols-2">
                   <label className="block">
-                    <span className="tag">01 / name</span>
+                    <span className={fieldLabel}>Name</span>
                     <input required name="name" autoComplete="name" placeholder="Jane Smith" className={field} />
                   </label>
                   <label className="block">
-                    <span className="tag">02 / email</span>
+                    <span className={fieldLabel}>Email</span>
                     <input
                       required
                       type="email"
@@ -210,7 +213,7 @@ export function Contact() {
                     />
                   </label>
                   <label className="block">
-                    <span className="tag">03 / country</span>
+                    <span className={fieldLabel}>Country</span>
                     <input
                       required
                       name="country"
@@ -220,7 +223,7 @@ export function Contact() {
                     />
                   </label>
                   <label className="block">
-                    <span className="tag">04 / phone or whatsapp (optional)</span>
+                    <span className={fieldLabel}>Phone or WhatsApp (optional)</span>
                     <input
                       type="tel"
                       name="phone"
@@ -230,7 +233,7 @@ export function Contact() {
                     />
                   </label>
                   <label className="block sm:col-span-2">
-                    <span className="tag">05 / monthly budget in us$ (optional)</span>
+                    <span className={fieldLabel}>Monthly budget in US$ (optional)</span>
                     <select name="budget" defaultValue="" className={field}>
                       <option value="">Choose a range</option>
                       {budgets.map((b) => (
@@ -243,17 +246,18 @@ export function Contact() {
                 </div>
 
                 <fieldset className="mt-11">
-                  <legend className="tag">06 / service you&apos;re interested in</legend>
+                  <legend className={fieldLabel}>Service you&apos;re interested in (optional)</legend>
                   <div className="mt-5 flex flex-wrap gap-2.5">
                     {interests.map((t) => (
                       <button
                         type="button"
                         key={t}
-                        onClick={() => setInterest(t)}
-                        className={`rounded-full border px-4 py-2 font-display text-[0.7rem] font-semibold uppercase tracking-[0.14em] transition-all duration-300 ${
+                        aria-pressed={interest === t}
+                        onClick={() => setInterest(interest === t ? "" : t)}
+                        className={`rounded-full border px-4 py-2 text-sm font-medium transition-colors duration-300 ${
                           interest === t
                             ? "border-g-blue-ink bg-g-blue-ink text-white"
-                            : "border-border text-muted-foreground hover:border-foreground/50 hover:text-foreground"
+                            : "border-muted-foreground text-foreground hover:border-foreground"
                         }`}
                       >
                         {t}
@@ -263,7 +267,7 @@ export function Contact() {
                 </fieldset>
 
                 <label className="mt-11 block">
-                  <span className="tag">07 / explain your project</span>
+                  <span className={fieldLabel}>Explain your project</span>
                   <textarea
                     required
                     name="message"
@@ -291,7 +295,7 @@ export function Contact() {
                 </label>
 
                 {error && (
-                  <p className="mt-8 text-sm text-destructive">
+                  <p role="alert" className="mt-8 text-sm text-destructive">
                     Something went wrong sending that. Please try again, or write to
                     info@racedigital.in directly.
                   </p>

@@ -157,10 +157,16 @@ export function Hero() {
           Digital marketing for the US, UK, Canada & Australia
         </p>
 
-        <h1 className="display-xl mt-6 max-w-[20ch] -ml-[0.06em] lg:max-w-[calc(100vw-30rem)] lg:text-[clamp(2.75rem,5.6vw,5rem)] xl:max-w-[calc(100vw-44rem)] xl:text-[clamp(3.5rem,4.6vw,5.25rem)]">
-          <Letters text="Google Ads, SEO, social & websites for" />{" "}
-          <span className="text-muted-foreground">
-            <Letters text="small businesses" />
+        <h1
+          aria-label="Google Ads, SEO, social & websites for small businesses"
+          className="display-xl mt-6 max-w-[20ch] -ml-[0.06em] lg:max-w-[calc(100vw-30rem)] lg:text-[clamp(2.75rem,5.6vw,5rem)] xl:max-w-[calc(100vw-44rem)] xl:text-[clamp(3.5rem,4.6vw,5.25rem)]"
+        >
+          {/* Letters are separate elements for the animation, so screen readers get the label */}
+          <span aria-hidden>
+            <Letters text="Google Ads, SEO, social & websites for" />{" "}
+            <span className="text-muted-foreground">
+              <Letters text="small businesses" />
+            </span>
           </span>
         </h1>
 
@@ -181,9 +187,12 @@ export function Hero() {
             className="letter-in mt-8 flex flex-wrap items-center gap-4"
             style={{ animationDelay: "820ms" }}
           >
-            <a href="#talk" className="pill group">
+            <a
+              href="#talk"
+              className="pill group border-g-blue-ink bg-g-blue-ink text-white hover:border-g-red hover:bg-g-red"
+            >
               Get your free audit
-              <span className="pill-chip group-hover:translate-x-0.5">
+              <span className="pill-chip bg-white text-g-blue-ink group-hover:translate-x-0.5">
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>
             </a>
