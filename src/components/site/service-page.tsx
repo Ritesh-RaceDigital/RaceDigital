@@ -81,11 +81,8 @@ export function ServicePage({ service }: { service: ServiceContent }) {
           <div className="mt-14">
             {service.offerings.map((o, i) => (
               <Reveal key={o.title} delay={(i % 4) * 60}>
-                <div className="group grid gap-3 border-t border-border py-7 last:border-b md:grid-cols-[4rem_minmax(0,1fr)_minmax(0,1.15fr)] md:items-baseline md:gap-8">
-                  <span className="font-display text-sm font-bold tracking-widest text-muted-foreground">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="text-xl font-bold tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-2xl">
+                <div className="group grid gap-2 border-t border-border py-5 md:py-7 last:border-b md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:items-baseline md:gap-8">
+                  <h3 className="text-xl font-medium tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-2xl">
                     {o.title}
                   </h3>
                   <p className="text-sm leading-relaxed text-muted-foreground">{o.note}</p>
@@ -109,7 +106,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
             {service.reasons.map((r, i) => (
               <Reveal key={r.title} delay={i * 70}>
                 <span className="block h-px w-10 bg-g-blue" />
-                <h3 className="mt-5 text-lg font-bold tracking-tight">{r.title}</h3>
+                <h3 className="mt-5 text-lg font-medium tracking-tight">{r.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{r.note}</p>
               </Reveal>
             ))}
@@ -130,7 +127,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                 href="https://clutch.co/profile/race-digital"
                 target="_blank"
                 rel="noreferrer"
-                className="link-draw mt-5 inline-block text-sm font-medium"
+                className="tap link-draw mt-5 inline-block text-sm font-medium"
               >
                 Independent reviews: 5.0 on Clutch (2 reviews) →
               </a>
@@ -157,7 +154,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                     <div>
                       <p className="tag">{proof.client}</p>
                       <p
-                        className={`mt-3 font-bold leading-snug tracking-tight ${
+                        className={`mt-3 font-medium leading-snug tracking-tight ${
                           wide ? "text-2xl md:text-[1.7rem]" : "text-lg"
                         }`}
                       >
@@ -166,7 +163,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                       <Link
                         to="/case-studies/$slug"
                         params={{ slug: proof.slug }}
-                        className="link-draw mt-6 inline-block text-sm font-medium"
+                        className="tap link-draw mt-6 inline-block text-sm font-medium"
                       >
                         Read the full case study →
                       </Link>
@@ -187,7 +184,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                         >
                           <dt className="sr-only">{r.label}</dt>
                           <dd>
-                            <span className="font-display text-3xl font-extrabold tracking-tight text-g-blue-ink">
+                            <span className="font-display text-3xl font-medium tracking-tight text-g-blue-ink">
                               {r.value}
                             </span>
                             <span className={`text-xs text-muted-foreground ${wide ? "mt-1 block" : "ml-2"}`}>
@@ -221,7 +218,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                   href={site.url}
                   target="_blank"
                   rel="noreferrer"
-                  className="link-draw text-lg font-bold tracking-tight"
+                  className="link-draw text-lg font-medium tracking-tight"
                 >
                   {site.name}
                 </a>
@@ -256,7 +253,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
           >
             {d.items.map((item, i) => (
               <Reveal key={item.title} delay={i * 70} className="border-t border-border pt-6">
-                <h3 className="text-lg font-bold tracking-tight">{item.title}</h3>
+                <h3 className="text-lg font-medium tracking-tight">{item.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.note}</p>
               </Reveal>
             ))}
@@ -272,7 +269,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
           <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-4">
             {usefulNext.map((l) => (
               <li key={l.href}>
-                <a href={l.href} className="link-draw text-[1.05rem] font-medium">
+                <a href={l.href} className="tap link-draw text-[1.05rem] font-medium">
                   {l.label} →
                 </a>
               </li>
@@ -292,7 +289,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                 params={{ slug: s.slug }}
                 className="group grid gap-2 py-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-baseline md:gap-8"
               >
-                <span className="font-display text-[1.4rem] font-extrabold tracking-tight transition-colors duration-300 group-hover:text-g-blue-ink sm:text-[1.7rem]">
+                <span className="font-display text-[1.4rem] font-medium tracking-tight transition-colors duration-300 group-hover:text-g-blue-ink sm:text-[1.7rem]">
                   {s.nav}
                 </span>
                 <span className="leading-relaxed text-muted-foreground">{serviceNotes[s.slug]}</span>
@@ -300,7 +297,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
             </li>
           ))}
         </ul>
-        <Link to="/services" className="link-draw mt-8 inline-block text-sm font-medium">
+        <Link to="/services" className="tap link-draw mt-8 inline-block text-sm font-medium">
           See all services
         </Link>
       </section>

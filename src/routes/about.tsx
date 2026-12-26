@@ -157,7 +157,7 @@ function AboutPage() {
             </p>
             <Link
               to="/about/ritesh-priyankar"
-              className="link-draw mt-6 inline-block text-sm font-semibold"
+              className="tap link-draw mt-6 inline-block text-sm font-semibold"
             >
               Read Ritesh's story
             </Link>
@@ -176,10 +176,7 @@ function AboutPage() {
           <div className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2">
             {beliefs.map((b, i) => (
               <Reveal key={b.title} delay={i * 70}>
-                <span className="font-display text-sm font-bold tracking-widest text-muted-foreground">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-4 text-xl font-bold tracking-tight sm:text-2xl">{b.title}</h3>
+                <h3 className="text-xl font-medium tracking-tight sm:text-2xl">{b.title}</h3>
                 <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">{b.note}</p>
               </Reveal>
             ))}
@@ -200,15 +197,11 @@ function AboutPage() {
               as="li"
               key={l}
               delay={i * 60}
-              className="group flex min-h-[13rem] flex-col justify-between bg-background p-7 transition-colors duration-500 hover:bg-g-yellow-soft"
+              className="bg-background p-6 md:p-7"
             >
-              <span className="font-display text-xs font-bold tracking-[0.22em] text-muted-foreground">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <span className="font-display text-lg font-bold leading-snug tracking-tight sm:text-xl">
+              <span className="font-display text-lg font-medium leading-snug tracking-tight sm:text-xl">
                 {l}
               </span>
-              <span className="block h-[3px] w-8 bg-g-blue transition-all duration-500 group-hover:w-16" />
             </Reveal>
           ))}
         </ul>

@@ -67,7 +67,7 @@ const groups = [
 export function Services() {
   return (
     <section id="services" className="bg-paper-deep">
-      <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-8 md:py-36">
+      <div className="mx-auto max-w-[1440px] px-5 py-16 md:px-8 md:py-36">
         <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
           <Reveal>
             <h2 className="display-lg max-w-[18ch]">
@@ -81,9 +81,9 @@ export function Services() {
           </Reveal>
         </div>
 
-        <div className="mt-20 space-y-16 md:mt-24 md:space-y-20">
+        <div className="mt-12 space-y-12 md:mt-24 md:space-y-20">
           {groups.map((g) => (
-            <div key={g.label} className="grid gap-8 md:grid-cols-[15rem_1fr] md:gap-14">
+            <div key={g.label} className="grid gap-4 md:grid-cols-[15rem_1fr] md:gap-14">
               <Reveal className="md:sticky md:top-28 md:self-start">
                 <h3 className="font-display text-[1.6rem] font-normal tracking-tight">
                   {g.label}
@@ -98,20 +98,20 @@ export function Services() {
                       as="li"
                       key={s.title}
                       delay={30}
-                      className="group hairline py-8 first:border-t-0 md:first:border-t"
+                      className="group hairline py-4 lg:py-8"
                     >
                       <Link
                         to="/services/$slug"
                         params={{ slug: s.slug }}
-                        className="grid items-start gap-x-10 gap-y-3 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)_auto]"
+                        className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-6 gap-y-3 lg:items-start lg:gap-x-10 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)_auto]"
                       >
-                        <span className="block font-display text-[1.55rem] leading-tight tracking-tight transition-transform duration-500 group-hover:translate-x-1.5 sm:text-[2rem]">
+                        <span className="block font-display text-xl leading-tight tracking-tight transition-transform duration-500 group-hover:translate-x-1.5 sm:text-[2rem]">
                           {s.title}
                         </span>
-                        <span className="block border-l border-transparent text-[0.98rem] leading-relaxed text-muted-foreground transition-colors duration-500 lg:pl-8 lg:group-hover:border-g-blue">
+                        <span className="hidden border-l border-transparent lg:block text-[0.98rem] leading-relaxed text-muted-foreground transition-colors duration-500 lg:pl-8 lg:group-hover:border-g-blue">
                           {s.note}
                         </span>
-                        <span className="pill-chip mt-1 bg-secondary text-foreground transition-all duration-500 group-hover:bg-g-blue group-hover:text-background">
+                        <span className="pill-chip bg-secondary text-foreground transition-colors duration-200 lg:mt-1 group-hover:bg-g-blue group-hover:text-background">
                           <ChevronRight className="size-4" strokeWidth={2.2} />
                         </span>
                       </Link>
@@ -126,7 +126,7 @@ export function Services() {
 
         <Reveal
           delay={60}
-          className="mt-20 flex flex-col gap-6 border-t border-border pt-10 sm:flex-row sm:items-center sm:justify-between"
+          className="mt-12 flex flex-col items-start gap-6 md:mt-20 border-t border-border pt-10 sm:flex-row sm:items-center sm:justify-between"
         >
           <p className="max-w-md text-[1.05rem] leading-relaxed">
             Not sure where to start? Tell us the goal and we&apos;ll recommend the two channels

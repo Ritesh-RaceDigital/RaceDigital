@@ -40,7 +40,7 @@ function IndustryRow({ items, reverse = false }: { items: Industry[]; reverse?: 
                 params={it.caseStudySlug ? { slug: it.caseStudySlug } : undefined}
                 className="group/item flex shrink-0 items-baseline gap-3"
               >
-                <span className="font-display text-[1.75rem] font-extrabold tracking-tight transition-colors duration-300 group-hover/item:text-g-blue sm:text-[2.4rem]">
+                <span className="font-display text-[1.75rem] font-medium tracking-tight transition-colors duration-300 group-hover/item:text-g-blue sm:text-[2.4rem]">
                   {it.name}
                 </span>
                 <span className="hidden text-xs text-muted-foreground sm:inline">{it.note}</span>

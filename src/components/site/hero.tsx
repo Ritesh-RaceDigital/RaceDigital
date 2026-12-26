@@ -70,8 +70,6 @@ function Letters({ text, className = "" }: { text: string; className?: string })
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden bg-background">
-      <span className="pointer-events-none absolute -right-40 -top-24 size-[520px] rounded-full bg-g-yellow-soft blur-3xl" />
-      <span className="pointer-events-none absolute -left-52 top-[38rem] size-[420px] rounded-full bg-g-blue-soft blur-3xl" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 pb-8 pt-16 md:px-8 md:pb-10 md:pt-24">
         <div className="grid items-center gap-x-14 lg:grid-cols-[minmax(0,1fr)_24rem] xl:grid-cols-[minmax(0,1fr)_34rem]">
@@ -154,7 +152,7 @@ export function Hero() {
                   href="https://clutch.co/profile/race-digital"
                   target="_blank"
                   rel="noreferrer"
-                  className="link-draw text-sm font-medium"
+                  className="tap link-draw text-sm font-medium"
                 >
                   Rated 5.0 on Clutch (2 reviews) →
                 </a>
@@ -181,7 +179,7 @@ export function Hero() {
               <Link
                 to="/case-studies/$slug"
                 params={{ slug: "google-ads-albionshire" }}
-                className="link-draw mt-3 block w-fit font-medium text-g-blue-ink"
+                className="tap link-draw mt-3 block w-fit font-medium text-g-blue-ink"
               >
                 See how we did it
               </Link>
@@ -189,21 +187,20 @@ export function Hero() {
           </figure>
         </div>
 
-        <div className="mt-16 grid gap-px overflow-hidden rounded-2xl bg-border sm:grid-cols-2 lg:grid-cols-4 lg:mt-24">
+        <div className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border bg-border lg:grid-cols-4 lg:mt-24">
           {stats.map((s, i) => (
             <Reveal key={s.label} delay={i * 80} className="group bg-background">
               <Link
                 to="/case-studies/$slug"
                 params={{ slug: s.slug }}
-                className="block px-6 py-8 sm:px-8 sm:py-10"
+                className="block h-full px-4 py-6 sm:px-8 sm:py-10"
               >
-                <span className="block h-[3px] w-8 bg-g-blue transition-all duration-500 group-hover:w-16" />
-                <p className="mt-5 font-display text-4xl font-normal tracking-tight sm:text-[3rem]">
+                <p className="font-display text-[1.75rem] leading-tight transition-colors duration-200 group-hover:text-g-blue-ink font-normal tracking-tight sm:text-[3rem]">
                   {s.value}
                 </p>
                 <p className="mt-2 text-sm text-muted-foreground">{s.label}</p>
-                <span className="mt-3 inline-block text-xs font-medium text-g-blue-ink">
-                  Read the case study →
+                <span className="mt-3 inline-block text-sm font-medium text-g-blue-ink">
+                  Read case study
                 </span>
               </Link>
             </Reveal>

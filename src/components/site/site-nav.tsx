@@ -43,7 +43,7 @@ export function SiteNav() {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-all duration-300 ${
+      className={`sticky top-0 z-50 transition-colors duration-300 ${
         scrolled ? "border-b border-border bg-background/90 backdrop-blur-md" : "bg-background"
       }`}
     >
@@ -62,7 +62,7 @@ export function SiteNav() {
             >
               Services
             </Link>
-            <div className="invisible absolute inset-x-0 top-full z-50 mx-auto max-w-[1100px] px-5 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+            <div className="invisible absolute inset-x-0 top-full z-50 mx-auto max-w-[1100px] px-5 opacity-0 transition-[opacity,visibility] duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
               <div className="overflow-hidden rounded-2xl border border-border bg-background shadow-[0_30px_60px_-40px_rgba(0,0,0,0.45)]">
                 <ul className="grid grid-cols-5 gap-x-6 p-7">
                   {serviceGroups.map((g) => (
@@ -70,7 +70,7 @@ export function SiteNav() {
                       <Link
                         to="/services/$slug"
                         params={{ slug: g.main }}
-                        className="block text-[0.95rem] font-bold leading-snug text-foreground transition-colors hover:text-g-blue-ink"
+                        className="block text-[0.95rem] font-medium leading-snug text-foreground transition-colors hover:text-g-blue-ink"
                       >
                         {getService(g.main).nav}
                       </Link>
@@ -96,7 +96,7 @@ export function SiteNav() {
                   <Link
                     to="/services/$slug"
                     params={{ slug: OUTSOURCE_GUIDE }}
-                    className="text-[0.95rem] font-bold text-foreground transition-colors hover:text-g-blue-ink"
+                    className="text-[0.95rem] font-medium text-foreground transition-colors hover:text-g-blue-ink"
                   >
                     Outsource to India: the guide
                   </Link>
@@ -165,7 +165,7 @@ export function SiteNav() {
 
 
           <AuditLink
-            className="group inline-flex items-center gap-2.5 rounded-full bg-g-blue-ink px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_30px_-16px_var(--g-blue)]"
+            className="group inline-flex items-center gap-2.5 rounded-full bg-g-blue-ink px-5 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-g-red"
           >
             Get your free audit
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
@@ -193,7 +193,7 @@ export function SiteNav() {
             <Link
               key={l.to}
               to={l.to}
-              className="block border-b border-border py-3 font-display text-2xl font-extrabold"
+              className="block border-b border-border py-3 font-display text-2xl font-medium"
             >
               {l.label}
             </Link>
@@ -242,7 +242,7 @@ export function SiteNav() {
               key={l.hash}
               href={homeHref(l.hash)}
               onClick={() => setOpen(false)}
-              className="block border-b border-border py-3 font-display text-2xl font-extrabold"
+              className="block border-b border-border py-3 font-display text-2xl font-medium"
             >
               {l.label}
             </a>

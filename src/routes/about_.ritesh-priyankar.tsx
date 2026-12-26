@@ -133,7 +133,7 @@ function FounderPage() {
                 )}
               </div>
               <div>
-                <h3 className="text-xl font-bold tracking-tight sm:text-2xl">{c.company}</h3>
+                <h3 className="text-xl font-medium tracking-tight sm:text-2xl">{c.company}</h3>
                 <p className="mt-1 text-sm font-medium">{c.role}</p>
                 <p className="mt-1 text-sm text-muted-foreground">{c.dates}</p>
               </div>
@@ -187,7 +187,7 @@ function FounderPage() {
                   params={{ slug: p.slug }}
                   className="group flex flex-col gap-2 py-6 md:flex-row md:items-baseline md:justify-between md:gap-8"
                 >
-                  <span className="font-display text-[1.3rem] font-extrabold leading-tight tracking-tight transition-colors group-hover:text-g-blue-ink">
+                  <span className="font-display text-[1.3rem] font-medium leading-tight tracking-tight transition-colors group-hover:text-g-blue-ink">
                     {p.title}
                   </span>
                   <span className="shrink-0 text-sm text-muted-foreground">

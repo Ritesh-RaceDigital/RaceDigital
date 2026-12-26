@@ -49,14 +49,14 @@ const deliverables = [
 export function Method() {
   return (
     <section id="method" className="border-y border-border bg-paper-deep">
-      <div className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
+      <div className="mx-auto max-w-[1440px] px-5 py-16 md:px-8 md:py-28">
         <Reveal className="max-w-3xl">
           <h2 className="text-[2.4rem] leading-[1.02] sm:text-5xl">
             Most agencies sell you a process. We&apos;d rather just show you the calendar.
           </h2>
         </Reveal>
 
-        <div className="mt-16 grid gap-12 lg:grid-cols-[1fr_22rem] lg:gap-16">
+        <div className="mt-10 grid gap-12 md:mt-16 lg:grid-cols-[1fr_22rem] lg:gap-16">
           {/* Left: timeline */}
           <div>
             <ol className="relative border-l border-dashed border-foreground/20 pl-8 sm:pl-12">
@@ -65,13 +65,13 @@ export function Method() {
                   as="li"
                   key={s.title}
                   delay={40}
-                  className="group relative pb-11 last:pb-0"
+                  className="group relative pb-8 sm:pb-11 last:pb-0"
                 >
                   <span
                     className={`absolute -left-[2.09rem] top-2 size-2.5 rounded-full ring-4 ring-paper-deep sm:-left-[3.34rem] ${s.dot}`}
                   />
                   <div className="grid gap-2 sm:grid-cols-[8.5rem_1fr] sm:gap-8">
-                    <span className="font-display text-xs font-bold text-muted-foreground sm:pt-2">
+                    <span className="font-display text-xs font-medium text-muted-foreground sm:pt-2">
                       {s.day}
                     </span>
                     <div>
@@ -100,7 +100,7 @@ export function Method() {
               <div className="relative rounded-2xl border border-border bg-paper p-6 shadow-sm">
                 <div className="flex items-center justify-between">
                   <span className="tag">Sprint board</span>
-                  <span className="font-display text-xs font-bold text-muted-foreground">
+                  <span className="font-display text-xs font-medium text-muted-foreground">
                     14 days
                   </span>
                 </div>
@@ -110,7 +110,7 @@ export function Method() {
                   {["W1", "W2", "W3", "W4"].map((w, i) => (
                     <div
                       key={w}
-                      className={`flex h-16 flex-1 flex-col items-center justify-center rounded-lg border text-xs font-bold ${
+                      className={`flex h-16 flex-1 flex-col items-center justify-center rounded-lg border text-xs font-medium ${
                         i < 2
                           ? "border-g-blue/30 bg-g-blue-soft text-g-blue"
                           : "border-border bg-paper-deep text-muted-foreground"
@@ -156,7 +156,7 @@ export function Method() {
 
               {/* Floating stat card */}
               <div className="mt-5 rounded-2xl border border-border bg-paper p-5 shadow-sm">
-                <p className="text-xs font-bold text-muted-foreground">
+                <p className="text-xs font-medium text-muted-foreground">
                   Our standard timeline
                 </p>
                 <p className="mt-1 font-display text-4xl font-semibold text-foreground">

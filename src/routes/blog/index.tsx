@@ -64,7 +64,7 @@ function BlogIndex() {
               )}
               <div>
                 <p className="text-xs text-g-blue-ink">{lead.category}</p>
-                <h2 className="mt-5 font-display text-[2rem] font-extrabold leading-[1.05] tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[2.8rem]">
+                <h2 className="mt-5 font-display text-[2rem] font-medium leading-[1.05] tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[2.8rem]">
                   {lead.title}
                 </h2>
                 <p className="mt-5 max-w-xl text-[1.02rem] leading-relaxed text-muted-foreground">
@@ -109,7 +109,7 @@ function BlogIndex() {
                   <span className="text-xs text-g-blue-ink">
                     {p.category}
                   </span>
-                  <h3 className="mt-3 font-display text-[1.5rem] font-extrabold leading-tight tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[1.9rem]">
+                  <h3 className="mt-3 font-display text-[1.5rem] font-medium leading-tight tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[1.9rem]">
                     {p.title}
                   </h3>
                 </div>

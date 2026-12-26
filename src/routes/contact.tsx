@@ -72,7 +72,7 @@ function ContactPage() {
               <p className="tag">{d.label}</p>
               <a
                 href={d.href}
-                className="mt-4 block font-display text-xl font-extrabold tracking-tight transition-colors hover:text-g-blue sm:text-2xl"
+                className="mt-4 block font-display text-xl font-medium tracking-tight transition-colors hover:text-g-blue sm:text-2xl"
               >
                 {d.value}
               </a>

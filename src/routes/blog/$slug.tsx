@@ -99,13 +99,11 @@ function FeaturedImage({ post }: { post: BlogPost }) {
     <div
       role="img"
       aria-label={`${post.category} — ${post.title}`}
-      className="relative flex aspect-[21/9] w-full items-center justify-center overflow-hidden rounded-3xl border border-border bg-gradient-to-br from-g-yellow-soft via-background to-g-blue-soft"
+      className="relative flex aspect-[21/9] w-full items-center justify-center overflow-hidden rounded-3xl border border-border bg-g-yellow-soft"
     >
-      <span className="pointer-events-none absolute -left-16 -top-20 size-72 rounded-full bg-g-blue/10 blur-3xl" />
-      <span className="pointer-events-none absolute -bottom-24 -right-10 size-80 rounded-full bg-g-blue/15 blur-3xl" />
       <span className="pointer-events-none absolute inset-6 rounded-[1.25rem] border border-g-blue/10 sm:inset-10" />
       <div className="relative flex flex-col items-center gap-4">
-        <span className="flex size-20 items-center justify-center rounded-3xl border border-white bg-background/80 text-g-blue shadow-[0_24px_60px_-24px_rgba(242,101,34,0.7)] backdrop-blur-md sm:size-28">
+        <span className="flex size-20 items-center justify-center rounded-3xl border border-white bg-background/80 text-g-blue backdrop-blur-md sm:size-28">
           <Icon className="size-9 sm:size-12" strokeWidth={1.75} />
         </span>
         <span className="font-display text-xs font-semibold text-g-blue-ink">
@@ -141,7 +139,6 @@ function BlogPostRoute() {
     <PageShell>
       <article>
         <header className="relative overflow-hidden border-b border-border bg-background">
-          <span className="pointer-events-none absolute -right-40 -top-32 size-[440px] rounded-full bg-g-yellow-soft blur-3xl" />
           <div className="relative mx-auto max-w-[860px] px-5 pb-16 pt-14 md:px-8 md:pb-20 md:pt-20">
             <Link to="/blog" className="tag inline-block hover:text-foreground">
               ← all notes
@@ -171,7 +168,7 @@ function BlogPostRoute() {
           {post.body.map((section, i) => (
             <Reveal key={section.heading} delay={(i % 3) * 60} className="mb-12 last:mb-0">
               <section>
-                <h2 className="font-display text-[1.6rem] font-extrabold leading-tight tracking-tight sm:text-[2rem]">
+                <h2 className="font-display text-[1.6rem] font-medium leading-tight tracking-tight sm:text-[2rem]">
                   {section.heading}
                 </h2>
                 {section.paragraphs.map((p) => (
@@ -202,7 +199,7 @@ function BlogPostRoute() {
                 ))}
                 {section.outcome && (
                   <p className="mt-6 rounded-2xl border border-g-blue/25 bg-g-blue-soft px-5 py-4 leading-relaxed text-foreground">
-                    <strong className="font-display font-extrabold text-g-blue-ink">Done when: </strong>
+                    <strong className="font-display font-medium text-g-blue-ink">Done when: </strong>
                     {section.outcome}
                   </p>
                 )}
@@ -251,7 +248,7 @@ function BlogPostRoute() {
                   <span className="text-xs text-muted-foreground">
                     {p.category}
                   </span>
-                  <h3 className="font-display text-[1.35rem] font-extrabold leading-tight tracking-tight transition-colors duration-300 group-hover:text-g-blue">
+                  <h3 className="font-display text-[1.35rem] font-medium leading-tight tracking-tight transition-colors duration-300 group-hover:text-g-blue">
                     {p.title}
                   </h3>
                   <span className="pill-chip shrink-0 transition-transform duration-300 group-hover:translate-x-1">

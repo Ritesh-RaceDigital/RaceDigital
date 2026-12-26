@@ -27,8 +27,6 @@ export function PageHero({
 }) {
   return (
     <section className="relative overflow-hidden border-b border-border bg-background">
-      <span className="pointer-events-none absolute -right-40 -top-32 size-[440px] rounded-full bg-g-yellow-soft blur-3xl" />
-      <span className="pointer-events-none absolute -left-44 top-56 size-[360px] rounded-full bg-g-blue-soft blur-3xl" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 pb-20 pt-14 md:px-8 md:pb-28 md:pt-20">
         {crumbs && (
@@ -38,7 +36,7 @@ export function PageHero({
                 <li key={c.path} className="flex gap-2">
                   {i < crumbs.length - 1 ? (
                     <>
-                      <a href={c.path} className="link-draw">
+                      <a href={c.path} className="tap link-draw">
                         {c.name}
                       </a>
                       <span aria-hidden="true">/</span>

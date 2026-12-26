@@ -227,6 +227,16 @@
 }
 
 
+/* Grows the touch area of a small text link to about 44px without moving the layout */
+@utility tap {
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -12px -8px;
+  }
+}
+
 /* Underline that draws in on hover */
 @utility link-draw {
   position: relative;
@@ -369,7 +379,10 @@
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 0.95rem;
-  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition:
+    color 0.2s ease-out,
+    background-color 0.2s ease-out,
+    border-color 0.2s ease-out;
   &:hover {
     border-color: var(--ink);
     background: color-mix(in oklab, var(--ink) 4%, transparent);

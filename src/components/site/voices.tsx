@@ -5,15 +5,33 @@ import { Reveal } from "./reveal";
 // Sourced results taken from the published case studies (no unverified quotes here;
 // see src/lib/testimonials.ts and the hidden <Reviews /> component for client quotes).
 const proof = [
-  { stat: "0 → 30K", label: "monthly organic visitors for a Toronto restaurant", slug: "naan-kabob", accent: "border-l-g-blue" },
-  { stat: "+367%", label: "demo bookings for a B2B SaaS company", slug: "beatroute", accent: "border-l-g-red" },
-  { stat: "91% → 218%", label: "Google Ads ROAS in three months for IceBeanie", slug: "icebeanie", accent: "border-l-g-green" },
+  {
+    stat: "0 → 30K",
+    label: "monthly organic visitors for a Toronto restaurant",
+    slug: "naan-kabob",
+    accent: "border-l-g-blue",
+  },
+  {
+    stat: "+367%",
+    label: "demo bookings for a B2B SaaS company",
+    slug: "beatroute",
+    accent: "border-l-g-red",
+  },
+  {
+    stat: "91% → 218%",
+    label: "Google Ads ROAS in three months for IceBeanie",
+    slug: "icebeanie",
+    accent: "border-l-g-green",
+  },
 ];
 
-export function Voices() {
+/** `showResults` is off on the homepage, where these results already appear in the case studies. */
+export function Voices({ showResults = true }: { showResults?: boolean }) {
   return (
     <section id="studio" className="border-t border-border bg-foreground text-background">
-      <div className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
+      <div
+        className={`mx-auto max-w-[1440px] px-5 md:px-8 ${showResults ? "py-20 md:py-28" : "py-14 md:py-20"}`}
+      >
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
             <h2 className="text-4xl sm:text-5xl">
@@ -37,29 +55,31 @@ export function Voices() {
             </div>
             <Link
               to="/contact"
-              className="link-draw mt-8 inline-block text-sm font-semibold text-g-yellow"
+              className="tap link-draw mt-8 inline-block text-sm font-semibold text-g-yellow"
             >
               Get your free audit →
             </Link>
           </Reveal>
 
-          <div className="grid gap-5">
-            {proof.map((p, i) => (
-              <Reveal key={p.slug} delay={i * 90} className={`border-l-2 pl-6 ${p.accent}`}>
-                <p className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-                  {p.stat}
-                </p>
-                <p className="mt-2 text-background/65">{p.label}</p>
-                <Link
-                  to="/case-studies/$slug"
-                  params={{ slug: p.slug }}
-                  className="link-draw mt-3 inline-block text-sm font-semibold text-g-yellow"
-                >
-                  Read the case study →
-                </Link>
-              </Reveal>
-            ))}
-          </div>
+          {showResults && (
+            <div className="grid gap-5">
+              {proof.map((p, i) => (
+                <Reveal key={p.slug} delay={i * 90} className={`border-l-2 pl-6 ${p.accent}`}>
+                  <p className="font-display text-4xl font-medium tracking-tight sm:text-5xl">
+                    {p.stat}
+                  </p>
+                  <p className="mt-2 text-background/65">{p.label}</p>
+                  <Link
+                    to="/case-studies/$slug"
+                    params={{ slug: p.slug }}
+                    className="tap link-draw mt-3 inline-block text-sm font-semibold text-g-yellow"
+                  >
+                    Read the case study →
+                  </Link>
+                </Reveal>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </section>

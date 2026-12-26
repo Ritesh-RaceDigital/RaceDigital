@@ -5,9 +5,9 @@ import { Reveal } from "./reveal";
 import { getCaseStudy, type CaseStudy } from "@/lib/case-studies-content";
 
 const featured = [
-  "google-ads-albionshire",
-  "google-ad-grants-american-go-foundation",
-  "naan-kabob",
+  // Not the ones in the hero, so no result appears twice on the homepage.
+  "beatroute",
+  "icebeanie",
   "warranty67",
 ]
   .map((slug) => getCaseStudy(slug))
@@ -16,7 +16,7 @@ const featured = [
 export function Results() {
   return (
     <section id="results" className="border-y border-border bg-paper-deep">
-      <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-8 md:py-32">
+      <div className="mx-auto max-w-[1440px] px-5 py-16 md:px-8 md:py-32">
         <Reveal className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <p className="tag">case studies</p>
@@ -29,7 +29,7 @@ export function Results() {
           </p>
         </Reveal>
 
-        <div className="mt-16 md:mt-20">
+        <div className="mt-10 md:mt-20">
           {/* column headers — desktop only */}
           <div className="hidden grid-cols-12 gap-10 pb-4 lg:grid">
             <p className="tag col-span-3">client</p>
@@ -43,7 +43,7 @@ export function Results() {
               key={c.slug}
               as="article"
               delay={40}
-              className="hairline grid gap-6 py-10 lg:grid-cols-12 lg:gap-10 lg:py-12"
+              className="hairline grid gap-4 py-8 lg:grid-cols-12 lg:gap-10 lg:py-12"
             >
               <div className="lg:col-span-3">
                 <h3 className="font-display text-[1.45rem] leading-tight tracking-tight">
@@ -61,12 +61,10 @@ export function Results() {
               </div>
 
               <p className="text-[0.95rem] leading-relaxed text-muted-foreground lg:col-span-3">
-                <span className="tag mb-2 block lg:hidden">the story</span>
                 {c.oneLine ?? c.summary}
               </p>
 
-              <div className="text-[0.95rem] leading-relaxed text-muted-foreground lg:col-span-3">
-                <span className="tag mb-2 block lg:hidden">what we did</span>
+              <div className="hidden text-[0.95rem] leading-relaxed text-muted-foreground lg:col-span-3 lg:block">
                 <ul className="space-y-1">
                   {c.approach.slice(0, 3).map((a) => (
                     <li key={a.title}>{a.title}</li>

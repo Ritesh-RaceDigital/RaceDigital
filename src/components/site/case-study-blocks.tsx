@@ -6,7 +6,7 @@ export function ComparisonTable({ data }: { data: Comparison }) {
     <figure className="min-w-0">
       <div className="overflow-x-auto rounded-2xl border border-border bg-card">
         <table className="w-full text-left text-sm" style={{ minWidth: `${Math.max(32, data.head.length * 8)}rem` }}>
-          <caption className="border-b border-border px-5 py-4 text-left font-display text-lg font-extrabold tracking-tight">
+          <caption className="border-b border-border px-5 py-4 text-left font-display text-lg font-medium tracking-tight">
             {data.caption}
           </caption>
           <thead>
@@ -63,7 +63,7 @@ export function MonthlyChart({ data }: { data: MonthlySeries }) {
 
   return (
     <figure className="min-w-0">
-      <h3 className="font-display text-lg font-extrabold tracking-tight">{data.title}</h3>
+      <h3 className="font-display text-lg font-medium tracking-tight">{data.title}</h3>
       {data.legend && (
         <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-xs text-muted-foreground">
           {data.legend.map((l) => (

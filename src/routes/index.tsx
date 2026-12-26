@@ -54,7 +54,7 @@ function Index() {
         <WhyUs />
         <Method />
         <Results />
-        <Voices />
+        <Voices showResults={false} />
         <Industries />
         <Faq />
         <FinalCta />

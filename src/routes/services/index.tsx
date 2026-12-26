@@ -84,7 +84,7 @@ function ServiceGroup({
   return (
     <Reveal className="grid gap-x-10 gap-y-8 border-t border-border py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
       <div>
-        <h2 className="font-display text-[1.8rem] font-extrabold leading-tight tracking-tight sm:text-[2.3rem]">
+        <h2 className="font-display text-[1.8rem] font-medium leading-tight tracking-tight sm:text-[2.3rem]">
           <Link
             to="/services/$slug"
             params={{ slug: main }}
@@ -105,7 +105,7 @@ function ServiceGroup({
               <Link
                 to="/services/$slug"
                 params={{ slug: c.slug }}
-                className="link-draw text-lg font-bold tracking-tight"
+                className="link-draw text-lg font-medium tracking-tight"
               >
                 {c.label}
               </Link>

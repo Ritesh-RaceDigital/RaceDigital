@@ -36,7 +36,7 @@ export function Awards() {
         >
           {recognitions.map((r, i) => (
             <Reveal key={r.title} delay={i * 70} className="border-t border-border pt-5">
-              <h3 className="font-display text-lg font-extrabold leading-snug tracking-tight">
+              <h3 className="font-display text-lg font-medium leading-snug tracking-tight">
                 {r.title}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{r.note}</p>

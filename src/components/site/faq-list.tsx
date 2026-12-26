@@ -35,7 +35,7 @@ export function FaqList({
                     className="w-full border-t border-border py-6 text-left last:border-b"
                   >
                     <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-6">
-                      <h3 className="text-lg font-bold tracking-tight sm:text-xl">{f.q}</h3>
+                      <h3 className="text-lg font-medium tracking-tight sm:text-xl">{f.q}</h3>
                       <span
                         className={`mt-1 shrink-0 text-lg text-g-blue transition-transform duration-300 ${isOpen ? "rotate-45" : ""}`}
                       >

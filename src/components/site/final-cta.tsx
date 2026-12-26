@@ -7,9 +7,7 @@ import { Reveal } from "./reveal";
 export function FinalCta() {
   return (
     <section className="px-3 py-16 md:px-5 md:py-24">
-      <Reveal className="relative mx-auto max-w-[1440px] overflow-hidden rounded-[2.5rem] bg-secondary px-7 py-20 sm:px-16 sm:py-28 md:rounded-[3rem]">
-        <span className="pointer-events-none absolute -right-24 -top-24 size-[26rem] rounded-full bg-g-green-soft blur-3xl" />
-        <span className="pointer-events-none absolute -bottom-28 left-0 size-72 rounded-full bg-g-blue-soft blur-3xl" />
+      <Reveal className="relative mx-auto max-w-[1440px] overflow-hidden rounded-[2.5rem] bg-secondary px-7 py-14 sm:px-16 sm:py-28 md:rounded-[3rem]">
 
         <div className="relative grid items-center gap-14 lg:grid-cols-2 lg:gap-10">
           {/* Left: copy */}
@@ -35,7 +33,7 @@ export function FinalCta() {
           </div>
 
           {/* Right: audit report composition */}
-          <div className="relative flex min-h-[340px] items-center justify-center sm:min-h-[400px] lg:min-h-[440px]">
+          <div className="relative hidden min-h-[440px] items-center justify-center lg:flex">
             {/* Orbiting dashed rings */}
             <span className="pointer-events-none absolute aspect-square w-[78%] rounded-full border border-dashed border-foreground/8" />
             <span className="pointer-events-none absolute aspect-square w-[110%] rounded-full border border-foreground/[0.04]" />
@@ -76,8 +74,7 @@ export function FinalCta() {
 
             {/* Floating finding cards */}
             <div
-              className="absolute right-0 top-2 z-20 w-44 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-48 rotate-[2.5deg] floaty"
-              style={{ animationDelay: "0.4s" }}
+              className="absolute right-0 top-2 z-20 w-44 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-48 rotate-[2.5deg]"
             >
               <p className="text-xs font-semibold text-muted-foreground">
                 Wasted spend (example)
@@ -91,8 +88,7 @@ export function FinalCta() {
             </div>
 
             <div
-              className="absolute -left-2 bottom-10 z-20 w-44 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-48 rotate-[-3.5deg] floaty"
-              style={{ animationDelay: "1.8s" }}
+              className="absolute -left-2 bottom-10 z-20 w-44 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-48 rotate-[-3.5deg]"
             >
               <p className="text-xs font-semibold text-muted-foreground">
                 Broken events (example)
@@ -102,19 +98,13 @@ export function FinalCta() {
             </div>
 
             <div
-              className="absolute right-2 bottom-0 z-20 w-40 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-44 rotate-[1.5deg] floaty"
-              style={{ animationDelay: "3.2s" }}
+              className="absolute right-2 bottom-0 z-20 w-40 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-44 rotate-[1.5deg]"
             >
               <p className="text-xs font-semibold text-muted-foreground">
                 Missed keywords (example)
               </p>
               <p className="mt-1 font-display text-2xl font-medium text-g-blue">34</p>
             </div>
-
-            {/* Small decorative dots */}
-            <span className="pointer-events-none absolute left-[12%] top-[18%] size-2 rounded-full bg-g-yellow" />
-            <span className="pointer-events-none absolute right-[14%] top-[60%] size-1.5 rounded-full bg-g-green" />
-            <span className="pointer-events-none absolute bottom-[22%] left-[20%] size-1.5 rounded-full bg-g-blue" />
           </div>
         </div>
       </Reveal>

@@ -131,7 +131,7 @@ function CaseStudyRoute() {
                     {r.was && ` (was ${r.was})`}
                     {r.range && `, ${r.range}`}
                   </dt>
-                  <dd className="font-display text-[2.1rem] sm:text-[2.6rem] font-extrabold leading-none tracking-tight text-white md:text-[3.6rem]">
+                  <dd className="font-display text-[2.1rem] sm:text-[2.6rem] font-medium leading-none tracking-tight text-white md:text-[3.6rem]">
                     {r.value}
                   </dd>
                 </div>
@@ -164,7 +164,7 @@ function CaseStudyRoute() {
                   className="flex min-w-[15rem] flex-1 basis-[15rem] flex-col items-center rounded-2xl border border-border bg-background px-6 py-9 text-center shadow-[0_18px_40px_-30px_rgba(40,20,10,0.35)]"
                 >
                   <span className="block h-[3px] w-8 bg-g-blue" />
-                  <p className="mt-5 font-display text-[2.6rem] font-extrabold leading-none tracking-tight text-g-blue-ink sm:text-[3.2rem]">
+                  <p className="mt-5 font-display text-[2.6rem] font-medium leading-none tracking-tight text-g-blue-ink sm:text-[3.2rem]">
                     {r.value}
                   </p>
                   <p className="mt-3 text-sm font-medium text-foreground">{r.label}</p>
@@ -282,10 +282,10 @@ function CaseStudyRoute() {
             {study.approach.map((a, i) => (
               <Reveal key={a.title} delay={i * 60}>
                 <div className="grid gap-3 border-t border-border py-8 last:border-b md:grid-cols-[4rem_minmax(0,0.9fr)_minmax(0,1.2fr)] md:items-baseline md:gap-8">
-                  <span className="font-display text-sm font-bold tracking-widest text-muted-foreground">
+                  <span className="font-display text-sm font-medium text-muted-foreground">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="font-display text-xl font-extrabold tracking-tight sm:text-2xl">
+                  <h3 className="font-display text-xl font-medium tracking-tight sm:text-2xl">
                     {a.title}
                   </h3>
                   <p className="text-sm leading-relaxed text-muted-foreground">{a.note}</p>
@@ -356,7 +356,7 @@ function CaseStudyRoute() {
           <Reveal delay={80}>
             {study.quote && (
               <figure className="border-t-2 border-g-blue bg-card px-8 py-10">
-                <blockquote className="font-display text-xl font-extrabold leading-snug tracking-tight sm:text-2xl">
+                <blockquote className="font-display text-xl font-medium leading-snug tracking-tight sm:text-2xl">
                   “{study.quote.text}”
                 </blockquote>
                 <figcaption className="mt-6 text-sm text-muted-foreground">
@@ -367,13 +367,13 @@ function CaseStudyRoute() {
 
             <div className={study.quote ? "mt-10" : undefined}>
               <p className="tag">Services used</p>
-              <ul className="mt-4 space-y-2">
+              <ul className="mt-5 space-y-6">
                 {related.map((s) => (
                   <li key={s.slug}>
                     <Link
                       to="/services/$slug"
                       params={{ slug: s.slug }}
-                      className="link-draw text-sm font-medium"
+                      className="tap link-draw text-sm font-medium"
                     >
                       {s.nav} →
                     </Link>
@@ -398,7 +398,7 @@ function CaseStudyRoute() {
                   className="group block border-t border-border pt-5"
                 >
                   <span className="tag">{o.industry}</span>
-                  <h3 className="mt-3 font-display text-lg font-extrabold tracking-tight transition-colors group-hover:text-g-blue">
+                  <h3 className="mt-3 font-display text-lg font-medium tracking-tight transition-colors group-hover:text-g-blue">
                     {o.client}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">

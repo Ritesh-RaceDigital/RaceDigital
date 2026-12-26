@@ -37,7 +37,7 @@ export function Ticker() {
       aria-label="Businesses we have worked with"
       className="mx-auto grid max-w-[1440px] items-center gap-x-12 gap-y-5 px-5 py-7 md:px-8 lg:grid-cols-[auto_minmax(0,1fr)_auto]"
     >
-      <p className="text-center font-display text-lg font-extrabold leading-snug tracking-tight lg:max-w-[9.5rem] lg:text-left">
+      <p className="text-center font-display text-lg font-medium leading-snug tracking-tight lg:max-w-[9.5rem] lg:text-left">
         Businesses we have worked with
       </p>
       <div className="marquee-row overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_7%,#000_93%,transparent)] motion-reduce:overflow-x-auto">

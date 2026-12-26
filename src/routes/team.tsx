@@ -72,7 +72,7 @@ function TeamPage() {
                   loading="lazy"
                   width={640}
                   height={800}
-                  className="aspect-[4/5] h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                  className="aspect-[4/5] h-full w-full object-cover"
                 />
                 <span className="absolute bottom-4 left-4 rounded-full bg-background/90 px-3 py-1 text-xs text-muted-foreground backdrop-blur">
                   {leadership[0].focus}
@@ -80,7 +80,7 @@ function TeamPage() {
               </div>
 
               <div className="flex flex-col justify-center p-8 md:p-12 lg:p-16">
-                <h2 className="font-display text-[2.1rem] font-extrabold leading-tight tracking-tight sm:text-[2.6rem]">
+                <h2 className="font-display text-[2.1rem] font-medium leading-tight tracking-tight sm:text-[2.6rem]">
                   {leadership[0].name}
                 </h2>
                 <p className="mt-2 text-base font-medium text-g-blue-ink">{leadership[0].role}</p>
@@ -92,7 +92,7 @@ function TeamPage() {
                 <dl className="mt-10 grid max-w-2xl grid-cols-3 gap-4">
                   {founderStats.map((s) => (
                     <div key={s.label} className="rounded-xl bg-background p-5">
-                      <dd className="font-display text-[1.9rem] font-extrabold tracking-tight">
+                      <dd className="font-display text-[1.9rem] font-medium tracking-tight">
                         <Counter to={s.to} suffix={s.suffix} />
                       </dd>
                       <dt className="mt-1 text-xs leading-snug text-muted-foreground">
@@ -112,11 +112,11 @@ function TeamPage() {
                   <a
                     href="https://calendly.com/ritesh-p-racedigital/30min"
                     rel="noopener"
-                    className="link-draw text-sm font-medium"
+                    className="tap link-draw text-sm font-medium"
                   >
                     Book a 30-minute call →
                   </a>
-                  <Link to="/about/ritesh-priyankar" className="link-draw text-sm font-medium">
+                  <Link to="/about/ritesh-priyankar" className="tap link-draw text-sm font-medium">
                     More about Ritesh →
                   </Link>
                 </div>
@@ -137,18 +137,18 @@ function TeamPage() {
                       loading="lazy"
                       width={640}
                       height={800}
-                      className="aspect-[4/5] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                      className="aspect-[4/5] w-full object-cover"
                     />
                     <span className="absolute bottom-4 left-4 rounded-full bg-background/90 px-3 py-1 text-xs text-muted-foreground backdrop-blur">
                       {m.focus}
                     </span>
                   </div>
                   <div>
-                    <h2 className="font-display text-[1.7rem] font-extrabold leading-tight tracking-tight">
+                    <h2 className="font-display text-[1.7rem] font-medium leading-tight tracking-tight">
                       {m.name}
                     </h2>
                     <p className="mt-1 text-sm font-medium text-g-blue-ink">{m.role}</p>
-                    <span className="mt-5 block h-px w-12 bg-g-blue transition-all duration-500 group-hover:w-20" />
+                    <span className="mt-5 block h-px w-12 bg-g-blue" />
                     <p className="mt-5 text-[1.02rem] leading-relaxed text-muted-foreground">{m.note}</p>
                   </div>
                 </article>
@@ -180,22 +180,17 @@ function TeamPage() {
                       loading="lazy"
                       width={640}
                       height={800}
-                      className="aspect-[4/5] w-full object-cover grayscale transition-all duration-700 group-hover:scale-[1.04] group-hover:grayscale-0"
+                      className="aspect-[4/5] w-full object-cover"
                     />
-                    <span className="absolute left-4 top-4 font-display text-xs font-bold tracking-widest text-background mix-blend-difference">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <div className="pointer-events-none absolute inset-x-0 bottom-0 translate-y-3 bg-gradient-to-t from-foreground/85 to-transparent p-5 pt-14 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-                      <p className="text-sm leading-relaxed text-background">{m.note}</p>
-                    </div>
                   </div>
-                  <h3 className="mt-5 font-display text-xl font-extrabold leading-tight tracking-tight">
+                  <h3 className="mt-5 font-display text-xl font-medium leading-tight tracking-tight">
                     {m.name}
                   </h3>
                   <p className="mt-1 text-sm text-muted-foreground">{m.role}</p>
                   <p className="mt-3 text-xs text-g-blue-ink">
                     {m.focus}
                   </p>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{m.note}</p>
                 </article>
               </Reveal>
             ))}
@@ -211,7 +206,7 @@ function TeamPage() {
           {teamValues.map((v, i) => (
             <Reveal key={v.title} delay={i * 70}>
               <div className="border-t-2 border-g-blue pt-6">
-                <h3 className="font-display text-xl font-extrabold tracking-tight">{v.title}</h3>
+                <h3 className="font-display text-xl font-medium tracking-tight">{v.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{v.body}</p>
               </div>
             </Reveal>

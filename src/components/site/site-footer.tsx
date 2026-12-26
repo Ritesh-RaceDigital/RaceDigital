@@ -64,14 +64,14 @@ export function SiteFooter() {
             </p>
           </div>
 
-          <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
             {columns.map((c) => (
               <div key={c.title}>
                 <p className="tag">{c.title}</p>
-                <ul className="mt-5 space-y-3 text-sm">
+                <ul className="mt-3 text-sm">
                   {c.links.map((l) => (
                     <li key={l.label}>
-                      <a href={l.href} className="link-draw text-muted-foreground hover:text-foreground">
+                      <a href={l.href} className="block py-2 text-muted-foreground transition-colors hover:text-foreground lg:py-1.5">
                         {l.label}
                       </a>
                     </li>
@@ -81,14 +81,14 @@ export function SiteFooter() {
             ))}
             <div>
               <p className="tag">Follow</p>
-              <ul className="mt-5 space-y-3 text-sm">
+              <ul className="mt-3 text-sm">
                 {socials.map((s) => (
                   <li key={s.label}>
                     <a
                       href={s.href}
                       target="_blank"
                       rel="noreferrer"
-                      className="link-draw text-muted-foreground hover:text-foreground"
+                      className="block py-2 text-muted-foreground transition-colors hover:text-foreground lg:py-1.5"
                     >
                       {s.label}
                     </a>
@@ -104,11 +104,11 @@ export function SiteFooter() {
             © {new Date().getFullYear()} Race Digital · B-810-811, WTT Tower, Makarba, Ahmedabad,
             Gujarat 380051 · +91 63536 63006
           </p>
-          <div className="flex flex-wrap gap-6">
-            <Link to="/privacy-policy" className="link-draw">Privacy policy</Link>
-            <Link to="/terms" className="link-draw">Terms</Link>
-            <button type="button" onClick={openConsentPreferences} className="link-draw">Cookie preferences</button>
-            <a href="mailto:info@racedigital.in" className="link-draw">info@racedigital.in</a>
+          <div className="flex flex-wrap gap-x-6 gap-y-1">
+            <Link to="/privacy-policy" className="link-draw py-2.5">Privacy policy</Link>
+            <Link to="/terms" className="link-draw py-2.5">Terms</Link>
+            <button type="button" onClick={openConsentPreferences} className="link-draw py-2.5">Cookie preferences</button>
+            <a href="mailto:info@racedigital.in" className="link-draw py-2.5">info@racedigital.in</a>
           </div>
         </div>
       </div>

@@ -1180,6 +1180,8 @@ export const caseStudies: CaseStudy[] = [
     duration: "12 months",
     headline: "How BeatRoute grew organic traffic by 266% and demo bookings by",
     accent: "367%.",
+    oneLine:
+      "Got a sales software company past two years of flat traffic and lifted demo bookings by 367%.",
     summary:
       "A sales enablement platform stuck at the same traffic for two years. High-intent keyword targeting, a content overhaul, technical fixes and conversion work turned search into a steady source of demos.",
     challenge: [
@@ -1283,6 +1285,8 @@ export const caseStudies: CaseStudy[] = [
     duration: "3 months",
     headline: "How a Shark Tank-backed brand went from losing money on ads to",
     accent: "218% ROAS.",
+    oneLine:
+      "Turned loss-making Google Ads profitable in three months for a Shark Tank-backed brand.",
     summary:
       "An e-commerce brand that could not get a positive return from paid ads. A full audit, a rebuilt Google Ads structure and supporting SEO turned inconsistent results into profitable, growing sales.",
     challenge: [

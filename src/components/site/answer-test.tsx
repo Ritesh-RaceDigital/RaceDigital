@@ -46,7 +46,7 @@ function Slider({ id, label, value, onChange }: { id: string; label: string; val
     <div>
       <label htmlFor={id} className="flex items-baseline justify-between gap-4 text-sm font-medium text-foreground">
         {label}
-        <span className="font-display text-2xl font-extrabold tabular-nums">
+        <span className="font-display text-2xl font-medium tabular-nums">
           {value}
           <span className="text-sm font-medium text-muted-foreground"> / {RUNS}</span>
         </span>
@@ -71,7 +71,7 @@ export function AnswerTest() {
   const v = verdict(before, after);
   return (
     <div className="mt-6 rounded-2xl border border-border bg-paper-deep p-5 sm:p-7">
-      <p className="font-display text-lg font-extrabold">Is your change real?</p>
+      <p className="font-display text-lg font-medium">Is your change real?</p>
       <p className="mt-1 text-sm text-muted-foreground">Move the sliders to the number of answers that named you.</p>
       <div className="mt-6 grid gap-6 sm:grid-cols-2 sm:gap-10">
         <Slider id="answers-before" label="First test" value={before} onChange={setBefore} />

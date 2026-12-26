@@ -55,12 +55,9 @@ function IndustriesIndex() {
 
           return (
             <Reveal key={ind.name} delay={(i % 4) * 60}>
-              <div className="group grid gap-4 border-t border-border py-9 last:border-b md:grid-cols-[4rem_minmax(0,0.9fr)_minmax(0,1.1fr)_auto] md:items-baseline md:gap-8">
-                <span className="font-display text-sm font-bold tracking-widest text-muted-foreground">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
+              <div className="group grid gap-4 border-t border-border py-6 last:border-b md:py-9 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)_auto] md:items-baseline md:gap-8">
                 <div>
-                  <h2 className="font-display text-[1.8rem] font-extrabold leading-none tracking-tight sm:text-[2.3rem]">
+                  <h2 className="font-display text-[1.8rem] font-medium leading-none tracking-tight sm:text-[2.3rem]">
                     {ind.name}
                   </h2>
                   <p className="mt-2 text-sm text-muted-foreground">{ind.note}</p>

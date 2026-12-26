@@ -90,7 +90,7 @@ export function Contact() {
 
   return (
     <section id="talk" className="bg-paper-deep">
-      <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-8 md:py-32">
+      <div className="mx-auto max-w-[1440px] px-5 py-16 md:px-8 md:py-32">
         <div className="grid gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
           {/* left */}
           <div className="lg:sticky lg:top-28 lg:self-start">
@@ -115,7 +115,7 @@ export function Contact() {
                     <dt className="tag">{l.k}</dt>
                     <dd className="text-[0.98rem] leading-relaxed">
                       {l.href ? (
-                        <a href={l.href} className="link-draw font-medium">
+                        <a href={l.href} className="tap link-draw font-medium">
                           {l.v}
                         </a>
                       ) : (
@@ -154,7 +154,7 @@ export function Contact() {
                     href={s.href}
                     target="_blank"
                     rel="noreferrer"
-                    className="link-draw hover:text-foreground"
+                    className="tap link-draw hover:text-foreground"
                   >
                     {s.label}
                   </a>

@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 
-import { Reveal } from "@/components/site/reveal";
 import { caseStudies, type CaseStudy } from "@/lib/case-studies-content";
 import { caseStudyCategories, caseStudiesInCategory } from "@/lib/case-study-categories";
 
@@ -37,63 +36,61 @@ export function CaseStudyCategoryNav({ active }: { active?: string }) {
   );
 }
 
+/** The result to show beside the headline: the first one the headline does not already state. */
+function supportingResult(c: CaseStudy) {
+  const headline = `${c.headline} ${c.accent}`;
+  const mainFigure = c.accent.match(/\d[\d,.]*[%x]?/)?.[0];
+  const isRepeat = (value: string) =>
+    headline.includes(value.replace(/^[+−-]/, "")) || (!!mainFigure && value.includes(mainFigure));
+  return c.results.find((r) => !isRepeat(r.value)) ?? c.results[0];
+}
+
 export function CaseStudyList({ studies }: { studies: CaseStudy[] }) {
   return (
-    <div>
-      {studies.map((c, i) => (
-        <Reveal key={c.slug} delay={(i % 3) * 60}>
+    <div className="border-b border-border">
+      {studies.map((c, i) => {
+        const result = supportingResult(c);
+        return (
           <Link
+            key={c.slug}
             to="/case-studies/$slug"
             params={{ slug: c.slug }}
-            className="group grid gap-5 border-t border-border py-10 last:border-b md:grid-cols-[16rem_minmax(0,1fr)_minmax(0,1.15fr)_auto] md:items-start md:gap-10"
+            className="group grid grid-cols-[5.5rem_minmax(0,1fr)] items-start gap-x-4 border-t border-border py-5 md:grid-cols-[10rem_minmax(0,1.6fr)_minmax(0,1fr)_auto] md:items-center md:gap-x-10 md:py-6"
           >
             <img
               src={c.image}
-              alt={`${c.client} — ${c.industry}`}
-              loading={i < 2 ? "eager" : "lazy"}
+              alt=""
+              loading={i < 4 ? "eager" : "lazy"}
               width={800}
               height={600}
               style={c.imageFocus ? { objectPosition: c.imageFocus } : undefined}
-              className={`aspect-[4/3] w-full rounded-2xl ${c.imageContain ? "bg-black object-contain" : "object-cover"}`}
+              className={`aspect-square w-full rounded-xl md:aspect-[4/3] ${c.imageContain ? "bg-black object-contain" : "object-cover"}`}
             />
-            <div>
-              <span className="font-display text-sm font-bold tracking-widest text-muted-foreground">
-                {String(i + 1).padStart(2, "0")} / {c.industry}
-              </span>
-              <h2 className="mt-3 font-display text-[1.7rem] font-extrabold leading-[1.05] tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[2.1rem]">
+            <div className="min-w-0">
+              <h2 className="text-lg leading-snug tracking-tight transition-colors duration-200 group-hover:text-g-blue-ink md:text-2xl">
                 {c.client}
               </h2>
-              <p className="mt-2 text-sm text-muted-foreground">
-                {c.location}{c.duration ? ` · ${c.duration}` : ""}
-                {c.anonymized && " · Client name withheld"}
+              <p className="mt-1 text-sm text-muted-foreground">
+                {c.industry}, {c.location}
+                {c.anonymized && ". Client name withheld"}
               </p>
-            </div>
-
-            <div>
-              <p className="text-[1.05rem] leading-relaxed">
+              <p className="mt-2 text-[0.95rem] leading-snug md:text-base md:leading-relaxed">
                 {c.headline} <span className="text-g-blue-ink">{c.accent}</span>
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.summary}</p>
-              <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
-                {c.results.map((r) => (
-                  <span key={r.label} className="block">
-                    <span className="font-display text-xl font-extrabold tracking-tight">
-                      {r.value}
-                    </span>
-                    <span className="ml-2 text-xs text-muted-foreground">
-                      {r.was ? `${r.label} (was ${r.was})` : r.label}
-                    </span>
-                  </span>
-                ))}
-              </div>
+              <p className="mt-2 text-sm text-muted-foreground md:hidden">
+                <span className="font-medium text-foreground">{result.value}</span> {result.label}
+              </p>
             </div>
-
-            <span className="pill-chip mt-1 shrink-0 transition-transform duration-300 group-hover:translate-x-1">
+            <div className="hidden md:block">
+              <p className="font-display text-2xl tracking-tight">{result.value}</p>
+              <p className="mt-1 text-sm text-muted-foreground">{result.label}</p>
+            </div>
+            <span className="pill-chip hidden shrink-0 md:grid">
               <ChevronRight className="size-4" strokeWidth={2.4} />
             </span>
           </Link>
-        </Reveal>
-      ))}
+        );
+      })}
     </div>
   );
 }

@@ -89,7 +89,7 @@ function TermsPage() {
         <div className="mt-14 space-y-10">
           {sections.map((s) => (
             <Reveal key={s.heading}>
-              <h2 className="font-display text-xl font-extrabold tracking-tight sm:text-2xl">
+              <h2 className="font-display text-xl font-medium tracking-tight sm:text-2xl">
                 {s.heading}
               </h2>
               <div className="mt-3 space-y-3">
@@ -106,7 +106,7 @@ function TermsPage() {
           ))}
 
           <Reveal>
-            <h2 className="font-display text-xl font-extrabold tracking-tight sm:text-2xl">
+            <h2 className="font-display text-xl font-medium tracking-tight sm:text-2xl">
               Questions about these terms
             </h2>
             <p className="mt-3 text-[1.02rem] leading-relaxed text-muted-foreground">

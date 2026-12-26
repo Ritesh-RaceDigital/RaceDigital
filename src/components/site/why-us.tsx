@@ -29,7 +29,7 @@ const reasons = [
 
 export function WhyUs() {
   return (
-    <section id="why" className="mx-auto max-w-[1440px] px-5 py-24 md:px-8 md:py-36">
+    <section id="why" className="mx-auto max-w-[1440px] px-5 py-16 md:px-8 md:py-36">
       <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24">
         <Reveal className="lg:sticky lg:top-28 lg:self-start">
           <h2 className="display-lg">
@@ -51,16 +51,16 @@ export function WhyUs() {
               as="li"
               key={r.title}
               delay={40}
-              className="group hairline grid gap-4 py-9 transition-colors duration-500 sm:grid-cols-[4.5rem_1fr]"
+              className="group hairline grid grid-cols-[2.5rem_1fr] gap-2 py-6 transition-colors duration-500 sm:grid-cols-[4.5rem_1fr] sm:gap-4 sm:py-9"
             >
-              <span className="font-display text-2xl font-normal tabular-nums text-muted-foreground transition-colors duration-500 group-hover:text-g-blue">
+              <span className="font-display text-xl font-normal tabular-nums text-muted-foreground transition-colors duration-500 group-hover:text-g-blue">
                 {String(i + 1).padStart(2, "0")}.
               </span>
               <div>
-                <h3 className="text-2xl transition-transform duration-500 group-hover:translate-x-1 sm:text-[1.75rem]">
+                <h3 className="text-xl transition-transform duration-500 group-hover:translate-x-1 sm:text-[1.75rem]">
                   {r.title}
                 </h3>
-                <p className="mt-3 max-w-lg text-[0.95rem] leading-relaxed text-muted-foreground">
+                <p className="mt-2 max-w-lg sm:mt-3 text-[0.95rem] leading-relaxed text-muted-foreground">
                   {r.body}
                 </p>
               </div>
