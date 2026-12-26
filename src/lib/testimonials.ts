@@ -39,3 +39,24 @@ export const testimonials: Testimonial[] = [
 ];
 
 export const verifiedTestimonials = testimonials.filter((t) => t.verified && t.source);
+
+/**
+ * Public reviews on Race Digital's Clutch profile, quoted word for word from the client's own
+ * answers (not Clutch's summary). Names and roles are exactly as Clutch shows them.
+ */
+export const CLUTCH_URL = "https://clutch.co/profile/race-digital";
+
+export const clutchReviews = [
+  {
+    text: "I would gladly work with Ritesh and Race Digital again and recommend them highly.",
+    who: "Executive",
+    role: "Munkholm Media LLC",
+    project: "SEO for an arts and culture publication in Massachusetts, November 2026",
+  },
+  {
+    text: "There was nothing they needed to improve.",
+    who: "Michael Giller",
+    role: "Co-Founder & CEO, Nudge Device",
+    project: "SEO for an e-commerce company in Boston, February 2026",
+  },
+];

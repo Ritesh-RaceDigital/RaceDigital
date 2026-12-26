@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-import teamPhoto from "@/assets/culture-1.webp";
+import { CLUTCH_URL, clutchReviews } from "@/lib/testimonials";
 
 import { Reveal } from "./reveal";
 
@@ -29,7 +29,7 @@ const proof = [
 
 /**
  * `showResults` is off on the homepage, where these results already appear in the case studies.
- * A team photo takes their place on large screens.
+ * Two public Clutch reviews take their place.
  */
 export function Voices({ showResults = true }: { showResults?: boolean }) {
   return (
@@ -85,15 +85,32 @@ export function Voices({ showResults = true }: { showResults?: boolean }) {
               ))}
             </div>
           ) : (
-            <Reveal delay={90} className="hidden lg:block">
-              <img
-                src={teamPhoto}
-                alt="Fourteen members of the Race Digital team at the office"
-                loading="lazy"
-                width={900}
-                height={675}
-                className="aspect-[4/3] w-full rounded-2xl object-cover"
-              />
+            <Reveal delay={90}>
+              {clutchReviews.map((r) => (
+                <figure
+                  key={r.role}
+                  className="border-t border-background/20 py-8 first:border-t-0 first:pt-0"
+                >
+                  <blockquote className="font-display text-2xl font-medium leading-snug tracking-tight sm:text-3xl">
+                    &ldquo;{r.text}&rdquo;
+                  </blockquote>
+                  <figcaption className="mt-4 text-sm leading-relaxed text-background/65">
+                    <span className="font-medium text-background">
+                      {r.who}, {r.role}
+                    </span>
+                    <br />
+                    {r.project}
+                  </figcaption>
+                </figure>
+              ))}
+              <a
+                href={CLUTCH_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="tap link-draw inline-block text-sm font-semibold text-g-yellow"
+              >
+                Read both 5.0 reviews on Clutch →
+              </a>
             </Reveal>
           )}
         </div>
