@@ -3,7 +3,7 @@ import { Reveal } from "./reveal";
 const reasons = [
   {
     title: "Data-driven, not guesswork",
-    body: "Recognised for our data-driven approach — every campaign decision starts in your analytics, not in a template.",
+    body: "Every campaign decision starts in your analytics, not in a template.",
   },
   {
     title: "Tailored to your business",
@@ -15,15 +15,15 @@ const reasons = [
   },
   {
     title: "Mobile-first by default",
-    body: "In a mobile-first world your presence has to adapt. Every asset we ship is built to perform on the small screen first.",
+    body: "We build every page and ad for the phone screen first, then the desktop.",
   },
   {
     title: "Certified specialists",
-    body: "Google, Meta, ecommerce, email and UI/UX certifications behind a team that has shipped across industries.",
+    body: "Our team holds Google, Meta, ecommerce, email and UI/UX certifications.",
   },
   {
     title: "Support that stays",
-    body: "A commitment to quality and support after launch — the same people you briefed are the ones optimising month two.",
+    body: "The people you brief are the same people improving your results in month two.",
   },
 ];
 
@@ -40,8 +40,8 @@ export function WhyUs() {
             <span className="text-muted-foreground">and stay.</span>
           </h2>
           <p className="mt-8 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            We help businesses across industries elevate their online presence and achieve measurable
-            success. The numbers are in our case studies.
+            What you can expect from us, whichever service you start with. The numbers are in our case
+            studies.
           </p>
         </Reveal>
 

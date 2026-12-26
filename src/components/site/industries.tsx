@@ -60,7 +60,7 @@ export function Industries() {
       <div className="grid gap-10 md:grid-cols-[1fr_auto] md:items-end">
         <Reveal>
           <h2 className="max-w-xl text-[2.4rem] leading-[1.02] sm:text-5xl">
-            We serve businesses across the globe — and across industries.
+            Restaurants, retailers, clinics and nonprofits.
           </h2>
         </Reveal>
         <Reveal delay={80}>

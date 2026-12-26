@@ -26,7 +26,7 @@ export function Results() {
             </h2>
           </div>
           <p className="hand max-w-[230px] text-base lg:pb-2">
-            Experience the tangible results of our digital marketing efforts.
+            Click a client&apos;s name to read the full story.
           </p>
         </Reveal>
 

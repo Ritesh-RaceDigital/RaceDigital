@@ -102,12 +102,12 @@ export function Contact() {
           <div className="lg:sticky lg:top-28 lg:self-start">
             <Reveal>
               <h2 className="display-lg max-w-[14ch]">
-                Begin your <span className="text-muted-foreground">success journey today.</span>
+                Tell us <span className="text-muted-foreground">what isn&apos;t working.</span>
               </h2>
               <p className="mt-7 max-w-sm text-[1.05rem] leading-relaxed text-muted-foreground">
-                Reach out today for a free audit and discover how our tailored marketing strategies
-                can elevate your business. With our expert team by your side, achieving your goals
-                is just a click away.
+                Send us your website, what you sell and what you&apos;ve already tried. We&apos;ll reply
+                within one working day. The audit is free, and you can use the one-page plan with or
+                without us.
               </p>
             </Reveal>
 

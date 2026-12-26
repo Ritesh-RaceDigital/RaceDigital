@@ -38,11 +38,9 @@ export function Faq() {
           <Reveal className="lg:sticky lg:top-28 lg:self-start">
             <p className="tag">Frequently asked</p>
             <h2 className="mt-4 text-4xl sm:text-5xl">
-              Your go-to source
+              What to know
               <br />
-              for answers about
-              <br />
-              digital marketing.
+              before you hire us.
             </h2>
           </Reveal>
 
