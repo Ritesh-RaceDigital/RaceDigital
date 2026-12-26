@@ -27,7 +27,7 @@ const stats = [
 ];
 
 const proofFaces = [
-  { src: teamRitesh, alt: "Ritesh, Founder at Race Digital" },
+  { src: teamRitesh, alt: "Ritesh, Co-Founder at Race Digital" },
   { src: teamMomin, alt: "Momin, video editor at Race Digital" },
   { src: teamNafe, alt: "Nafe, SEO executive at Race Digital" },
 ];

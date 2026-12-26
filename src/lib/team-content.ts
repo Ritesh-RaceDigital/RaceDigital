@@ -28,9 +28,9 @@ export interface TeamMember {
 export const leadership: TeamMember[] = [
   {
     name: "Ritesh Priyankar",
-    role: "Founder & Growth Lead",
+    role: "Co-Founder & CEO",
     focus: "Strategy, paid media",
-    note: "Started Race Digital after a decade of running acquisition for retail brands. Still writes the first draft of every growth plan.",
+    note: "IIT Bombay engineer who built teams at Awign, Lalamove, Pristyn Care, WhiteHat Jr and Expand My Business before running agencies. Still writes the first draft of every growth plan.",
     initials: "RP",
     photo: ritesh,
     photoSm: riteshSm,

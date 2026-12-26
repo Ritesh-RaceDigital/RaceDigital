@@ -16,6 +16,7 @@ import {
 import { PageShell } from "@/components/site/page-shell";
 import { Reveal } from "@/components/site/reveal";
 import { FinalCta } from "@/components/site/final-cta";
+import { founder } from "@/lib/founder-content";
 import { posts, formatPostDate, getReadTime, type BlogPost } from "@/lib/blog-content";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -44,7 +45,15 @@ export const Route = createFileRoute("/blog/$slug")({
             description: metaDescription,
             datePublished: date,
             dateModified: updated ?? date,
-            author: { "@type": "Person", name: author },
+            author:
+              author === founder.name
+                ? {
+                    "@type": "Person",
+                    "@id": `${SITE_URL}${founder.path}#person`,
+                    name: author,
+                    url: `${SITE_URL}${founder.path}`,
+                  }
+                : { "@type": "Person", name: author },
             publisher: { "@type": "Organization", name: ORG.name, url: SITE_URL },
             mainEntityOfPage: `${SITE_URL}${path}`,
           }),
@@ -148,7 +157,10 @@ function BlogPostRoute() {
               {post.excerpt}
             </p>
             <p className="mt-8 border-t border-border pt-5 text-sm text-muted-foreground">
-              <Link to="/team" className="link-draw font-medium text-foreground">
+              <Link
+                to={post.author === founder.name ? "/about/ritesh-priyankar" : "/team"}
+                className="link-draw font-medium text-foreground"
+              >
                 {post.author}
               </Link>{" "}
               ·{" "}

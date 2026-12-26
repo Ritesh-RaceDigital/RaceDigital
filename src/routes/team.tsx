@@ -115,6 +115,9 @@ function TeamPage() {
                   >
                     Book a 30-minute call →
                   </a>
+                  <Link to="/about/ritesh-priyankar" className="link-draw text-sm font-medium">
+                    More about Ritesh →
+                  </Link>
                 </div>
               </div>
             </div>

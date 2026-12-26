@@ -9,6 +9,7 @@ import { Counter } from "@/components/site/counter";
 import { Ticker } from "@/components/site/ticker";
 import { Awards } from "@/components/site/awards";
 import { Voices } from "@/components/site/voices";
+import { founder } from "@/lib/founder-content";
 import studio from "@/assets/studio.webp";
 
 const title = "About Race Digital | Google Ads & SEO Agency";
@@ -132,6 +133,34 @@ function AboutPage() {
               </span>
             </Link>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-[1440px] px-5 pb-20 md:px-8 md:pb-28">
+        <div className="grid items-center gap-8 border-t border-border pt-12 sm:grid-cols-[minmax(0,15rem)_1fr] md:gap-14">
+          <img
+            src={founder.photo}
+            alt="Ritesh Priyankar, Co-Founder and CEO of Race Digital"
+            loading="lazy"
+            width={640}
+            height={800}
+            className="aspect-[4/5] w-full max-w-[15rem] rounded-[1.5rem] bg-secondary object-cover"
+          />
+          <div>
+            <h2 className="text-[1.8rem] leading-[1.08] sm:text-[2.2rem]">{founder.name}</h2>
+            <p className="mt-2 font-medium text-g-blue-ink">{founder.role}</p>
+            <p className="mt-5 max-w-2xl text-[1.05rem] leading-relaxed text-muted-foreground">
+              Ritesh is an IIT Bombay engineer who built teams at Awign, Lalamove, Pristyn Care,
+              WhiteHat Jr and Expand My Business before running agencies. He looks after sales and
+              client communication himself.
+            </p>
+            <Link
+              to="/about/ritesh-priyankar"
+              className="link-draw mt-6 inline-block text-sm font-semibold"
+            >
+              Read Ritesh's story
+            </Link>
+          </div>
         </div>
       </section>
 

@@ -20,6 +20,7 @@ import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ThankYouRouteImport } from './routes/thank-you'
 import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
+import { Route as AboutRiteshPriyankarRouteImport } from './routes/about_.ritesh-priyankar'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as CaseStudiesIndexRouteImport } from './routes/case-studies/index'
@@ -87,6 +88,11 @@ const Char91DotwellKnownChar93OauthProtectedResourceRoute =
     path: '/.well-known/oauth-protected-resource',
     getParentRoute: () => rootRouteImport,
   } as any)
+const AboutRiteshPriyankarRoute = AboutRiteshPriyankarRouteImport.update({
+  id: '/about_/ritesh-priyankar',
+  path: '/about/ritesh-priyankar',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
   id: '/blog/',
   path: '/blog/',
@@ -147,6 +153,7 @@ export interface FileRoutesByFullPath {
   '/thank-you': typeof ThankYouRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/about/ritesh-priyankar': typeof AboutRiteshPriyankarRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/case-studies/$slug': typeof CaseStudiesSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
@@ -169,6 +176,7 @@ export interface FileRoutesByTo {
   '/thank-you': typeof ThankYouRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/about/ritesh-priyankar': typeof AboutRiteshPriyankarRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/case-studies/$slug': typeof CaseStudiesSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
@@ -192,6 +200,7 @@ export interface FileRoutesById {
   '/thank-you': typeof ThankYouRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  '/about_/ritesh-priyankar': typeof AboutRiteshPriyankarRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/case-studies/$slug': typeof CaseStudiesSlugRoute
   '/services/$slug': typeof ServicesSlugRoute
@@ -216,6 +225,7 @@ export interface FileRouteTypes {
     | '/thank-you'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
+    | '/about/ritesh-priyankar'
     | '/blog/$slug'
     | '/case-studies/$slug'
     | '/services/$slug'
@@ -238,6 +248,7 @@ export interface FileRouteTypes {
     | '/thank-you'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
+    | '/about/ritesh-priyankar'
     | '/blog/$slug'
     | '/case-studies/$slug'
     | '/services/$slug'
@@ -260,6 +271,7 @@ export interface FileRouteTypes {
     | '/thank-you'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
+    | '/about_/ritesh-priyankar'
     | '/blog/$slug'
     | '/case-studies/$slug'
     | '/services/$slug'
@@ -283,6 +295,7 @@ export interface RootRouteChildren {
   ThankYouRoute: typeof ThankYouRoute
   Char91DotmcpChar93ListToolsRoute: typeof Char91DotmcpChar93ListToolsRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
+  AboutRiteshPriyankarRoute: typeof AboutRiteshPriyankarRoute
   BlogSlugRoute: typeof BlogSlugRoute
   CaseStudiesSlugRoute: typeof CaseStudiesSlugRoute
   ServicesSlugRoute: typeof ServicesSlugRoute
@@ -373,6 +386,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about_/ritesh-priyankar': {
+      id: '/about_/ritesh-priyankar'
+      path: '/about/ritesh-priyankar'
+      fullPath: '/about/ritesh-priyankar'
+      preLoaderRoute: typeof AboutRiteshPriyankarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/': {
       id: '/blog/'
       path: '/blog'
@@ -452,6 +472,7 @@ const rootRouteChildren: RootRouteChildren = {
   Char91DotmcpChar93ListToolsRoute: Char91DotmcpChar93ListToolsRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
+  AboutRiteshPriyankarRoute: AboutRiteshPriyankarRoute,
   BlogSlugRoute: BlogSlugRoute,
   CaseStudiesSlugRoute: CaseStudiesSlugRoute,
   ServicesSlugRoute: ServicesSlugRoute,
