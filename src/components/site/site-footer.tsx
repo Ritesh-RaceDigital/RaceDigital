@@ -101,7 +101,7 @@ export function SiteFooter() {
 
         <div className="mt-14 flex flex-col gap-4 border-t border-border pt-6 text-xs text-muted-foreground md:flex-row md:items-center md:justify-between">
           <p>
-            © {new Date().getFullYear()} Race Digital · B-810, WTT Tower, Makarba, Ahmedabad,
+            © {new Date().getFullYear()} Race Digital · B-810-811, WTT Tower, Makarba, Ahmedabad,
             Gujarat 380051 · +91 63536 63006
           </p>
           <div className="flex flex-wrap gap-6">
