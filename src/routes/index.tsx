@@ -57,7 +57,7 @@ function Index() {
         <Voices showResults={false} />
         <Industries />
         <Faq />
-        <FinalCta />
+        <FinalCta sampleOnPhone />
         <Contact />
       </main>
       <SiteFooter />

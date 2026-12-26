@@ -2,6 +2,7 @@ import { ChevronRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
 import { CHIP_PRIMARY, PILL_PRIMARY } from "./audit-link";
+import { AuditFindings } from "./audit-findings";
 import { PageShell } from "./page-shell";
 import { PageHero } from "./page-hero";
 import { FaqList } from "./faq-list";
@@ -62,6 +63,8 @@ export function ServicePage({ service }: { service: ServiceContent }) {
           </Reveal>
         </div>
       </section>
+
+      {service.auditFindings && <AuditFindings findings={service.auditFindings} />}
 
       {/* Offerings — editorial numbered ledger */}
       <section className="border-y border-border bg-paper-deep">

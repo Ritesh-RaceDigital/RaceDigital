@@ -39,6 +39,17 @@ export type ServiceContent = {
     items: { title: string; note: string }[];
     table?: { head: string[]; rows: string[][] };
   }[];
+  /** Extract from one real, named audit. */
+  auditFindings?: {
+    heading: string;
+    intro: string;
+    comparisons: { title: string; total: number; rows: { label: string; value: number; client?: boolean }[] }[];
+    source: string;
+    tableTitle: string;
+    table: { head: string[]; rows: string[][] };
+    note: string;
+    caseStudySlug: string;
+  };
   /** Internal links to closely related pages. */
   related?: { label: string; href: string }[];
   /** Show approved sites from src/lib/portfolio.ts. */
@@ -982,6 +993,43 @@ export const services: ServiceContent[] = [
         "A business can be recommended often by AI assistants and still be invisible on Google for the searches that bring new customers. Our audit measures both.",
         "For The Whispering Trails, a motorcycle tour operator in Guatemala, we logged 312 checks (120 Google results and 192 AI answers), confirmed 7 root causes and prioritised 30 fixes. The business was named in 135 of 192 AI answers but reached page one for only 6 of 104 non-brand searches.",
       ],
+    },
+    auditFindings: {
+      heading: "What one audit found: AI recommended them, Google did not",
+      intro:
+        "The Whispering Trails had been told AI tools could not find it. We tested that, side by side with the leading operator in its market.",
+      comparisons: [
+        {
+          title: "Named in AI answers to six buying questions (of 144)",
+          total: 144,
+          rows: [
+            { label: "Client", value: 106, client: true },
+            { label: "Market leader", value: 106 },
+          ],
+        },
+        {
+          title: "In Google\u2019s top three results (of 120 checks)",
+          total: 120,
+          rows: [
+            { label: "Client", value: 7, client: true },
+            { label: "Market leader", value: 57 },
+          ],
+        },
+      ],
+      source:
+        "Source: 15 Google searches and 8 AI questions, US and Canada, 26 November to 4 December 2026.",
+      tableTitle: "One of the causes: old pages sent visitors to the homepage",
+      table: {
+        head: ["Old page", "Landed on", "Should land on"],
+        rows: [
+          ["Main tour page (2,684 visits a year)", "Homepage", "Tours page"],
+          ["Trail dates, fleet, team, FAQ, contact, terms", "Homepage", "Matching page or section"],
+          ["Partners page", "Homepage, via a section link", "Partners page"],
+          ["Current terms page", "Page not found", "Republished terms page"],
+        ],
+      },
+      note: "This was a paid, in-depth audit. The free audit is shorter: a one-page plan with the fixes that matter first.",
+      caseStudySlug: "search-ai-visibility-audit",
     },
     offeringsHeading: "What the audit covers",
     offeringsAside: "Evidence first, then fixes.",

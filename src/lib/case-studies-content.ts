@@ -1532,7 +1532,7 @@ export const caseStudies: CaseStudy[] = [
     image: homeDecorImg,
     client: "D2C home décor brand",
     anonymized: true,
-    industry: "Ecommerce",
+    industry: "E-commerce",
     location: "Pan-India",
     duration: "6 months",
     headline: "Return on ad spend rebuilt from 1.4x to",
