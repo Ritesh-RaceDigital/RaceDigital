@@ -1,4 +1,4 @@
-import { pageHead, faqLd } from "@/lib/seo";
+import { pageHead, faqLd, websiteLd } from "@/lib/seo";
 import { faqs } from "@/components/site/faq";
 import { createFileRoute } from "@tanstack/react-router";
 
@@ -28,6 +28,10 @@ export const Route = createFileRoute("/")({
   head: () => ({
     ...pageHead({ title, description, path: "/" }),
     scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(websiteLd()),
+      },
       {
         type: "application/ld+json",
         children: JSON.stringify(faqLd(faqs)),

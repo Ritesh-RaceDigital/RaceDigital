@@ -1,3 +1,5 @@
+import { founder } from "@/lib/founder-content";
+
 export const SITE_URL = "https://racedigital.in";
 
 export const ORG = {
@@ -85,6 +87,20 @@ export function organizationLd() {
     url: SITE_URL,
     telephone: ORG.phone,
     email: ORG.email,
+    // Square icon: Google asks for a logo of at least 112x112px.
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/apple-touch-icon.png`,
+      width: 180,
+      height: 180,
+    },
+    image: DEFAULT_OG_IMAGE,
+    founder: {
+      "@type": "Person",
+      "@id": `${SITE_URL}${founder.path}#person`,
+      name: founder.name,
+      url: `${SITE_URL}${founder.path}`,
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: ORG.street,
@@ -123,8 +139,42 @@ export function organizationLd() {
       "Website development",
       "Content marketing",
       "Link building",
+      "Answer engine optimisation (AI search)",
     ],
   };
+}
+
+/** Tells Google which site name to show in search results. Homepage only. */
+export function websiteLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE_URL}/#website`,
+    name: ORG.name,
+    url: `${SITE_URL}/`,
+    publisher: { "@id": `${SITE_URL}/#organization` },
+  };
+}
+
+/** Blog author: Ritesh's own page, a team member, or the agency when no person is named. */
+export function authorLd(author: string) {
+  if (author === founder.name) {
+    return {
+      "@type": "Person",
+      "@id": `${SITE_URL}${founder.path}#person`,
+      name: author,
+      url: `${SITE_URL}${founder.path}`,
+    };
+  }
+  if (author === "Race Digital Team") {
+    return {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: ORG.name,
+      url: SITE_URL,
+    };
+  }
+  return { "@type": "Person", name: author, url: `${SITE_URL}/team` };
 }
 
 export function serviceLd({

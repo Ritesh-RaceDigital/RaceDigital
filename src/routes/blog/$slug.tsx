@@ -1,6 +1,6 @@
 import { AnswerTest } from "@/components/site/answer-test";
 import { SectionTable } from "@/components/site/section-table";
-import { pageHead, breadcrumbLd, ORG, SITE_URL } from "@/lib/seo";
+import { authorLd, pageHead, breadcrumbLd, ORG, SITE_URL } from "@/lib/seo";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import {
   BarChart3,
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/blog/$slug")({
         meta: [{ title: "Post not found — Race Digital" }, { name: "robots", content: "noindex" }],
       };
     }
-    const { metaTitle, metaDescription, title, date, updated, author } = loaderData.post;
+    const { metaTitle, metaDescription, title, date, updated, author, image } = loaderData.post;
     const path = `/blog/${params.slug}`;
     return {
       ...pageHead({ title: metaTitle, description: metaDescription, path, type: "article" }),
@@ -45,16 +45,14 @@ export const Route = createFileRoute("/blog/$slug")({
             description: metaDescription,
             datePublished: date,
             dateModified: updated ?? date,
-            author:
-              author === founder.name
-                ? {
-                    "@type": "Person",
-                    "@id": `${SITE_URL}${founder.path}#person`,
-                    name: author,
-                    url: `${SITE_URL}${founder.path}`,
-                  }
-                : { "@type": "Person", name: author },
-            publisher: { "@type": "Organization", name: ORG.name, url: SITE_URL },
+            author: authorLd(author),
+            ...(image ? { image: `${SITE_URL}${image}` } : {}),
+            publisher: {
+              "@type": "Organization",
+              "@id": `${SITE_URL}/#organization`,
+              name: ORG.name,
+              url: SITE_URL,
+            },
             mainEntityOfPage: `${SITE_URL}${path}`,
           }),
         },
