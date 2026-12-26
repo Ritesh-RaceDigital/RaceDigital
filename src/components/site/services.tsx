@@ -1,6 +1,7 @@
 import { ChevronRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
+import { CHIP_PRIMARY, PILL_PRIMARY } from "./audit-link";
 import { Reveal } from "./reveal";
 
 const groups = [
@@ -64,17 +65,13 @@ const groups = [
 ];
 
 export function Services() {
-  let n = 0;
-
   return (
     <section id="services" className="bg-paper-deep">
       <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-8 md:py-36">
         <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
           <Reveal>
-            <p className="tag">what we do</p>
-            <h2 className="display-lg mt-7 max-w-[18ch]">
-              Four core services.{" "}
-              <span className="text-muted-foreground">One team that runs them together.</span>
+            <h2 className="display-lg max-w-[18ch]">
+              Four core services. One team that runs them together.
             </h2>
           </Reveal>
           <Reveal delay={90}>
@@ -85,18 +82,17 @@ export function Services() {
         </div>
 
         <div className="mt-20 space-y-16 md:mt-24 md:space-y-20">
-          {groups.map((g, gi) => (
+          {groups.map((g) => (
             <div key={g.label} className="grid gap-8 md:grid-cols-[15rem_1fr] md:gap-14">
               <Reveal className="md:sticky md:top-28 md:self-start">
                 <h3 className="font-display text-[1.6rem] font-normal tracking-tight">
-                  <span className="text-muted-foreground">{String(gi + 1)}&nbsp;/</span> {g.label}
+                  {g.label}
                 </h3>
                 <p className="mt-2 text-sm text-muted-foreground">{g.aside}</p>
               </Reveal>
 
               <ul>
                 {g.items.map((s) => {
-                  n += 1;
                   return (
                     <Reveal
                       as="li"
@@ -107,11 +103,8 @@ export function Services() {
                       <Link
                         to="/services/$slug"
                         params={{ slug: s.slug }}
-                        className="grid items-start gap-x-10 gap-y-3 lg:grid-cols-[3rem_minmax(0,0.85fr)_minmax(0,1.15fr)_auto]"
+                        className="grid items-start gap-x-10 gap-y-3 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)_auto]"
                       >
-                        <span className="mt-2 font-display text-xs font-medium tabular-nums tracking-[0.2em] text-muted-foreground">
-                          {String(n).padStart(2, "0")}
-                        </span>
                         <span className="block font-display text-[1.55rem] leading-tight tracking-tight transition-transform duration-500 group-hover:translate-x-1.5 sm:text-[2rem]">
                           {s.title}
                         </span>
@@ -139,9 +132,9 @@ export function Services() {
             Not sure where to start? Tell us the goal and we&apos;ll recommend the two channels
             worth funding first.
           </p>
-          <Link to="/contact" className="pill group shrink-0">
+          <Link to="/contact" className={`pill group shrink-0 ${PILL_PRIMARY}`}>
             Get your free audit
-            <span className="pill-chip group-hover:translate-x-0.5">
+            <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
               <ChevronRight className="size-4" strokeWidth={2.4} />
             </span>
           </Link>

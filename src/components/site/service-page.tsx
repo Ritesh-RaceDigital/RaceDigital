@@ -1,6 +1,7 @@
 import { ChevronRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
+import { CHIP_PRIMARY, PILL_PRIMARY } from "./audit-link";
 import { PageShell } from "./page-shell";
 import { PageHero } from "./page-hero";
 import { FaqList } from "./faq-list";
@@ -52,9 +53,9 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                 {p}
               </p>
             ))}
-            <Link to="/contact" className="pill group mt-2 inline-flex">
+            <Link to="/contact" className={`pill group mt-2 inline-flex ${PILL_PRIMARY}`}>
               Get your free audit
-              <span className="pill-chip group-hover:translate-x-0.5">
+              <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>
             </Link>
@@ -313,9 +314,9 @@ export function ServicePage({ service }: { service: ServiceContent }) {
             </h2>
           </Reveal>
           <Reveal delay={80}>
-            <Link to="/contact" className="pill group">
+            <Link to="/contact" className={`pill group ${PILL_PRIMARY}`}>
               Get your free audit
-              <span className="pill-chip group-hover:translate-x-0.5">
+              <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>
             </Link>

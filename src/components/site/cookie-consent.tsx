@@ -67,7 +67,7 @@ export function CookieConsent() {
             <span>
               <strong>Essential</strong>: always on, needed for the site to work.
             </span>
-            <span className="text-xs uppercase tracking-wider">Always on</span>
+            <span className="text-xs">Always on</span>
           </p>
           <label className="flex items-center justify-between gap-4">
             <span>

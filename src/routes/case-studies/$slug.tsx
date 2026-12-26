@@ -94,7 +94,7 @@ function CaseStudyRoute() {
   return (
     <PageShell>
       <PageHero
-        eyebrow={`${study.industry} · ${study.location}`}
+        eyebrow={`${study.industry}, ${study.location}`}
         title={study.headline}
         accent={study.accent}
         intro={study.summary}

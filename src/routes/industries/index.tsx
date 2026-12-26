@@ -2,6 +2,7 @@ import { pageHead, breadcrumbLd } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 
+import { CHIP_PRIMARY, PILL_PRIMARY } from "@/components/site/audit-link";
 import { PageShell } from "@/components/site/page-shell";
 import { PageHero } from "@/components/site/page-hero";
 import { Reveal } from "@/components/site/reveal";
@@ -102,9 +103,9 @@ function IndustriesIndex() {
             </h2>
           </Reveal>
           <Reveal delay={80}>
-            <Link to="/contact" className="pill group">
+            <Link to="/contact" className={`pill group ${PILL_PRIMARY}`}>
               Get your free audit
-              <span className="pill-chip group-hover:translate-x-0.5">
+              <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>
             </Link>

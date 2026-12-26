@@ -51,7 +51,7 @@ export function Awards() {
             {certifications.map((c) => (
               <li
                 key={c}
-                className="rounded-full border border-border bg-card px-4 py-2 font-display text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-muted-foreground"
+                className="rounded-full border border-border bg-card px-4 py-2 font-display text-xs font-semibold text-muted-foreground"
               >
                 {c}
               </li>

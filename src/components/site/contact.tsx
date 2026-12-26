@@ -4,7 +4,7 @@ import { Link, useNavigate } from "@tanstack/react-router";
 
 import { track } from "@/lib/analytics";
 
-import { AUDIT_FORM_ID } from "./audit-link";
+import { AUDIT_FORM_ID, CHIP_PRIMARY, PILL_PRIMARY } from "./audit-link";
 import { Reveal } from "./reveal";
 
 // Public submission key from web3forms.com — safe to expose client-side,
@@ -91,18 +91,12 @@ export function Contact() {
   return (
     <section id="talk" className="bg-paper-deep">
       <div className="mx-auto max-w-[1440px] px-5 py-24 md:px-8 md:py-32">
-        {/* meta strip */}
-        <Reveal className="hairline flex flex-wrap items-baseline justify-between gap-4 pt-6">
-          <p className="tag">contact us</p>
-          <p className="tag">reply within one working day</p>
-        </Reveal>
-
-        <div className="mt-14 grid gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
+        <div className="grid gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
           {/* left */}
           <div className="lg:sticky lg:top-28 lg:self-start">
             <Reveal>
               <h2 className="display-lg max-w-[14ch]">
-                Tell us <span className="text-muted-foreground">what isn&apos;t working.</span>
+                Tell us what isn&apos;t working.
               </h2>
               <p className="mt-7 max-w-sm text-[1.05rem] leading-relaxed text-muted-foreground">
                 Send us your website, what you sell and what you&apos;ve already tried. We&apos;ll reply
@@ -308,10 +302,10 @@ export function Contact() {
                   <button
                     type="submit"
                     disabled={sending}
-                    className="pill group border-foreground disabled:opacity-60"
+                    className={`pill group disabled:opacity-60 ${PILL_PRIMARY}`}
                   >
                     {sending ? "Sending…" : "Get my free audit"}
-                    <span className="pill-chip group-hover:translate-x-0.5">
+                    <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
                       <ChevronRight className="size-4" strokeWidth={2.4} />
                     </span>
                   </button>

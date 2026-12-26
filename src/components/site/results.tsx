@@ -20,9 +20,8 @@ export function Results() {
         <Reveal className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
           <div>
             <p className="tag">case studies</p>
-            <h2 className="display-lg mt-7 max-w-[20ch]">
-              Problem, strategy, number.{" "}
-              <span className="text-muted-foreground">In that order.</span>
+            <h2 className="display-lg mt-4 max-w-[20ch]">
+              Problem, strategy, number. In that order.
             </h2>
           </div>
           <p className="hand max-w-[230px] text-base lg:pb-2">
@@ -56,20 +55,24 @@ export function Results() {
                     {c.client}
                   </Link>
                 </h3>
-                <p className="mt-2 text-xs uppercase tracking-[0.14em] text-muted-foreground">
-                  {c.industry} · {c.location}
+                <p className="mt-2 text-xs text-muted-foreground">
+                  {c.industry}, {c.location}
                 </p>
               </div>
 
               <p className="text-[0.95rem] leading-relaxed text-muted-foreground lg:col-span-3">
                 <span className="tag mb-2 block lg:hidden">the story</span>
-                {c.summary}
+                {c.oneLine ?? c.summary}
               </p>
 
-              <p className="text-[0.95rem] leading-relaxed text-muted-foreground lg:col-span-3">
+              <div className="text-[0.95rem] leading-relaxed text-muted-foreground lg:col-span-3">
                 <span className="tag mb-2 block lg:hidden">what we did</span>
-                {c.approach.length > 0 ? c.approach.map((a) => a.title).join(" · ") : c.challenge[0] ?? ""}
-              </p>
+                <ul className="space-y-1">
+                  {c.approach.slice(0, 3).map((a) => (
+                    <li key={a.title}>{a.title}</li>
+                  ))}
+                </ul>
+              </div>
 
               <div className="lg:col-span-3 lg:text-right">
                 <p className="font-display text-[2.6rem] leading-none tracking-tight text-g-blue-ink">

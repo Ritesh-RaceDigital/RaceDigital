@@ -1,6 +1,7 @@
 import { ChevronRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
+import { CHIP_PRIMARY, PILL_PRIMARY } from "./audit-link";
 import { Reveal } from "./reveal";
 
 export function FinalCta() {
@@ -13,19 +14,17 @@ export function FinalCta() {
         <div className="relative grid items-center gap-14 lg:grid-cols-2 lg:gap-10">
           {/* Left: copy */}
           <div>
-            <p className="tag">free website &amp; ads audit</p>
-            <h2 className="display-lg mt-8 max-w-[16ch]">
-              Ready to see where the money is{" "}
-              <span className="text-muted-foreground">quietly leaking?</span>
+            <h2 className="display-lg max-w-[16ch]">
+              Ready to see where the money is quietly leaking?
             </h2>
             <p className="mt-8 max-w-lg leading-relaxed text-muted-foreground">
               Half a day inside your accounts, a one-page plan, and a straight answer on whether you
               need us at all.
             </p>
             <div className="mt-11 flex flex-wrap items-center gap-4">
-              <Link to="/contact" className="pill group bg-card">
+              <Link to="/contact" className={`pill group ${PILL_PRIMARY}`}>
                 Get your free audit
-                <span className="pill-chip group-hover:translate-x-0.5">
+                <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
                   <ChevronRight className="size-4" strokeWidth={2.4} />
                 </span>
               </Link>
@@ -49,7 +48,7 @@ export function FinalCta() {
                 <span className="size-2 rounded-full bg-g-green" />
                 <span className="size-2 rounded-full bg-g-blue" />
               </div>
-              <p className="mt-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+              <p className="mt-5 text-xs font-semibold text-muted-foreground">
                 Sample report
               </p>
               <p className="mt-1 font-display text-2xl font-medium sm:text-3xl">12 findings</p>
@@ -80,7 +79,7 @@ export function FinalCta() {
               className="absolute right-0 top-2 z-20 w-44 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-48 rotate-[2.5deg] floaty"
               style={{ animationDelay: "0.4s" }}
             >
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+              <p className="text-xs font-semibold text-muted-foreground">
                 Wasted spend (example)
               </p>
               <p className="mt-1 font-display text-2xl font-medium text-g-red">$2.8K/mo</p>
@@ -95,7 +94,7 @@ export function FinalCta() {
               className="absolute -left-2 bottom-10 z-20 w-44 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-48 rotate-[-3.5deg] floaty"
               style={{ animationDelay: "1.8s" }}
             >
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+              <p className="text-xs font-semibold text-muted-foreground">
                 Broken events (example)
               </p>
               <p className="mt-1 font-display text-2xl font-medium">7</p>
@@ -106,7 +105,7 @@ export function FinalCta() {
               className="absolute right-2 bottom-0 z-20 w-40 rounded-xl border border-border bg-card p-4 shadow-lg shadow-foreground/5 sm:w-44 rotate-[1.5deg] floaty"
               style={{ animationDelay: "3.2s" }}
             >
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+              <p className="text-xs font-semibold text-muted-foreground">
                 Missed keywords (example)
               </p>
               <p className="mt-1 font-display text-2xl font-medium text-g-blue">34</p>

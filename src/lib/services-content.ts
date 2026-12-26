@@ -52,7 +52,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-26",
     proofSlugs: ["icebeanie", "google-ads-albionshire", "google-ad-grants-american-go-foundation"],
     nav: "Google Ads",
-    eyebrow: "google ads & ppc management",
+    eyebrow: "Google Ads & PPC management",
     title: "Google Ads management that",
     accent: "cuts wasted spend.",
     intro:
@@ -190,7 +190,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-25",
     proofSlugs: ["naan-kabob", "beatroute", "london-door-company"],
     nav: "SEO",
-    eyebrow: "seo services",
+    eyebrow: "SEO services",
     title: "SEO services for",
     accent: "small businesses.",
     intro:
@@ -328,7 +328,7 @@ export const services: ServiceContent[] = [
     proofSlugs: ["meta-ads-vintage-classic-car-hire", "warranty67"],
     proofHeading: "What our paid social team has done.",
     nav: "Social Media",
-    eyebrow: "social media management",
+    eyebrow: "Social media management",
     title: "Social media management,",
     accent: "done for you.",
     intro:
@@ -461,7 +461,7 @@ export const services: ServiceContent[] = [
     proofSlugs: ["icebeanie", "naan-kabob", "wordpress-malware-recovery"],
     showPortfolio: true,
     nav: "Website Development",
-    eyebrow: "website design & development",
+    eyebrow: "Website design & development",
     title: "Website design and development",
     accent: "for growing businesses.",
     intro:
@@ -597,7 +597,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-25",
     proofSlugs: ["meta-ads-vintage-classic-car-hire", "warranty67"],
     nav: "Facebook & Instagram Ads",
-    eyebrow: "paid social advertising",
+    eyebrow: "Paid social advertising",
     title: "Facebook and Instagram ads",
     accent: "that bring in leads and sales.",
     intro:
@@ -702,7 +702,7 @@ export const services: ServiceContent[] = [
     ],
     proofSlugs: ["google-ad-grants-american-go-foundation"],
     nav: "Google Ad Grants",
-    eyebrow: "google ad grants · nonprofits",
+    eyebrow: "Google Ad Grants, nonprofits",
     title: "Google Ad Grants management for",
     accent: "nonprofits.",
     intro:
@@ -774,7 +774,7 @@ export const services: ServiceContent[] = [
     slug: "content-marketing",
     updated: "2026-12-26",
     nav: "Content Marketing",
-    eyebrow: "content marketing",
+    eyebrow: "Content marketing",
     title: "Content marketing",
     accent: "that answers what buyers ask.",
     intro:
@@ -866,7 +866,7 @@ export const services: ServiceContent[] = [
     slug: "link-building",
     updated: "2026-12-26",
     nav: "Link Building",
-    eyebrow: "link building",
+    eyebrow: "Link building",
     title: "Link building",
     accent: "on real, relevant sites.",
     intro:
@@ -965,7 +965,7 @@ export const services: ServiceContent[] = [
       { label: "AEO and GEO case studies", href: "/case-studies/category/ai-visibility" },
     ],
     nav: "AI Search Visibility Audit",
-    eyebrow: "ai search audit",
+    eyebrow: "AI search audit",
     title: "AI search visibility audit:",
     accent: "be the answer, not just a link.",
     intro:
@@ -1040,7 +1040,7 @@ export const services: ServiceContent[] = [
     areaServed: "GB",
     proofSlugs: ["google-ads-albionshire"],
     nav: "Google Ads UK",
-    eyebrow: "google ads agency · united kingdom",
+    eyebrow: "Google Ads agency, United Kingdom",
     title: "Google Ads agency for",
     accent: "UK businesses.",
     intro:
@@ -1188,7 +1188,7 @@ export const services: ServiceContent[] = [
     proofSlugs: ["chatgpt-traffic-albionshire", "search-ai-visibility-audit"],
     proofHeading: "What AI search has done for real clients.",
     nav: "Outsource AEO to India",
-    eyebrow: "outsource aeo and ai seo to india",
+    eyebrow: "Outsource AEO and AI SEO to India",
     title: "Outsource AEO to India",
     accent: "and get found in ChatGPT.",
     intro:
@@ -1393,7 +1393,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-25",
     proofSlugs: ["beatroute", "london-door-company", "seo-albionshire"],
     nav: "Outsource SEO to India",
-    eyebrow: "outsource seo to india",
+    eyebrow: "Outsource SEO to India",
     title: "Outsource SEO to India",
     accent: "without the usual risks.",
     intro:
@@ -1619,7 +1619,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-25",
     proofSlugs: ["google-ads-albionshire", "icebeanie", "google-ad-grants-american-go-foundation"],
     nav: "Outsource Google Ads to India",
-    eyebrow: "outsource google ads & ppc to india",
+    eyebrow: "Outsource Google Ads & PPC to India",
     title: "Outsource Google Ads",
     accent: "to a team in India.",
     intro:
@@ -1844,7 +1844,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-25",
     proofSlugs: ["meta-ads-vintage-classic-car-hire", "warranty67"],
     nav: "Outsource Social Media to India",
-    eyebrow: "outsource social media management to india",
+    eyebrow: "Outsource social media management to India",
     title: "Outsource social media",
     accent: "management to India.",
     intro:
@@ -2055,7 +2055,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-25",
     proofSlugs: ["icebeanie", "wordpress-malware-recovery", "naan-kabob"],
     nav: "Outsource Web Development to India",
-    eyebrow: "outsource web development to india",
+    eyebrow: "Outsource web development to India",
     title: "Outsource web development",
     accent: "to India, with a clear scope.",
     intro:
@@ -2279,7 +2279,7 @@ export const services: ServiceContent[] = [
     updated: "2026-12-25",
     proofSlugs: ["google-ads-albionshire", "beatroute", "warranty67"],
     nav: "Outsource Digital Marketing to India",
-    eyebrow: "outsource digital marketing to india",
+    eyebrow: "Outsource digital marketing to India",
     title: "Outsource digital marketing to India:",
     accent: "a straight guide for buyers.",
     intro:

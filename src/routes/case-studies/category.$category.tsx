@@ -55,7 +55,7 @@ function CategoryRoute() {
   return (
     <PageShell>
       <PageHero
-        eyebrow={`case studies · ${category.label}`}
+        eyebrow={`Case studies: ${category.label}`}
         title={category.title}
         accent={category.accent}
         intro={category.intro}

@@ -346,14 +346,16 @@
 
 /* ---- Editorial system (Alethia-inspired: airy, quiet, precise) ---- */
 
-/* tiny wide-tracked section label */
+/* small section label: sentence case, body face */
 @utility tag {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.6875rem;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 0.875rem;
+  line-height: 1.4;
   color: var(--muted-foreground);
+  &::first-letter {
+    text-transform: uppercase;
+  }
 }
 
 /* outlined pill button with accent chevron chip */
@@ -366,9 +368,7 @@
   padding: 0.4rem 0.45rem 0.4rem 1.35rem;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 0.72rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  font-size: 0.95rem;
   transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
   &:hover {
     border-color: var(--ink);

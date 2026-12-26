@@ -2,6 +2,7 @@ import { pageHead, breadcrumbLd } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 
+import { CHIP_PRIMARY, PILL_PRIMARY } from "@/components/site/audit-link";
 import { PageShell } from "@/components/site/page-shell";
 import { PageHero } from "@/components/site/page-hero";
 import { Reveal } from "@/components/site/reveal";
@@ -71,7 +72,7 @@ function AboutPage() {
   return (
     <PageShell>
       <PageHero
-        eyebrow="about race digital"
+        eyebrow="About Race Digital"
         title="A data-driven agency,"
         accent="grown in Ahmedabad."
         intro="Race Digital started with a simple frustration: too many businesses were paying for marketing they couldn't measure. We built the agency we wished existed — sharp on strategy, honest with numbers, and genuinely invested in what happens after the click."
@@ -126,9 +127,9 @@ function AboutPage() {
               Our clients stay because the reporting is readable and the results are real. That's
               the whole pitch.
             </p>
-            <Link to="/contact" className="pill group mt-2 inline-flex">
+            <Link to="/contact" className={`pill group mt-2 inline-flex ${PILL_PRIMARY}`}>
               Get your free audit
-              <span className="pill-chip group-hover:translate-x-0.5">
+              <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
                 <ChevronRight className="size-4" strokeWidth={2.4} />
               </span>
             </Link>

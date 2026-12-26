@@ -1,6 +1,6 @@
 import { ChevronRight } from "lucide-react";
 
-import { AuditLink } from "./audit-link";
+import { AuditLink, CHIP_PRIMARY, PILL_PRIMARY } from "./audit-link";
 import { Reveal } from "./reveal";
 
 export function PageHero({
@@ -64,9 +64,9 @@ export function PageHero({
             </h1>
 
             <div className="mt-9 flex flex-wrap items-center gap-4">
-              <AuditLink className="pill group">
+              <AuditLink className={`pill group ${PILL_PRIMARY}`}>
                 Get your free audit
-                <span className="pill-chip group-hover:translate-x-0.5">
+                <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
                   <ChevronRight className="size-4" strokeWidth={2.4} />
                 </span>
               </AuditLink>

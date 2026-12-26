@@ -16,8 +16,7 @@ export function Voices() {
       <div className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
-            <p className="tag text-background/50">The agency</p>
-            <h2 className="mt-4 text-4xl sm:text-5xl">
+            <h2 className="text-4xl sm:text-5xl">
               A small studio
               <br />
               for small businesses.

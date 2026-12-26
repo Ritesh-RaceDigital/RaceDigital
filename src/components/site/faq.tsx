@@ -36,8 +36,7 @@ export function Faq() {
       <div className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr]">
           <Reveal className="lg:sticky lg:top-28 lg:self-start">
-            <p className="tag">Frequently asked</p>
-            <h2 className="mt-4 text-4xl sm:text-5xl">
+            <h2 className="text-4xl sm:text-5xl">
               What to know
               <br />
               before you hire us.

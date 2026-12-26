@@ -85,6 +85,8 @@ export type CaseStudy = {
   headline: string;
   accent: string;
   summary: string;
+  /** One-sentence version for the homepage table. */
+  oneLine?: string;
   challenge: string[];
   approach: { title: string; note: string }[];
   /** `was` is the baseline shown as "was → now". Cards and detail page read the same fields. */
@@ -117,6 +119,8 @@ export const caseStudies: CaseStudy[] = [
     duration: "1 Sep – 15 Dec 2026",
     headline: "Same revenue, one-fifth of the ad spend: Google Ads ROAS up from 293% to",
     accent: "1,507%.",
+    oneLine:
+      "Matched the £29K its previous agency's ads brought in over about 17 months, in 3.5 months and on 81% less budget.",
     summary:
       "Albionshire Diagnostics, a Yorkshire retailer of car, motorcycle and truck diagnostic tools, relaunched Google Ads with Race Digital on 1 September 2026. By 15 December 2026, 3.5 months later, it had matched the £29K of conversion value the previous agency produced over about 17 months of spend, on 81% less budget.",
     challenge: [
@@ -246,6 +250,8 @@ export const caseStudies: CaseStudy[] = [
     duration: "1 Sep – 15 Dec 2026",
     headline: "How we revived a dormant Google Ad Grant and cut cost per action from US$8.62 to",
     accent: "US$1.75.",
+    oneLine:
+      "Revived a Google Ad Grant that had not served an ad since early 2018, at no media cost to the foundation.",
     summary:
       "The American Go Foundation's Google Ad Grant, worth up to US$10,000 a month, had not served an ad since early 2018 and had been deactivated by Google. After two suspensions were resolved, the account drove 1,149 tracked program actions in 3.5 months at no media cost to AGF.",
     challenge: [
@@ -959,6 +965,8 @@ export const caseStudies: CaseStudy[] = [
     duration: "First year",
     headline: "How NAAN KABOB grew organic traffic from zero to",
     accent: "30,000 a month.",
+    oneLine:
+      "Took a new one-branch restaurant from no online presence to Google as its busiest front door.",
     summary:
       "A new Middle Eastern restaurant with one branch and no digital footprint, in one of the most competitive dining markets in Canada. Local SEO, search-led content and link building turned Google into its busiest front door.",
     challenge: [
@@ -1322,6 +1330,8 @@ export const caseStudies: CaseStudy[] = [
     duration: "6 months",
     headline: "How we scaled Meta ads 4x while keeping cost per lead",
     accent: "under $3.",
+    oneLine:
+      "Tested Facebook and Instagram ads at $13 a day, then scaled to $52.65 a day without losing efficiency.",
     summary:
       "An extended car warranty provider with no ad history. A test-first system on Facebook and Instagram found what converts, then scaled the budget from $13 to $52.65 a day without losing efficiency.",
     challenge: [

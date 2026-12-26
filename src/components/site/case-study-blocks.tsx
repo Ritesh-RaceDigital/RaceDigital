@@ -10,7 +10,7 @@ export function ComparisonTable({ data }: { data: Comparison }) {
             {data.caption}
           </caption>
           <thead>
-            <tr className="text-xs uppercase tracking-[0.12em] text-muted-foreground">
+            <tr className="text-xs text-muted-foreground">
               {data.head.map((h) => (
                 <th key={h || "metric"} scope="col" className="px-5 py-3 font-semibold">
                   {h || <span className="sr-only">Metric</span>}

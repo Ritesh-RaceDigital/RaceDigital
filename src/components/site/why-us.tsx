@@ -32,12 +32,12 @@ export function WhyUs() {
     <section id="why" className="mx-auto max-w-[1440px] px-5 py-24 md:px-8 md:py-36">
       <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24">
         <Reveal className="lg:sticky lg:top-28 lg:self-start">
-          <h2 className="display-lg mt-7">
+          <h2 className="display-lg">
             Six reasons clients
             <br />
             pick Race Digital
             <br />
-            <span className="text-muted-foreground">and stay.</span>
+            and stay.
           </h2>
           <p className="mt-8 max-w-xs text-sm leading-relaxed text-muted-foreground">
             What you can expect from us, whichever service you start with. The numbers are in our case

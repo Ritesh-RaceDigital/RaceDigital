@@ -108,7 +108,7 @@ function FeaturedImage({ post }: { post: BlogPost }) {
         <span className="flex size-20 items-center justify-center rounded-3xl border border-white bg-background/80 text-g-blue shadow-[0_24px_60px_-24px_rgba(242,101,34,0.7)] backdrop-blur-md sm:size-28">
           <Icon className="size-9 sm:size-12" strokeWidth={1.75} />
         </span>
-        <span className="font-display text-xs font-semibold uppercase tracking-[0.28em] text-g-blue-ink">
+        <span className="font-display text-xs font-semibold text-g-blue-ink">
           {post.category}
         </span>
       </div>
@@ -149,7 +149,7 @@ function BlogPostRoute() {
             <div className="mt-8">
               <FeaturedImage post={post} />
             </div>
-            <p className="mt-10 text-xs uppercase tracking-[0.18em] text-g-blue-ink">{post.category}</p>
+            <p className="mt-10 text-xs text-g-blue-ink">{post.category}</p>
             <h1 className="display-lg mt-4">{post.title}</h1>
             <p className="mt-7 text-[1.05rem] leading-relaxed text-muted-foreground">
               {post.excerpt}
@@ -248,7 +248,7 @@ function BlogPostRoute() {
                   params={{ slug: p.slug }}
                   className="group grid gap-3 border-t border-border py-7 last:border-b md:grid-cols-[9rem_minmax(0,1fr)_auto] md:items-baseline md:gap-8"
                 >
-                  <span className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
+                  <span className="text-xs text-muted-foreground">
                     {p.category}
                   </span>
                   <h3 className="font-display text-[1.35rem] font-extrabold leading-tight tracking-tight transition-colors duration-300 group-hover:text-g-blue">

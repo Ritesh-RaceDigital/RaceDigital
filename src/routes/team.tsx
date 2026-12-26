@@ -2,6 +2,7 @@ import { pageHead, breadcrumbLd } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
 
+import { CHIP_PRIMARY, PILL_PRIMARY } from "@/components/site/audit-link";
 import { PageShell } from "@/components/site/page-shell";
 import { PageHero } from "@/components/site/page-hero";
 import { Reveal } from "@/components/site/reveal";
@@ -73,7 +74,7 @@ function TeamPage() {
                   height={800}
                   className="aspect-[4/5] h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                 />
-                <span className="absolute bottom-4 left-4 rounded-full bg-background/90 px-3 py-1 text-[0.65rem] uppercase tracking-[0.18em] text-muted-foreground backdrop-blur">
+                <span className="absolute bottom-4 left-4 rounded-full bg-background/90 px-3 py-1 text-xs text-muted-foreground backdrop-blur">
                   {leadership[0].focus}
                 </span>
               </div>
@@ -94,7 +95,7 @@ function TeamPage() {
                       <dd className="font-display text-[1.9rem] font-extrabold tracking-tight">
                         <Counter to={s.to} suffix={s.suffix} />
                       </dd>
-                      <dt className="mt-1 text-[0.68rem] uppercase leading-snug tracking-[0.14em] text-muted-foreground">
+                      <dt className="mt-1 text-xs leading-snug text-muted-foreground">
                         {s.label}
                       </dt>
                     </div>
@@ -102,9 +103,9 @@ function TeamPage() {
                 </dl>
 
                 <div className="mt-10 flex flex-wrap items-center gap-4">
-                  <Link to="/contact" className="pill group">
+                  <Link to="/contact" className={`pill group ${PILL_PRIMARY}`}>
                     Get your free audit
-                    <span className="pill-chip group-hover:translate-x-0.5">
+                    <span className={`pill-chip ${CHIP_PRIMARY} group-hover:translate-x-0.5`}>
                       <ChevronRight className="size-4" strokeWidth={2.4} />
                     </span>
                   </Link>
@@ -138,7 +139,7 @@ function TeamPage() {
                       height={800}
                       className="aspect-[4/5] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
                     />
-                    <span className="absolute bottom-4 left-4 rounded-full bg-background/90 px-3 py-1 text-[0.65rem] uppercase tracking-[0.18em] text-muted-foreground backdrop-blur">
+                    <span className="absolute bottom-4 left-4 rounded-full bg-background/90 px-3 py-1 text-xs text-muted-foreground backdrop-blur">
                       {m.focus}
                     </span>
                   </div>
@@ -192,7 +193,7 @@ function TeamPage() {
                     {m.name}
                   </h3>
                   <p className="mt-1 text-sm text-muted-foreground">{m.role}</p>
-                  <p className="mt-3 text-[0.68rem] uppercase tracking-[0.18em] text-g-blue-ink">
+                  <p className="mt-3 text-xs text-g-blue-ink">
                     {m.focus}
                   </p>
                 </article>
