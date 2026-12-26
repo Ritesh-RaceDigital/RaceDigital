@@ -273,11 +273,11 @@ export const services: ServiceContent[] = [
     ],
     details: [
       {
-        // Site crawls of one client on 21 August and 1 September 2025, 770 pages each time.
+        // Site crawls of Green Leaf Linens (named with their permission) on 21 August and 1 September 2025, 770 pages each time.
         eyebrow: "Technical SEO, before and after",
         heading: "Cleaning up a store that was competing with itself",
         intro:
-          "A Shopify linen store had hundreds of near-duplicate pages chasing the same searches. We blocked about 450 of them from being crawled, and site errors fell from 2,748 to 2 in 11 days. Part of that drop comes from blocking those pages, which was the point of the work. Client name withheld.",
+          "Green Leaf Linens, a Shopify store, had hundreds of near-duplicate pages chasing the same searches. We blocked about 450 of them from being crawled, and site errors fell from 2,748 to 2 in 11 days. Part of that drop comes from blocking those pages, which was the point of the work.",
         items: [],
         table: {
           head: ["Issue", "21 Aug 2025", "1 Sep 2025"],
