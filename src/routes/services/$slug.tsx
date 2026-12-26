@@ -2,7 +2,7 @@ import { pageHead, breadcrumbLd, serviceLd, faqLd } from "@/lib/seo";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 
 import { ServicePage } from "@/components/site/service-page";
-import { services } from "@/lib/services-content";
+import { services, serviceTrail } from "@/lib/services-content";
 
 export const Route = createFileRoute("/services/$slug")({
   loader: ({ params }) => {
@@ -32,11 +32,7 @@ export const Route = createFileRoute("/services/$slug")({
         {
           type: "application/ld+json",
           children: JSON.stringify(
-            breadcrumbLd([
-              { name: "Home", path: "/" },
-              { name: "Services", path: "/services" },
-              { name: nav, path },
-            ]),
+            breadcrumbLd(serviceTrail(loaderData.service)),
           ),
         },
         {

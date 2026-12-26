@@ -12,6 +12,7 @@ export function PageHero({
   aside,
   image,
   imageAlt,
+  crumbs,
 }: {
   eyebrow: string;
   title: string;
@@ -21,6 +22,8 @@ export function PageHero({
   aside?: string;
   image?: string;
   imageAlt?: string;
+  /** Breadcrumb trail. The last item is the current page. */
+  crumbs?: { name: string; path: string }[];
 }) {
   return (
     <section className="relative overflow-hidden border-b border-border bg-background">
@@ -28,6 +31,28 @@ export function PageHero({
       <span className="pointer-events-none absolute -left-44 top-56 size-[360px] rounded-full bg-g-blue-soft blur-3xl" />
 
       <div className="relative mx-auto max-w-[1440px] px-5 pb-20 pt-14 md:px-8 md:pb-28 md:pt-20">
+        {crumbs && (
+          <nav aria-label="Breadcrumb" className="mb-8">
+            <ol className="flex flex-wrap gap-x-2 gap-y-1 text-sm text-muted-foreground">
+              {crumbs.map((c, i) => (
+                <li key={c.path} className="flex gap-2">
+                  {i < crumbs.length - 1 ? (
+                    <>
+                      <a href={c.path} className="link-draw">
+                        {c.name}
+                      </a>
+                      <span aria-hidden="true">/</span>
+                    </>
+                  ) : (
+                    <span aria-current="page" className="text-foreground">
+                      {c.name}
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
         <p className="letter-in tag" style={{ animationDelay: "40ms" }}>
           {eyebrow}
         </p>

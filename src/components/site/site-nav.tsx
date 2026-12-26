@@ -3,7 +3,12 @@ import { Link, useRouterState } from "@tanstack/react-router";
 
 import { AuditLink } from "./audit-link";
 import { Logo } from "./logo";
-import { primaryServices, specialistServices } from "@/lib/services-content";
+import {
+  getService,
+  OUTSOURCE_GUIDE,
+  outsourceChildren,
+  serviceGroups,
+} from "@/lib/services-content";
 
 const pageLinks = [
   { label: "Services", to: "/services" as const },
@@ -48,39 +53,68 @@ export function SiteNav() {
         </Link>
 
         <nav className="hidden items-center gap-7 lg:flex">
-          <div className="group relative">
+          {/* Not positioned, so the panel lines up with the header, not this link. The padding
+              keeps the pointer inside the group on its way down to the panel. */}
+          <div className="group -my-8 py-8">
             <Link
               to="/services"
               className="link-draw text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
               Services
             </Link>
-            <div className="invisible absolute left-1/2 top-full z-50 w-64 -translate-x-1/2 pt-4 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-              <ul className="rounded-2xl border border-border bg-background p-2 shadow-[0_30px_60px_-40px_rgba(0,0,0,0.45)]">
-                {primaryServices.map((s) => (
-                  <li key={s.slug}>
-                    <Link
-                      to="/services/$slug"
-                      params={{ slug: s.slug }}
-                      className="block rounded-xl px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-secondary"
-                    >
-                      {s.nav}
-                    </Link>
-                  </li>
-                ))}
-                <li aria-hidden="true" className="mx-4 my-2 h-px bg-border" />
-                {specialistServices.map((s) => (
-                  <li key={s.slug}>
-                    <Link
-                      to="/services/$slug"
-                      params={{ slug: s.slug }}
-                      className="block rounded-xl px-4 py-2 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
-                    >
-                      {s.nav}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+            <div className="invisible absolute inset-x-0 top-full z-50 mx-auto max-w-[1100px] px-5 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+              <div className="overflow-hidden rounded-2xl border border-border bg-background shadow-[0_30px_60px_-40px_rgba(0,0,0,0.45)]">
+                <ul className="grid grid-cols-5 gap-x-6 p-7">
+                  {serviceGroups.map((g) => (
+                    <li key={g.main}>
+                      <Link
+                        to="/services/$slug"
+                        params={{ slug: g.main }}
+                        className="block text-[0.95rem] font-bold leading-snug text-foreground transition-colors hover:text-g-blue-ink"
+                      >
+                        {getService(g.main).nav}
+                      </Link>
+                      {g.children.length > 0 && (
+                        <ul className="mt-3 space-y-2.5">
+                          {g.children.map((slug) => (
+                            <li key={slug}>
+                              <Link
+                                to="/services/$slug"
+                                params={{ slug }}
+                                className="block text-sm leading-snug text-muted-foreground transition-colors hover:text-foreground"
+                              >
+                                {getService(slug).nav}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+                <div className="border-t border-border bg-paper-deep px-7 py-5">
+                  <Link
+                    to="/services/$slug"
+                    params={{ slug: OUTSOURCE_GUIDE }}
+                    className="text-[0.95rem] font-bold text-foreground transition-colors hover:text-g-blue-ink"
+                  >
+                    Outsource to India: the guide
+                  </Link>
+                  <ul className="mt-3 flex flex-wrap gap-x-7 gap-y-2.5">
+                    {outsourceChildren.map((c) => (
+                      <li key={c.slug}>
+                        <Link
+                          to="/services/$slug"
+                          params={{ slug: c.slug }}
+                          className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+                        >
+                          {c.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -165,15 +199,41 @@ export function SiteNav() {
             </Link>
           ))}
           <ul className="border-b border-border py-3">
-            {[...primaryServices, ...specialistServices].map((s) => (
-              <li key={s.slug}>
+            {[
+              ...serviceGroups.map((g) => ({
+                slug: g.main,
+                label: getService(g.main).nav,
+                items: g.children.map((slug) => ({ slug, label: getService(slug).nav })),
+              })),
+              {
+                slug: OUTSOURCE_GUIDE,
+                label: "Outsource to India: the guide",
+                items: outsourceChildren,
+              },
+            ].map((g) => (
+              <li key={g.slug} className="py-1">
                 <Link
                   to="/services/$slug"
-                  params={{ slug: s.slug }}
-                  className={`block py-2 text-sm ${s.primary ? "font-semibold text-foreground" : "text-muted-foreground"}`}
+                  params={{ slug: g.slug }}
+                  className="block py-2 text-sm font-semibold text-foreground"
                 >
-                  {s.nav}
+                  {g.label}
                 </Link>
+                {g.items.length > 0 && (
+                  <ul className="border-l border-border pl-4">
+                    {g.items.map((c) => (
+                      <li key={c.slug}>
+                        <Link
+                          to="/services/$slug"
+                          params={{ slug: c.slug }}
+                          className="block py-2 text-sm text-muted-foreground"
+                        >
+                          {c.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </li>
             ))}
           </ul>

@@ -10,7 +10,7 @@ import { SITE_URL } from "@/lib/seo";
 const BASE_URL = SITE_URL;
 
 // Date of the last real content change to the static pages. Update it when you edit them.
-const PAGES_UPDATED = "2026-12-25";
+const PAGES_UPDATED = "2026-12-26";
 
 interface SitemapEntry {
   path: string;

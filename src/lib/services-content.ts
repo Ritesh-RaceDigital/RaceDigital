@@ -49,14 +49,14 @@ export const services: ServiceContent[] = [
   {
     slug: "ppc",
     primary: true,
-    updated: "2026-12-25",
-    proofSlugs: ["google-ads-albionshire", "icebeanie", "google-ad-grants-american-go-foundation"],
+    updated: "2026-12-26",
+    proofSlugs: ["icebeanie", "google-ads-albionshire", "google-ad-grants-american-go-foundation"],
     nav: "Google Ads",
     eyebrow: "google ads & ppc management",
     title: "Google Ads management that",
     accent: "cuts wasted spend.",
     intro:
-      "We manage Google Ads for small and mid-sized businesses in the UK, US, Canada and Australia. First we find what your account is wasting. Then we put that budget behind the searches and products that sell.",
+      "We manage Google Ads for small and mid-sized businesses. First we find what your account is wasting. Then we put that budget behind the searches and products that sell.",
     bullets: [
       "Search, Shopping, Performance Max and remarketing",
       "Conversion tracking fixed before we scale anything",
@@ -67,7 +67,7 @@ export const services: ServiceContent[] = [
       heading: "Most accounts don't need more budget. They need less waste.",
       body: [
         "Budget usually leaks in the same few places: broad match with no negative keywords, brand and non-brand searches mixed together, campaigns that have never recorded a sale, and tracking that can't tell a lead from a page view.",
-        "Albionshire Diagnostics is a good example. Its old account spread spend across 11 campaigns and returned 293%. We rebuilt it around 2 campaigns and the products that were already selling. In 3.5 months it matched the £29K of conversion value the old setup took about 17 months of spend to produce, on 81% less budget.",
+        "IceBeanie, a US online store, is a good example. In October 2024 its Google Ads returned 91% of what they cost. We audited the account, rebuilt the campaigns around profitable products and fixed the pages the ads led to. By December the return was 218%.",
         "We work the same way on every account: check the tracking, cut what isn't earning, rebuild around buying intent, then review search terms and cost per lead every week.",
       ],
     },
@@ -182,7 +182,7 @@ export const services: ServiceContent[] = [
     ],
     metaTitle: "Google Ads Management Services | Race Digital",
     metaDescription:
-      "Google Ads management for small businesses in the UK, US, Canada and Australia. One client went from 293% to 1,507% ROAS. Get a free account audit.",
+      "Google Ads management for small businesses: Search, Shopping and Performance Max, with your tracking fixed first. From US$250 a month. Get a free account audit.",
   },
   {
     slug: "seo",
@@ -772,11 +772,11 @@ export const services: ServiceContent[] = [
   },
   {
     slug: "content-marketing",
-    updated: "2026-12-25",
+    updated: "2026-12-26",
     nav: "Content Marketing",
     eyebrow: "content marketing",
-    title: "Content that converts —",
-    accent: "every single time.",
+    title: "Content marketing",
+    accent: "that answers what buyers ask.",
     intro:
       "Race Digital is a data-driven content marketing agency that creates content people search for and want to read. We blend storytelling with strategy to build authority and measurable results.",
     bullets: [
@@ -860,17 +860,17 @@ export const services: ServiceContent[] = [
     ],
     metaTitle: "Content Marketing Services | Race Digital",
     metaDescription:
-      "Strategic content marketing from Race Digital. SEO blogs, web copy, visual storytelling and distribution built to rank, resonate and convert.",
+      "Content marketing services for small businesses: planning, blog posts, web copy and updates to old pages, based on what your customers search for. Free audit.",
   },
   {
     slug: "link-building",
-    updated: "2026-12-25",
+    updated: "2026-12-26",
     nav: "Link Building",
     eyebrow: "link building",
-    title: "Backlinks that build",
-    accent: "lasting authority.",
+    title: "Link building",
+    accent: "on real, relevant sites.",
     intro:
-      "We build high-quality, relevant backlinks through manual outreach, to lift domain authority, organic rankings and search visibility — ethically.",
+      "We earn links through manual outreach to real sites in your industry, so Google has more reason to trust yours.",
     bullets: [
       "White-hat link building services",
       "Contextual and niche-relevant links",
@@ -952,7 +952,7 @@ export const services: ServiceContent[] = [
     ],
     metaTitle: "Link Building Services | Race Digital",
     metaDescription:
-      "White-hat link building from Race Digital. Guest posts, resource pages and broken link outreach that raise domain authority and organic rankings.",
+      "Link building services by manual outreach: guest posts, resource pages and broken links, on real sites in your industry. No link farms. Get a free audit.",
   },
   {
     slug: "ai-search-visibility-audit",
@@ -965,7 +965,7 @@ export const services: ServiceContent[] = [
       { label: "AEO and GEO case studies", href: "/case-studies/category/ai-visibility" },
     ],
     nav: "AI Search Visibility Audit",
-    eyebrow: "aeo · geo · ai search",
+    eyebrow: "ai search audit",
     title: "AI search visibility audit:",
     accent: "be the answer, not just a link.",
     intro:
@@ -1029,14 +1029,14 @@ export const services: ServiceContent[] = [
         a: "Yes. We can hand the list to your team or do the work for you each month, from US$250, £200, C$350 or A$375.",
       },
     ],
-    metaTitle: "AI Search Visibility (AEO/GEO) Audit | Race Digital",
+    metaTitle: "AI Search Visibility Audit | Race Digital",
     metaDescription:
       "AI search visibility audit: 312 checks, 7 root causes, 30 prioritised fixes. See how often AI names your business and where you rank on non-brand searches.",
   },
   {
     slug: "google-ads-uk",
     parent: "ppc",
-    updated: "2026-12-25",
+    updated: "2026-12-26",
     areaServed: "GB",
     proofSlugs: ["google-ads-albionshire"],
     nav: "Google Ads UK",
@@ -1127,7 +1127,7 @@ export const services: ServiceContent[] = [
       },
       {
         eyebrow: "What it costs",
-        heading: "Google Ads management costs in the UK",
+        heading: "What we charge UK businesses",
         items: [
           {
             title: "Ad spend",
@@ -2539,15 +2539,92 @@ export const services: ServiceContent[] = [
   },
 ];
 
-/** Pages for buyers looking to outsource to India. Linked from the footer and related services. */
-export const outsourcePages = services.filter((s) => s.slug.startsWith("outsource-"));
-
-/** The four main services, in the order we want them seen. */
-export const primaryServices = services.filter((s) => s.primary);
-
-/** Supporting services. Market pages (those with a parent) are left out. */
-export const specialistServices = services.filter((s) => !s.primary && !s.parent);
-
 export function getService(slug: string) {
   return services.find((s) => s.slug === slug)!;
+}
+
+/**
+ * How the services fit together. One main page per topic, with narrower pages under it.
+ * Drives the menu, the services page and breadcrumbs. A new page must be added here with its own
+ * search intent, so two pages never chase the same search.
+ */
+export const serviceGroups: { main: string; children: string[] }[] = [
+  { main: "ppc", children: ["google-ads-uk", "google-ad-grants-nonprofits"] },
+  { main: "seo", children: ["content-marketing", "link-building"] },
+  { main: "social-media", children: ["paid-social-ads"] },
+  { main: "web-design", children: [] },
+  { main: "ai-search-visibility-audit", children: [] },
+];
+
+export const OUTSOURCE_GUIDE = "outsource-digital-marketing-to-india";
+
+/** Pages under the outsourcing guide, in menu order. */
+export const outsourceChildren = [
+  { slug: "outsource-seo-to-india", label: "Outsource SEO" },
+  { slug: "outsource-google-ads-to-india", label: "Outsource Google Ads" },
+  { slug: "outsource-social-media-to-india", label: "Outsource social media" },
+  { slug: "outsource-web-development-to-india", label: "Outsource web development" },
+  { slug: "outsource-aeo-services-to-india", label: "Outsource AEO (AI search)" },
+];
+
+/** One line per page saying when to pick it. Shown wherever related services are listed. */
+export const serviceNotes: Record<string, string> = {
+  ppc: "Paid clicks from Google Search, Shopping and Performance Max.",
+  "google-ads-uk": "The same service for UK accounts, priced in pounds.",
+  "google-ad-grants-nonprofits": "Free Google Search ads, for eligible nonprofits only.",
+  seo: "Getting found on Google without paying per click: technical fixes, content and links.",
+  "content-marketing": "Pick this if you only need the writing: guides, articles and page copy.",
+  "link-building": "Pick this if your site is in good shape and only needs links.",
+  "social-media": "Posts, reels and replies on your own profiles. No ad spend needed.",
+  "paid-social-ads": "Paid campaigns on Facebook, Instagram and LinkedIn, for leads and sales.",
+  "web-design": "A new website or a rebuild, on WordPress, Shopify or custom code.",
+  "ai-search-visibility-audit": "A check of how often AI tools and Google name your business, with a fix list.",
+  [OUTSOURCE_GUIDE]: "New to hiring in India? Start here: prices, checks and working hours.",
+  "outsource-seo-to-india": "What handing your SEO to a team in India looks like: prices, hours and process.",
+  "outsource-google-ads-to-india": "What you keep, what we do, and what it costs.",
+  "outsource-social-media-to-india": "You send photos and approve the calendar. We do the rest.",
+  "outsource-web-development-to-india": "Fixed scope, clear stages and full ownership of the site.",
+  "outsource-aeo-services-to-india": "Monthly work to help AI tools like ChatGPT find and name you.",
+};
+
+const outsourceVersion: Record<string, string> = {
+  ppc: "outsource-google-ads-to-india",
+  seo: "outsource-seo-to-india",
+  "social-media": "outsource-social-media-to-india",
+  "web-design": "outsource-web-development-to-india",
+  "ai-search-visibility-audit": "outsource-aeo-services-to-india",
+};
+
+/** The main page above this one, if it has one. */
+export function getMainService(slug: string): ServiceContent | undefined {
+  if (outsourceChildren.some((c) => c.slug === slug)) return getService(OUTSOURCE_GUIDE);
+  const group = serviceGroups.find((g) => g.children.includes(slug));
+  return group ? getService(group.main) : undefined;
+}
+
+/** Closely related services only: the page above, pages beside or below, and the outsourced version. */
+export function getRelatedServices(slug: string): ServiceContent[] {
+  let slugs: string[];
+  if (slug === OUTSOURCE_GUIDE) {
+    slugs = outsourceChildren.map((c) => c.slug);
+  } else if (slug.startsWith("outsource-")) {
+    const main = Object.keys(outsourceVersion).find((k) => outsourceVersion[k] === slug)!;
+    slugs = [main, OUTSOURCE_GUIDE];
+  } else {
+    const group = serviceGroups.find((g) => g.main === slug || g.children.includes(slug))!;
+    slugs = [group.main, ...group.children, outsourceVersion[group.main]];
+    if (group.children.length === 0) slugs.push("seo");
+  }
+  return slugs.filter((s) => s !== slug).map(getService);
+}
+
+/** Breadcrumb trail for a service page. */
+export function serviceTrail(service: ServiceContent) {
+  const main = getMainService(service.slug);
+  return [
+    { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
+    ...(main ? [{ name: main.nav, path: `/services/${main.slug}` }] : []),
+    { name: service.nav, path: `/services/${service.slug}` },
+  ];
 }

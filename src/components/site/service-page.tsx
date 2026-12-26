@@ -7,17 +7,15 @@ import { FaqList } from "./faq-list";
 import { Reveal } from "./reveal";
 import { Ticker } from "./ticker";
 import type { ServiceContent } from "@/lib/services-content";
-import { getService, services } from "@/lib/services-content";
+import { getRelatedServices, serviceNotes, serviceTrail } from "@/lib/services-content";
 import { approvedPortfolio } from "@/lib/portfolio";
 import { SectionTable } from "@/components/site/section-table";
 import { caseStudies, getCaseStudy, type CaseStudy } from "@/lib/case-studies-content";
 
 export function ServicePage({ service }: { service: ServiceContent }) {
-  const others = services.filter(
-    (s) => s.slug !== service.slug && !s.parent && s.slug !== service.parent,
-  );
-  const parent = service.parent ? getService(service.parent) : undefined;
-  const exploreLinks = parent ? [parent, ...others] : others;
+  const relatedServices = getRelatedServices(service.slug);
+  const shown = new Set(relatedServices.map((s) => `/services/${s.slug}`));
+  const usefulNext = service.related?.filter((l) => !shown.has(l.href)) ?? [];
   const proofs: CaseStudy[] = service.proofSlugs
     ? service.proofSlugs.map((slug) => getCaseStudy(slug)).filter((c): c is CaseStudy => Boolean(c))
     : caseStudies.filter((c) => c.serviceSlugs.includes(service.slug)).slice(0, 1);
@@ -31,6 +29,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
         intro={service.intro}
         bullets={service.bullets}
         aside={service.aside}
+        crumbs={serviceTrail(service)}
       />
 
       <Ticker />
@@ -266,11 +265,11 @@ export function ServicePage({ service }: { service: ServiceContent }) {
 
       <FaqList items={service.faqs} heading="Questions, answered plainly." note={service.faqNote} />
 
-      {service.related && (
+      {usefulNext.length > 0 && (
         <section className="mx-auto max-w-[1440px] px-5 pt-20 md:px-8 md:pt-24">
           <p className="tag">Useful next</p>
           <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-4">
-            {service.related.map((l) => (
+            {usefulNext.map((l) => (
               <li key={l.href}>
                 <a href={l.href} className="link-draw text-[1.05rem] font-medium">
                   {l.label} →
@@ -281,27 +280,28 @@ export function ServicePage({ service }: { service: ServiceContent }) {
         </section>
       )}
 
-      {/* Other services */}
+      {/* Related services, each with the reason to pick it over this page */}
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-24">
-        <Reveal>
-          <p className="tag">Keep exploring</p>
-        </Reveal>
-        <ul className="mt-8 flex flex-wrap items-baseline gap-x-4 gap-y-4 sm:gap-x-6">
-          {exploreLinks.map((s, i) => (
-            <Reveal as="li" key={s.slug} delay={(i % 4) * 50} className="flex items-baseline gap-4">
+        <h2 className="text-[2.1rem] leading-[1.05] sm:text-[2.6rem]">Related services</h2>
+        <ul className="mt-10 border-b border-border">
+          {relatedServices.map((s) => (
+            <li key={s.slug} className="border-t border-border">
               <Link
                 to="/services/$slug"
                 params={{ slug: s.slug }}
-                className="font-display text-[1.6rem] font-extrabold tracking-tight transition-colors duration-300 hover:text-g-blue sm:text-[2.2rem]"
+                className="group grid gap-2 py-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-baseline md:gap-8"
               >
-                {s.nav}
+                <span className="font-display text-[1.4rem] font-extrabold tracking-tight transition-colors duration-300 group-hover:text-g-blue-ink sm:text-[1.7rem]">
+                  {s.nav}
+                </span>
+                <span className="leading-relaxed text-muted-foreground">{serviceNotes[s.slug]}</span>
               </Link>
-              {i < exploreLinks.length - 1 && (
-                <span className="font-display text-2xl font-light text-border">/</span>
-              )}
-            </Reveal>
+            </li>
           ))}
         </ul>
+        <Link to="/services" className="link-draw mt-8 inline-block text-sm font-medium">
+          See all services
+        </Link>
       </section>
 
       {/* CTA */}

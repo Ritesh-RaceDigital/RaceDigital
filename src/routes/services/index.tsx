@@ -7,11 +7,17 @@ import { PageHero } from "@/components/site/page-hero";
 import { Reveal } from "@/components/site/reveal";
 import { PerksStrip } from "@/components/site/perks-strip";
 import { Method } from "@/components/site/method";
-import { primaryServices, specialistServices } from "@/lib/services-content";
+import {
+  getService,
+  OUTSOURCE_GUIDE,
+  outsourceChildren,
+  serviceGroups,
+  serviceNotes,
+} from "@/lib/services-content";
 
-const title = "Google Ads, SEO, Social & Web Services | Race Digital";
+const title = "All Digital Marketing Services | Race Digital";
 const description =
-  "Google Ads, SEO, social media and website development for small businesses in the US, UK, Canada and Australia. See what each includes and get a free audit.";
+  "Compare every Race Digital service and see which one you need: Google Ads, SEO, social media, websites, AI search and outsourcing to India.";
 
 export const Route = createFileRoute("/services/")({
   head: () => ({
@@ -36,7 +42,7 @@ function ServicesIndex() {
     <PageShell>
       <PageHero
         eyebrow="what we do"
-        title="Four core services,"
+        title="Everything we do,"
         accent="one growth plan."
         intro="We don't sell channels in isolation. Search, paid media, content and web are planned together, so everything you spend makes the next one work harder."
         bullets={[
@@ -48,30 +54,68 @@ function ServicesIndex() {
       />
 
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-8 md:py-28">
-        {[...primaryServices, ...specialistServices].map((s, i) => (
-          <Reveal key={s.slug} delay={(i % 3) * 60}>
-            <Link
-              to="/services/$slug"
-              params={{ slug: s.slug }}
-              className="group grid gap-4 border-t border-border py-9 last:border-b md:grid-cols-[4rem_minmax(0,0.9fr)_minmax(0,1.1fr)_auto] md:items-baseline md:gap-8"
-            >
-              <span className="font-display text-sm font-bold tracking-widest text-muted-foreground">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <h2 className="font-display text-[1.8rem] font-extrabold leading-none tracking-tight transition-colors duration-300 group-hover:text-g-blue sm:text-[2.3rem]">
-                {s.nav}
-              </h2>
-              <p className="text-sm leading-relaxed text-muted-foreground">{s.intro}</p>
-              <span className="pill-chip mt-1 shrink-0 transition-transform duration-300 group-hover:translate-x-1">
-                <ChevronRight className="size-4" strokeWidth={2.4} />
-              </span>
-            </Link>
-          </Reveal>
-        ))}
+        <div className="border-b border-border">
+          {serviceGroups.map((g) => (
+            <ServiceGroup
+              key={g.main}
+              main={g.main}
+              items={g.children.map((slug) => ({ slug, label: getService(slug).nav }))}
+            />
+          ))}
+          <ServiceGroup main={OUTSOURCE_GUIDE} label="Outsource to India" items={outsourceChildren} />
+        </div>
       </section>
 
       <PerksStrip />
       <Method />
     </PageShell>
+  );
+}
+
+function ServiceGroup({
+  main,
+  label,
+  items,
+}: {
+  main: string;
+  label?: string;
+  items: { slug: string; label: string }[];
+}) {
+  return (
+    <Reveal className="grid gap-x-10 gap-y-8 border-t border-border py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
+      <div>
+        <h2 className="font-display text-[1.8rem] font-extrabold leading-tight tracking-tight sm:text-[2.3rem]">
+          <Link
+            to="/services/$slug"
+            params={{ slug: main }}
+            className="group inline-flex items-center gap-4 transition-colors duration-300 hover:text-g-blue-ink"
+          >
+            {label ?? getService(main).nav}
+            <span className="pill-chip shrink-0 transition-transform duration-300 group-hover:translate-x-1">
+              <ChevronRight className="size-4" strokeWidth={2.4} />
+            </span>
+          </Link>
+        </h2>
+        <p className="mt-3 max-w-md leading-relaxed text-muted-foreground">{serviceNotes[main]}</p>
+      </div>
+      {items.length > 0 && (
+        <ul className="space-y-6 lg:pt-1">
+          {items.map((c) => (
+            <li key={c.slug}>
+              <Link
+                to="/services/$slug"
+                params={{ slug: c.slug }}
+                className="link-draw text-lg font-bold tracking-tight"
+              >
+                {c.label}
+              </Link>
+              <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                {serviceNotes[c.slug]}
+              </p>
+            </li>
+          ))}
+        </ul>
+      )}
+    </Reveal>
   );
 }
