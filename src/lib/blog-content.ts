@@ -1,6 +1,7 @@
 import agfCoverImg from "@/assets/cases/agf-cover.webp";
 import albionshireChatgptVisitsImg from "@/assets/cases/albionshire-chatgpt-visits.webp";
 import chatgptGuideImg from "@/assets/blog/chatgpt-guide.webp";
+import googleAdsCostUkImg from "@/assets/blog/google-ads-cost-uk.webp";
 import seoImg from "@/assets/blog/seo.webp";
 import ppcImg from "@/assets/blog/ppc.webp";
 import landingImg from "@/assets/blog/landing.webp";
@@ -303,6 +304,7 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "google-ads-management-cost-uk",
+    image: googleAdsCostUkImg,
     title: "How much does Google Ads management cost in the UK?",
     excerpt:
       "What UK agencies and freelancers charge in 2026, what the fee should cover, and how to tell whether you can afford it before you sign anything.",

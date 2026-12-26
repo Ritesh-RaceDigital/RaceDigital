@@ -1,6 +1,6 @@
 import { AnswerTest } from "@/components/site/answer-test";
 import { SectionTable } from "@/components/site/section-table";
-import { authorLd, pageHead, breadcrumbLd, ORG, SITE_URL } from "@/lib/seo";
+import { authorLd, isoDate, pageHead, breadcrumbLd, ORG, SITE_URL } from "@/lib/seo";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import {
   BarChart3,
@@ -43,8 +43,8 @@ export const Route = createFileRoute("/blog/$slug")({
             "@type": "Article",
             headline: title,
             description: metaDescription,
-            datePublished: date,
-            dateModified: updated ?? date,
+            datePublished: isoDate(date),
+            dateModified: isoDate(updated ?? date),
             author: authorLd(author),
             ...(image ? { image: `${SITE_URL}${image}` } : {}),
             publisher: {

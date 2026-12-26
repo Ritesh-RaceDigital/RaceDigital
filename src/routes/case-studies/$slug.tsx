@@ -8,7 +8,7 @@ import { FinalCta } from "@/components/site/final-cta";
 import { caseStudies, getCaseStudy } from "@/lib/case-studies-content";
 import { services } from "@/lib/services-content";
 import { ComparisonTable, MonthlyChart } from "@/components/site/case-study-blocks";
-import { pageHead, breadcrumbLd, SITE_URL } from "@/lib/seo";
+import { isoDate, pageHead, breadcrumbLd, SITE_URL } from "@/lib/seo";
 
 const CALENDLY = "https://calendly.com/ritesh-p-racedigital/30min";
 
@@ -48,7 +48,7 @@ export const Route = createFileRoute("/case-studies/$slug")({
             description: metaDescription,
             // TODO(owner): older case studies have no confirmed publish date. Add `published`/`modified`
             // in case-studies-content.ts when known; dates are omitted rather than invented.
-            ...(published ? { datePublished: published, dateModified: modified ?? published } : {}),
+            ...(published ? { datePublished: isoDate(published), dateModified: isoDate(modified ?? published) } : {}),
             mainEntityOfPage: url,
             ...(absImage ? { image: absImage } : {}),
             author: { "@id": `${SITE_URL}/#organization` },

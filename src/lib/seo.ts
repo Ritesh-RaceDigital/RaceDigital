@@ -52,6 +52,11 @@ export function pageHead({ title, description, path, type = "website", image }: 
   return { meta, links: [{ rel: "canonical", href: url }] };
 }
 
+/** "2026-12-26" → start of that day in India, as Google wants a time zone on article dates. */
+export function isoDate(date: string) {
+  return `${date}T00:00:00+05:30`;
+}
+
 export function breadcrumbLd(trail: { name: string; path: string }[]) {
   return {
     "@context": "https://schema.org",
@@ -101,6 +106,8 @@ export function organizationLd() {
       name: founder.name,
       url: `${SITE_URL}${founder.path}`,
     },
+    // Lowest published monthly price (see services-content.ts). Update both together.
+    priceRange: "From £200 a month",
     address: {
       "@type": "PostalAddress",
       streetAddress: ORG.street,
