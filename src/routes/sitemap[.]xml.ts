@@ -34,8 +34,8 @@ export const Route = createFileRoute("/sitemap.xml")({
             changefreq: "monthly" as const,
             priority: "0.8",
           })),
-          { path: "/industries", changefreq: "monthly", priority: "0.8" },
-          { path: "/case-studies", changefreq: "monthly", priority: "0.9" },
+          { path: "/industries", lastmod: PAGES_UPDATED, changefreq: "monthly", priority: "0.8" },
+          { path: "/case-studies", lastmod: PAGES_UPDATED, changefreq: "monthly", priority: "0.9" },
           ...caseStudyCategories.map((c) => ({
             path: `/case-studies/category/${c.slug}`,
             changefreq: "monthly" as const,
@@ -43,11 +43,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
           ...caseStudies.map((c) => ({
             path: `/case-studies/${c.slug}`,
+            lastmod: c.modified ?? c.published,
             changefreq: "monthly" as const,
             priority: "0.7",
           })),
-          { path: "/team", changefreq: "monthly", priority: "0.7" },
-          { path: "/blog", changefreq: "weekly", priority: "0.8" },
+          { path: "/team", lastmod: PAGES_UPDATED, changefreq: "monthly", priority: "0.7" },
+          { path: "/blog", lastmod: PAGES_UPDATED, changefreq: "weekly", priority: "0.8" },
           ...posts.map((p) => ({
             path: `/blog/${p.slug}`,
             lastmod: p.updated ?? p.date,
