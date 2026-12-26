@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-import teamPhoto from "@/assets/culture-3.webp";
+import teamPhoto from "@/assets/culture-2.webp";
 
 import { Reveal } from "./reveal";
 
@@ -88,11 +88,11 @@ export function Voices({ showResults = true }: { showResults?: boolean }) {
             <Reveal delay={90} className="hidden lg:block">
               <img
                 src={teamPhoto}
-                alt="Three Race Digital teammates at the office in Ahmedabad"
+                alt="The Race Digital team celebrating Diwali at the office"
                 loading="lazy"
                 width={900}
                 height={675}
-                className="aspect-[16/10] w-full rounded-2xl object-cover object-[50%_65%]"
+                className="aspect-[16/10] w-full rounded-2xl object-cover object-[50%_70%]"
               />
             </Reveal>
           )}
