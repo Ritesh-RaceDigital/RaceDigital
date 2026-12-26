@@ -1,47 +1,24 @@
 import { Link } from "@tanstack/react-router";
 
-// Findings from IceBeanie's own site audit, 24-25 October 2024, shared with their permission.
-// Written in the past tense because the site has changed since.
-const plan = [
-  {
-    when: "Fix first",
-    items: [
-      {
-        found: "Health.com and Wikipedia were linking to pages that no longer existed",
-        fix: "Redirect the 6 dead addresses to the right live pages",
-      },
-      {
-        found:
-          "2 old product pages that used to bring in traffic showed \u201cpage not found\u201d",
-        fix: "Send visitors to the current product",
-      },
-    ],
-  },
-  {
-    when: "Fix next",
-    items: [
-      {
-        found: "15 pages in the sitemap had no links from the rest of the site",
-        fix: "Link to the useful ones and remove the rest",
-      },
-      {
-        found: "6 main pages had no description for Google to show",
-        fix: "Write one for each page",
-      },
-    ],
-  },
-];
+import { iceBeanieAudit } from "@/lib/icebeanie-audit";
 
 /** A real audit condensed to one page, shown next to the free audit offer. */
 export function AuditSample({ className = "" }: { className?: string }) {
   return (
     <figure className={className}>
       <div className="rounded-2xl border border-border bg-card p-6 shadow-sm sm:p-8">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-border pb-4">
-          <p className="font-display text-xl font-medium tracking-tight">IceBeanie site audit</p>
-          <p className="text-sm text-muted-foreground">October 2024</p>
+        <div className="border-b border-border pb-4">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+            <p className="font-display text-xl font-medium tracking-tight">
+              IceBeanie technical site audit
+            </p>
+            <p className="text-sm text-muted-foreground">October 2024</p>
+          </div>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+            Done in the first week of a three-month Google Ads, SEO and website project.
+          </p>
         </div>
-        {plan.map((group) => (
+        {iceBeanieAudit.map((group) => (
           <div key={group.when} className="mt-5">
             <p className="text-sm font-medium text-g-blue-ink">{group.when}</p>
             <ul>
@@ -54,16 +31,23 @@ export function AuditSample({ className = "" }: { className?: string }) {
             </ul>
           </div>
         ))}
+        <div className="mt-2 rounded-xl bg-secondary p-4 sm:p-5">
+          <p className="text-sm font-medium text-g-blue-ink">What happened next</p>
+          <p className="mt-1.5 leading-relaxed">
+            We rebuilt their Google Ads and improved the website and SEO alongside. Return on ad
+            spend went from 91% in October to 218% in December.
+          </p>
+          <Link
+            to="/case-studies/$slug"
+            params={{ slug: "icebeanie" }}
+            className="tap link-draw mt-3 inline-block text-sm font-medium"
+          >
+            See the full IceBeanie project →
+          </Link>
+        </div>
       </div>
       <figcaption className="mt-4 text-sm text-muted-foreground">
-        From a real client audit, condensed to one page.{" "}
-        <Link
-          to="/case-studies/$slug"
-          params={{ slug: "icebeanie" }}
-          className="tap link-draw font-medium text-foreground"
-        >
-          Read the IceBeanie case study
-        </Link>
+        From a real client audit, condensed to one page.
       </figcaption>
     </figure>
   );

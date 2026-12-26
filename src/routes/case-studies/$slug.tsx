@@ -6,6 +6,7 @@ import { PageHero } from "@/components/site/page-hero";
 import { Reveal } from "@/components/site/reveal";
 import { FinalCta } from "@/components/site/final-cta";
 import { caseStudies, getCaseStudy } from "@/lib/case-studies-content";
+import { iceBeanieAudit } from "@/lib/icebeanie-audit";
 import { services } from "@/lib/services-content";
 import { ComparisonTable, MonthlyChart } from "@/components/site/case-study-blocks";
 import { isoDate, pageHead, breadcrumbLd, SITE_URL } from "@/lib/seo";
@@ -298,6 +299,39 @@ function CaseStudyRoute() {
 
       )}
 
+      {/* The technical site audit behind step one. IceBeanie only. */}
+      {study.slug === "icebeanie" && (
+        <section className="mx-auto max-w-[1440px] px-5 pt-20 md:px-8 md:pt-28">
+          <div className="grid gap-10 lg:grid-cols-[0.85fr_1.15fr]">
+            <Reveal className="lg:sticky lg:top-28 lg:self-start">
+              <h2 className="max-w-[14ch] text-[2.2rem] leading-[1.04] sm:text-[2.8rem]">
+                What the site audit found.
+              </h2>
+              <p className="mt-6 max-w-md leading-relaxed text-muted-foreground">
+                Ads can only sell as well as the pages they lead to. So in the first week, October
+                2024, we checked the website as well as the ad account. These were the main
+                findings.
+              </p>
+            </Reveal>
+            <Reveal delay={80} className="space-y-10">
+              {iceBeanieAudit.map((group) => (
+                <div key={group.when}>
+                  <h3 className="text-sm font-medium text-g-blue-ink">{group.when}</h3>
+                  <ul className="mt-2">
+                    {group.items.map((item) => (
+                      <li key={item.found} className="border-b border-border py-5">
+                        <p className="text-lg font-medium leading-snug">{item.found}</p>
+                        <p className="mt-1.5 leading-relaxed text-muted-foreground">{item.fix}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </Reveal>
+          </div>
+        </section>
+      )}
+
       {/* Results: tables, charts, source line */}
       {(tables.length > 0 || charts.length > 0 || study.source) && (
         <section className="mx-auto max-w-[1440px] px-5 py-16 md:px-8 md:py-24">
@@ -411,7 +445,7 @@ function CaseStudyRoute() {
         </div>
       </section>
 
-      <FinalCta />
+      <FinalCta showSample={study.slug !== "icebeanie"} />
     </PageShell>
   );
 }
