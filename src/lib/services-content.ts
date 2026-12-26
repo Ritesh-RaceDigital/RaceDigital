@@ -355,7 +355,7 @@ export const services: ServiceContent[] = [
     primary: true,
     updated: "2026-12-25",
     proofSlugs: ["meta-ads-vintage-classic-car-hire", "warranty67"],
-    proofHeading: "What our paid social team has done.",
+    proofHeading: "What our social media team has done.",
     nav: "Social Media",
     eyebrow: "Social media management",
     title: "Social media management,",
@@ -2113,7 +2113,7 @@ export const services: ServiceContent[] = [
     metaTitle: "Outsource Social Media Management to India | Race Digital",
     metaDescription:
       "Outsource social media management to India. You send photos and approve the calendar. We do the rest. From £200 or US$250 a month.",
-    proofHeading: "What our paid social team has done.",
+    proofHeading: "What our social media team has done.",
   },
   {
     slug: "outsource-web-development-to-india",

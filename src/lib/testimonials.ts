@@ -60,3 +60,31 @@ export const clutchReviews = [
     project: "SEO for an e-commerce company in Boston, February 2026",
   },
 ];
+
+/**
+ * Reviews left on completed Upwork contracts, quoted word for word. Ritesh confirmed on
+ * 26 December 2026 that each client agreed to the quote and name being used on this site.
+ * No Review schema on purpose.
+ */
+export interface ServiceQuote {
+  text: string;
+  who: string;
+  project: string;
+  /** Service pages that show the quote. */
+  serviceSlugs: string[];
+}
+
+export const serviceQuotes: ServiceQuote[] = [
+  {
+    text: "They did a fantastic job creating and managing our social media content.",
+    who: "Gobinda Sharma, Visa Advisor",
+    project: "Social media for an Australian migration advisory brand, February 2026",
+    serviceSlugs: ["social-media", "outsource-social-media-to-india"],
+  },
+  {
+    text: "Great to work with! Communicative and always available to answer questions. Strongly recommend!",
+    who: "Blushwood Health",
+    project: "SEO for a health supplement online store, November 2025",
+    serviceSlugs: ["seo", "outsource-seo-to-india"],
+  },
+];

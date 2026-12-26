@@ -7,6 +7,7 @@ import { PageShell } from "./page-shell";
 import { PageHero } from "./page-hero";
 import { FaqList } from "./faq-list";
 import { Reveal } from "./reveal";
+import { ServiceQuotes } from "./service-quotes";
 import { Ticker } from "./ticker";
 import type { ServiceContent } from "@/lib/services-content";
 import { getRelatedServices, serviceNotes, serviceTrail } from "@/lib/services-content";
@@ -135,6 +136,7 @@ export function ServicePage({ service }: { service: ServiceContent }) {
                 Independent reviews: 5.0 on Clutch (2 reviews) →
               </a>
             </Reveal>
+            <ServiceQuotes slug={service.slug} />
             <div
               className={`mt-12 grid gap-6 ${
                 proofs.length === 3
