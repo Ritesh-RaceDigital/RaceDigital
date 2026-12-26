@@ -152,7 +152,7 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="relative mx-auto max-w-[1440px] px-5 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
+      <div className="relative mx-auto max-w-[1440px] px-5 pb-8 pt-16 md:px-8 md:pb-10 md:pt-24">
         <p className="letter-in tag" style={{ animationDelay: "40ms" }}>
           Digital marketing for the US, UK, Canada & Australia
         </p>
